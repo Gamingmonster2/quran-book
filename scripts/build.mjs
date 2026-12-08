@@ -191,24 +191,111 @@ function generateContentPage(item, kind) {
   const cats = (item.categories || []).map(c => { const rc = resolveCategory(c); return `<a href="/category/${catSlug(rc)}/">${esc(rc.name)}</a>`; }).join('، ');
   const isHome = kind === 'page' && item.path === '/';
   const hideTitle = isBuilder || isReciterHub;
-  const breadcrumb = kind === 'post'
-    ? `<nav class="breadcrumbs"><a href="/">الرئيسية</a> / <span>${esc(displayTitle)}</span></nav>`
-    : isHome ? '' : `<nav class="breadcrumbs"><a href="/">الرئيسية</a> / <span>${esc(displayTitle)}</span></nav>`;
+  const breadcrumb = (kind === 'post' || (kind === 'page' && !isHome))
+    ? `<nav class="breadcrumbs"><a href="/">???????>????????</a> / ${kind === 'post' ? '<a href="/blog/">???????>????????</a> / ' : ''}<span>${esc(displayTitle)}</span></nav>`
+    : '';
   const metaLine = kind === 'post'
-    ? `<div class="meta">${enh ? '' : `<span>📅 ${dateStr}</span>`}${cats ? `<span>🏷️ ${cats}</span>` : ''}</div>`
+    ? `<div class="meta">${enh ? '' : `<span>?? ${dateStr}</span>`}${cats ? `<span>?? ${cats}</span>` : ''}</div>`
     : '';
   const strip = enh ? articleStrip(enh, dateStr) : '';
   const oldComments = kind === 'post' ? (comments[String(item.id)] || []) : [];
+
+  if (isHome) {
+    const latest = posts.slice(0, 6).map(card).join('\n');
+    const catsFeatured = Object.values(
+      posts.reduce((acc, post) => {
+        for (const c of (post.categories || [])) {
+          const rc = resolveCategory(c);
+          const key = String(rc.id);
+          if (!acc[key]) acc[key] = { cat: rc, count: 0 };
+          acc[key].count++;
+        }
+        return acc;
+      }, {})
+    ).sort((a,b)=>b.count-a.count).slice(0, 8);
+    const catsHtml = catsFeatured.map(({cat, count}) => `<a class="topic-chip" href="/category/${catSlug(cat)}/"><span>${esc(cat.name)}</span><small>${count}</small></a>`).join('');
+    const content = `
+      <section class="home-hero">
+        <div class="home-hero__inner">
+          <div class="home-hero__main">
+            <p class="home-hero__eyebrow">? ???? ?????? ???????</p>
+            <h1>${esc(siteName)}</h1>
+            <p class="home-hero__lead">????? ?????? ??????? ?????? ???? ??????? ???????? ?? ???? ????. ???? ?????? ??????? ?????? ?? ?????? ??? ?? ??????? ???????? ??????.</p>
+            <div class="home-hero__actions">
+              <a class="btn btn--primary" href="/blog/">???? ???????>????????</a>
+              <a class="btn btn--ghost" href="/the-quranic-library/">??????? ???????>????????</a>
+            </div>
+          </div>
+          <aside class="home-hero__aside" aria-label="???">
+            <p class="hero-verse">? ??????? ???????????? ???????? ????????? ??????????????? ???????? ?<span class="hero-verse__ref">???? ? ? 29</span></p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="stats-strip" aria-label="???????">
+        <div class="stat-card"><span class="stat-card__num">${posts.length}</span><span class="stat-card__label">???? ??????</span></div>
+        <div class="stat-card"><span class="stat-card__num">${categories.length || ''}</span><span class="stat-card__label">?????</span></div>
+        <div class="stat-card"><span class="stat-card__num">${(tags||[]).length || ''}</span><span class="stat-card__label">???</span></div>
+        <div class="stat-card"><span class="stat-card__num">v2</span><span class="stat-card__label">???? ??? ???????</span></div>
+      </section>
+
+      <div class="section-head">
+        <div>
+          <h2>???? ????????</h2>
+          <p>??????? ????? ?? ????? Quran Book.</p>
+        </div>
+        <a class="section-link" href="/blog/">?? ???????? >????????</a>
+      </div>
+      <section class="grid">${latest || '<div class="empty">?? ???? ????? ???.</div>'}</section>
+
+      <div class="section-head">
+        <div>
+          <h2>???? ??? ???????</h2>
+          <p>??????? ?????? ??? ?????? ??????.</p>
+        </div>
+      </div>
+      <div class="topics-wrap">${catsHtml || '<p class="muted">???? ????? ????????? ???.</p>'}</div>
+
+      <div class="section-head">
+        <div>
+          <h2>?????? Quran Book</h2>
+          <p>?????? ?????? ?????? ?? ??? ??????.</p>
+        </div>
+      </div>
+      <div class="eco-grid">
+        <a class="eco-card" href="https://quran.com.ly" target="_blank" rel="noopener"><span class="eco-card__icon">?</span><h3>?????? ??????</h3><p>????? ?????? ?????? ?????? ???????? ?????? ?????.</p></a>
+        <a class="eco-card" href="https://quranvoice.org" target="_blank" rel="noopener"><span class="eco-card__icon">?</span><h3>Quran Voice</h3><p>??????? ???????? ????????? ???????? ???????.</p></a>
+        <a class="eco-card" href="https://www.qurancomplex.ly" target="_blank" rel="noopener"><span class="eco-card__icon">?</span><h3>???? ?????? ??????</h3><p>???? ??????? ??????? ????????? ????????.</p></a>
+        <a class="eco-card" href="https://q.com.ly" target="_blank" rel="noopener"><span class="eco-card__icon">?</span><h3>Q.com.ly</h3><p>????? ?????? ?????? ?????? ??? ????????.</p></a>
+      </div>
+
+      <section class="home-about">
+        <div class="home-about__inner">
+          <div>
+            <p class="hero__eyebrow">?? ???????</p>
+            <h2>???? ???? ?????? ???? ?????</h2>
+            <p>Quran Book ????? ???? ??????? ??????? ????????? ???????? ??????? ?? ????? ????? ??????. ??? ?????? ?? ?????? (??????) ???? ?????? ???? ?????.</p>
+          </div>
+          <a class="btn btn--ghost" href="/about/">???? ????>????????</a>
+        </div>
+      </section>`;
+    const html = render({ title: siteName, description: desc || '????? ?????? ??????? ?????? ? Quran Book', canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'WebSite',name:siteName,url:siteUrl} });
+    writePage(item.path, html);
+    allPages.push({ loc: canonical, lastmod: (item.modified || item.date || '').slice(0,10) });
+    return;
+  }
+
   const article = `
     ${breadcrumb}
-    <article class="article${isHome ? ' page-home' : ''}${isBuilder ? ' page-builder' : ''}${isReciterHub ? ' page-reciter-hub' : ''}">
+    <article class="article${isBuilder ? ' page-builder' : ''}${isReciterHub ? ' page-reciter-hub' : ''}">
       ${strip}
-      ${isHome || hideTitle ? '' : `<h1>${title}</h1>`}
+      ${hideTitle ? '' : `<h1>${title}</h1>`}
       ${metaLine}
-      <div class="prose">${contentHtml || '<p class="empty">لا يوجد محتوى.</p>'}</div>
+      <div class="prose">${contentHtml || '<p class="empty">?? ???? ????? ??????.</p>'}</div>
       ${kind === 'post' ? commentsSection(oldComments) : ''}
       ${kind === 'post' ? commentForm(displayTitle, canonical) : ''}
     </article>`;
+
   const ld = kind === 'post' ? {
     '@context':'https://schema.org', '@type':'Article', headline:displayTitle,
     description:desc, datePublished:item.date, dateModified:modifiedDate,
@@ -227,28 +314,22 @@ function generateContentPage(item, kind) {
 }
 
 function commentForm(title, pageUrl) {
-  return `<section class="comment-form" aria-labelledby="comment-form-title">
-    <div class="comment-form__intro">
-      <span class="comment-form__icon" aria-hidden="true">💬</span>
-      <div>
-        <p class="comment-form__eyebrow">التعليقات</p>
-        <h2 id="comment-form-title">شارك تعليقك</h2>
-        <p>اكتب رأيك أو سؤالك عن المقال. يصل مباشرة إلى إدارة الموقع دون تسجيل، والرد يكون لاحقاً عند الحاجة.</p>
-      </div>
-    </div>
-    <form action="/api/contact" method="post">
+  return `<section class="comment-form-wrap" id="respond" aria-labelledby="reply-title">
+    <h2 id="reply-title">??? ???????</h2>
+    <p class="form-note">?????? ????? ???????? ??? ?????. ?? ??? ??? ?????? ??????????.</p>
+    <form class="comment-form" action="/api/contact" method="post">
       <input type="hidden" name="kind" value="comment">
       <input type="hidden" name="pageTitle" value="${esc(title)}">
       <input type="hidden" name="pageUrl" value="${esc(pageUrl)}">
       <div class="form-row">
-        <label>الاسم (اختياري)<input type="text" name="identity" maxlength="120" autocomplete="name"></label>
-        <label>البريد أو وسيلة الرد (اختياري)<input type="text" name="email" maxlength="200" autocomplete="email"></label>
+        <label>????? (???????)<input type="text" name="identity" maxlength="120" autocomplete="name"></label>
+        <label>?????? ?????????? (???????)<input type="text" name="email" maxlength="200" autocomplete="email"></label>
       </div>
-      <label>تعليقك<textarea name="message" rows="4" maxlength="4000" required placeholder="اكتب رأيك أو مؤيدتك أو سؤالك..."></textarea></label>
-      <div class="form-honey" aria-hidden="true"><label>اترك هذا فارغاً<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <label>???????<textarea name="message" rows="4" maxlength="4000" required placeholder="???? ?????? ???..."></textarea></label>
+      <div class="form-honey" aria-hidden="true"><label>?? ???? ??? ?????<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
       <div class="form-actions">
-        <button type="submit" class="form-submit">إرسال التعليق</button>
-        <span class="form-note">لن يظهر بريدك أو وسيلة تواصلك علناً.</span>
+        <button type="submit" class="form-submit">????? ???????</button>
+        <span class="form-note">?? ???? ??????? ????? ??? ??? ???????.</span>
       </div>
     </form>
   </section>`;
@@ -300,12 +381,12 @@ function commentBody(raw) {
 
 function articleStrip(enh, publishedDate) {
   return `<div class="article-strip" aria-label="معلومات المقالة">
-      <span class="article-strip__brand">📖 موسوعة القرآن</span>
+      <span class="article-strip__brand">? ${siteName}</span>
       <span class="article-strip__sep" aria-hidden="true">•</span>
-      <span>⏱️ مدة القراءة ${esc(enh.readingMinutes || 1)} دقيقة</span>
+      <span>? ??? ??????? ${esc(enh.readingMinutes || 1)} ?????</span>
       <span class="article-strip__sep" aria-hidden="true">•</span>
-      <span>نُشرت في ${esc(publishedDate)}</span>
-      <span class="article-strip__updated">تم التحديث ${esc(fmtDate(enh.dateModified))}</span>
+      <span>????: ${esc(publishedDate)}</span>
+      <span class="article-strip__updated">??? ????? ${esc(fmtDate(enh.dateModified))}</span>
     </div>`;
 }
 
@@ -322,7 +403,7 @@ function generateBlogIndex() {
       ${pagination}`;
     const pth = i === 1 ? '/blog/' : `/blog/page/${i}/`;
     const canonical = siteUrl + pth;
-    const html = render({ title: i===1 ? `المدونة | ${siteName}` : `المدونة - صفحة ${i} | ${siteName}`, description: `أرشيف مقالات ${siteName} - صفحة ${i}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:'المدونة',url:canonical} });
+    const html = render({ title: i===1 ? `???????? | ${siteName}` : `???????? - ???? ${i} | ${siteName}`, description: `????? ???????? ?? ${siteName} - ???? ${i}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:'المدونة',url:canonical} });
     writePage(pth, html);
     allPages.push({ loc: canonical, lastmod: posts[0]?.modified?.slice(0,10) || '' });
   }
@@ -343,11 +424,11 @@ function generateCategoryPages() {
     const pth = `/category/${slug}/`;
     const cards = cps.map(card).join('\n');
     const content = `
-      <nav class="breadcrumbs"><a href="/">الرئيسية</a> / <span>${esc(cat.name)}</span></nav>
-      <section class="hero"><h1>${esc(cat.name)}</h1><p>${cps.length} مادة في هذا التصنيف.</p></section>
+      <nav class="breadcrumbs"><a href="/">???????>????????</a> / <a href="/blog/">???????>????????</a> / <span>${esc(cat.name)}</span></nav>
+      <section class="hero hero--page"><p class="hero__eyebrow">?????</p><h1>${esc(cat.name)}</h1><p>${cps.length} ???? ??? ??? ???????.</p></section>
       <section class="grid">${cards}</section>`;
     const canonical = siteUrl + pth;
-    const html = render({ title: `${esc(cat.name)} | ${siteName}`, description: `مواد تصنيف ${cat.name} على ${siteName}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:cat.name,url:canonical} });
+    const html = render({ title: `${esc(cat.name)} | ${siteName}`, description: `???? ??????? ??? ????? ${cat.name} ??? ${siteName}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:cat.name,url:canonical} });
     writePage(pth, html);
     allPages.push({ loc: canonical, lastmod: cps[0]?.modified?.slice(0,10) || '' });
   }
@@ -378,11 +459,11 @@ function generateTagPages() {
     const pth = `/tag/${slug}/`;
     const cards = entry.posts.slice(0, 24).map(card).join('\n');
     const content = `
-      <nav class="breadcrumbs"><a href="/">الرئيسية</a> / <span>${esc(tag?.name || slug)}</span></nav>
-      <section class="hero"><h1>${esc(tag?.name || slug)}</h1><p>${entry.posts.length} ${entry.posts.length === 1 ? 'مقال' : 'مقالات'}</p></section>
+      <nav class="breadcrumbs"><a href="/">???????>????????</a> / <a href="/blog/">???????>????????</a> / <span>${esc(tag?.name || slug)}</span></nav>
+      <section class="hero hero--page"><p class="hero__eyebrow">???</p><h1>${esc(tag?.name || slug)}</h1><p>${entry.posts.length} ${entry.posts.length === 1 ? '????' : '????'} ?????? ???? ?????.</p></section>
       <section class="grid">${cards || '<div class="empty">لا يوجد محتوى.</div>'}</section>`;
     const canonical = siteUrl + pth;
-    const html = render({ title: `${esc(tag?.name || slug)} | ${siteName}`, description: `مقالات ${siteName} في التصنيف ${tag?.name || slug}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:tag?.name || slug,url:canonical} });
+    const html = render({ title: `${esc(tag?.name || slug)} | ${siteName}`, description: `???? ?????? ???? ${tag?.name || slug} ??? ${siteName}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:tag?.name || slug,url:canonical} });
     writePage(pth, html);
     allPages.push({ loc: canonical, lastmod: '' });
   }
@@ -391,28 +472,20 @@ function generateTagPages() {
 function generate404() {
   const latest = posts.slice(0, 3).map(card).join('\n');
   const content = `<section class="not-found" aria-labelledby="not-found-title">
-    <div class="not-found__ornament" aria-hidden="true">۞</div>
-    <p class="not-found__eyebrow">خطأ 404</p>
-    <h1 id="not-found-title">لم نجد هذه الصفحة</h1>
-    <p class="not-found__lead">قد يكون الرابط قديمًا أو تغيّر مساره. لا بأس، يمكنك متابعة التصفح من هنا، أو مراسلتنا إن وصلت من رابط لا يعمل.</p>
+    <div class="not-found__ornament" aria-hidden="true">?</div>
+    <p class="not-found__eyebrow">??? 404</p>
+    <h1 id="not-found-title">?????? ??? ??????</h1>
+    <p class="not-found__lead">???? ?? ??? ?????? ?? ??????. ????? ?????? ??? ???????? ?? ???? ????????.</p>
     <div class="not-found__actions">
-      <a class="not-found__btn not-found__btn--primary" href="/">العودة للرئيسية</a>
-      <a class="not-found__btn" href="/blog/">تصفح المقالات</a>
-      <a class="not-found__btn" href="/#site-contact">اتصل بنا</a>
+      <a class="btn btn--primary" href="/">?????? ????????</a>
+      <a class="btn btn--ghost" href="/blog/">????????</a>
+      <a class="btn btn--ghost" href="/#site-contact">????? ????</a>
     </div>
-    <nav class="not-found__links" aria-label="روابط سريعة">
-      <a href="/blog/">المدونة</a>
-      <a href="/contact/">تواصل معنا</a>
-      <a href="/about/">من نحن</a>
-      <a href="/the-quranic-library/">المكتبة القرآنية</a>
-      <a href="/#site-contact">اكتب لنا رسالة</a>
-    </nav>
-    <p class="not-found__help">هل وصلت من رابط قديم؟ <a href="/#site-contact">أخبرنا بالرابط</a> وسنعمل على إعادته أو توجيهه إلى المحتوى المناسب.</p>
   </section>
-  ${latest ? `<section class="not-found__latest"><div class="section-title"><h2>أحدث ما أضفناه</h2><a href="/blog/">كل المقالات</a></div><div class="grid">${latest}</div></section>` : ''}`;
+  ${latest ? `<section class="not-found__latest"><div class="section-head"><div><h2>?????? ??????</h2><p>?? ??? ?? ???? ??? ???.</p></div><a class="section-link" href="/blog/">?? ???????? ?</a></div><div class="grid">${latest}</div></section>` : ''}`;
   const html = render({
     title: `404 | ${siteName}`,
-    description: 'الصفحة غير موجودة - يمكنك العودة للرئيسية أو تصفح المقالات أو مراسلتنا.',
+    description: '?????? ??? ?????? - Quran Book',
     canonical: siteUrl + '/404/',
     ogType: 'website',
     content,
@@ -466,7 +539,7 @@ function imageInfoFor(imagePath) {
 
 function paginate(current, total, href) {
   if (total <= 1) return '';
-  let out = '<nav class="pagination" aria-label="ترقيم الصفحات">';
+  let out = '<nav class="pagination" aria-label="????? ???????">';
   for (let i=1;i<=total;i++) {
     if (i===current) out += `<span class="current">${i}</span>`;
     else out += `<a href="${href(i)}">${i}</a>`;
