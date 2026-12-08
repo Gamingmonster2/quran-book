@@ -1,0 +1,11 @@
+﻿import fs from 'fs';
+const posts=JSON.parse(fs.readFileSync('data/quranbook/raw/wp/posts.json','utf8'));
+const pages=JSON.parse(fs.readFileSync('data/quranbook/raw/wp/pages.json','utf8'));
+const blogPost=posts.find(p=>p.link.includes('/blog/'));
+const homePage=pages.find(p=>p.link==='https://quranbook.org/'||p.slug==='home' || p.slug==='');
+console.log('blogPost', blogPost?{id:blogPost.id,link:blogPost.link,slug:blogPost.slug,title:blogPost.title.rendered}:null);
+console.log('homePage', homePage?{id:homePage.id,link:homePage.link,slug:homePage.slug,title:homePage.title.rendered}:null);
+const quranonline=pages.find(p=>p.link.includes('quranonline'));
+console.log('quranonline', quranonline?{id:quranonline.id,link:quranonline.link,slug:quranonline.slug,contentLen:(quranonline.content?.rendered||'').length}:null);
+console.log('post slugs sample:', posts.slice(0,3).map(p=>p.link));
+console.log('page links:', pages.map(p=>p.link));

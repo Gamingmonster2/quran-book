@@ -1,0 +1,13 @@
+﻿# build output
+dist/
+
+# dependencies / local
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db

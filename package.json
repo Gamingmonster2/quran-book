@@ -1,0 +1,16 @@
+{
+  "name": "quranbook-migration",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check-redirect-map.mjs"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1"
+  },
+  "devDependencies": {
+    "undici": "^8.13.1"
+  }
+}
