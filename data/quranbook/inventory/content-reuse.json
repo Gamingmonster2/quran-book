@@ -1,0 +1,1933 @@
+{
+  "generated_at": "2026-12-05T17:50:16.096Z",
+  "quranbook_source": "https://quranbook.org",
+  "quranvoice_source_repo": "C:\\quranvoice\\repo",
+  "quranbook_posts": 862,
+  "quranbook_published": 862,
+  "quranvoice_posts": 1125,
+  "quranvoice_published": 1083,
+  "content_reuse": {
+    "overlapping_paths": 681,
+    "quranbook_only_paths": 181,
+    "quranvoice_only_paths": 403,
+    "full_content_fingerprint_matches": 516,
+    "partial_or_no_content_matches": 165
+  },
+  "overlaps_sample": [
+    {
+      "quranbook_path": "/%d8%a7%d9%84%d8%b1%d9%82%d9%8a%d8%a9-%d8%a7%d9%84%d8%b4%d8%b1%d8%b9%d9%8a%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d9%84%d9%84%d8%b9%d9%8a%d9%86-%d9%88%d8%a7%d9%84%d8%ad%d8%b3%d8%af",
+      "quranbook_post_id": 7676,
+      "quranbook_status": "publish",
+      "quranbook_title": "الرقية الشرعية الكاملة للعين والحسد",
+      "quranbook_content_length": 1345,
+      "quranvoice_post_id": "7456",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "الرقية الشرعية الكاملة للعين والحسد",
+      "quranvoice_content_length": 1314,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        441
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d9%85%d9%86%d9%88%d8%b9%d8%a9",
+          "name": "تلاوات منوعة"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d9%81%d8%b7%d8%a7%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-2",
+      "quranbook_post_id": 7192,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الانفطار مكتوبة بخط كبير مع خاصية الاستماع",
+      "quranbook_content_length": 3101,
+      "quranvoice_post_id": "7192",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الانفطار مكتوبة بخط كبير مع خاصية الاستماع",
+      "quranvoice_content_length": 562,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        441
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "quran",
+          "name": "quran"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b7%d9%81%d9%81%d9%8a%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac",
+      "quranbook_post_id": 7260,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة المطففين مكتوبة بخط كبير مع الترجمة الإنجليزية والاستماع المباشر",
+      "quranbook_content_length": 6185,
+      "quranvoice_post_id": "7254",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة المطففين مكتوبة بخط كبير مع الترجمة الإنجليزية والاستماع المباشر",
+      "quranvoice_content_length": 600,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d9%81%d8%b7%d8%a7%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9",
+      "quranbook_post_id": 7191,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الانفطار مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 3101,
+      "quranvoice_post_id": "7191",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الانفطار مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 562,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        441
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "quran",
+          "name": "quran"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d9%81%d8%b7%d8%a7%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1",
+      "quranbook_post_id": 7193,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الانفطار مكتوبة بخط كبير",
+      "quranbook_content_length": 3171,
+      "quranvoice_post_id": "7193",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الانفطار مكتوبة بخط كبير",
+      "quranvoice_content_length": 632,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        441
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "quran",
+          "name": "quran"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d9%85%d8%ac%d9%85%d8%b9-%d8%a7%d9%84%d9%85%d9%84%d9%83-%d9%81%d9%87%d8%af-pdf-%d9%85%d9%81%d9%87%d8%b1%d8%b3-%d8%a8%d8%ad%d8%ac%d9%85-%d8%b5",
+      "quranbook_post_id": 6981,
+      "quranbook_status": "publish",
+      "quranbook_title": "تنزيل مصحف مجمع الملك فهد PDF مفهرس بحجم صغير",
+      "quranbook_content_length": 719,
+      "quranvoice_post_id": "6981",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "تنزيل مصحف مجمع الملك فهد PDF مفهرس بحجم صغير",
+      "quranvoice_content_length": 719,
+      "shared_path": true,
+      "content_fingerprint_match": true,
+      "quranbook_categories": [
+        428,
+        1044,
+        1129
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85",
+          "name": "القران الكريم"
+        },
+        {
+          "nicename": "%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8",
+          "name": "القران الكريم مكتوب"
+        },
+        {
+          "nicename": "%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d9%84%d9%84%d9%85%d9%88%d8%a8%d8%a7%d9%8a%d9%84",
+          "name": "تحميل القران الكريم pdf للموبايل"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d9%81%d8%b7%d8%a7%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d8%a7%d9%84%d8%a5%d9%86%d8%ac",
+      "quranbook_post_id": 7196,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الانفطار مكتوبة مع الترجمة الإنجليزية والصوت للاستماع المريح",
+      "quranbook_content_length": 3112,
+      "quranvoice_post_id": "7196",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الانفطار مكتوبة مع الترجمة الإنجليزية والصوت للاستماع المريح",
+      "quranvoice_content_length": 573,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        428,
+        1137
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85",
+          "name": "القران الكريم"
+        },
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d9%81%d8%b7%d8%a7%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85",
+          "name": "سورة الانفطار"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d9%81%d8%b7%d8%a7%d8%b1-%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%88%d8%a7%d8%b6%d8%ad-%d9%85%d8%b9",
+      "quranbook_post_id": 7195,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الانفطار كاملة مكتوبة بخط واضح مع ترجمة إنجليزية وصوت",
+      "quranbook_content_length": 3095,
+      "quranvoice_post_id": "7195",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الانفطار كاملة مكتوبة بخط واضح مع ترجمة إنجليزية وصوت",
+      "quranvoice_content_length": 556,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1136
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d9%81%d8%b7%d8%a7%d8%b1",
+          "name": "سورة الانفطار"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d8%b4%d9%82%d8%a7%d9%82-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9",
+      "quranbook_post_id": 7224,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الانشقاق مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 4241,
+      "quranvoice_post_id": "7226",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الانشقاق مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 632,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b7%d9%81%d9%81%d9%8a%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9",
+      "quranbook_post_id": 7220,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة المطففين مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 6302,
+      "quranvoice_post_id": "7225",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة المطففين مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 651,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d8%ad%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d8%ac%d9%85%d9%8a%d9%84",
+      "quranbook_post_id": 7216,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الفاتحة مكتوبة بخط جميل",
+      "quranbook_content_length": 399,
+      "quranvoice_post_id": "7224",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الفاتحة مكتوبة بخط جميل",
+      "quranvoice_content_length": 1020,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        993
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "surah-al-fath",
+          "name": "Surah Al Fath"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d8%ad%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9",
+      "quranbook_post_id": 7215,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الفاتحة مكتوبة مع الترجمة الإنجليزية",
+      "quranbook_content_length": 2044,
+      "quranvoice_post_id": "7223",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الفاتحة مكتوبة مع الترجمة الإنجليزية",
+      "quranvoice_content_length": 330,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        993
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "surah-al-fath",
+          "name": "Surah Al Fath"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a2%d9%84-%d8%b9%d9%85%d8%b1%d8%a7%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%af%d9%88%d9%86-%d9%86%d8%aa",
+      "quranbook_post_id": 7213,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة آل عمران مكتوبة بدون نت: معاني الإيمان والصبر",
+      "quranbook_content_length": 81284,
+      "quranvoice_post_id": "7222",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة آل عمران مكتوبة بدون نت: معاني الإيمان والصبر",
+      "quranvoice_content_length": 633,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1138
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "surah-al-imran",
+          "name": "Surah Al Imran"
+        }
+      ],
+      "quranbook_tags": [
+        1139,
+        1141,
+        1142,
+        1143
+      ],
+      "quranvoice_tags": [
+        {
+          "nicename": "surah-al-imran",
+          "name": "Surah Al Imran"
+        },
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a2%d9%84-%d8%b9%d9%85%d8%b1%d8%a7%d9%86-%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81",
+          "name": "سورة آل عمران قراءة من المصحف"
+        },
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a2%d9%84-%d8%b9%d9%85%d8%b1%d8%a7%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d8%b9%d8%b1%d9%8a%d8%b6-%d9%88%d8%a7%d8%b6%d8%ad",
+          "name": "سورة آل عمران مكتوبة بخط كبير عريض واضح"
+        },
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a2%d9%84-%d8%b9%d9%85%d8%b1%d8%a7%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%b9%d8%a7%d8%af%d9%8a%d8%a9",
+          "name": "سورة آل عمران مكتوبة كتابة عادية"
+        }
+      ]
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%82%d8%b1%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%88%d8%a7%d8%b6%d8%ad-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84",
+      "quranbook_post_id": 7204,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة البقرة مكتوبة بخط واضح مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 135156,
+      "quranvoice_post_id": "7204",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة البقرة مكتوبة بخط واضح مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 615,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        441
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "quran",
+          "name": "quran"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d9%81%d8%b7%d8%a7%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac",
+      "quranbook_post_id": 7194,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الانفطار مكتوبة بخط كبير مع الترجمة الإنجليزية والاستماع المباشر",
+      "quranbook_content_length": 3158,
+      "quranvoice_post_id": "7194",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الانفطار مكتوبة بخط كبير مع الترجمة الإنجليزية والاستماع المباشر",
+      "quranvoice_content_length": 619,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        441,
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "quran",
+          "name": "quran"
+        },
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%b3%d9%88%d8%b1%d8%a9-%d9%8a%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9-pdf",
+      "quranbook_post_id": 7184,
+      "quranbook_status": "publish",
+      "quranbook_title": "تنزيل سورة يس مكتوبة كاملة pdf",
+      "quranbook_content_length": 911,
+      "quranvoice_post_id": "7184",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "تنزيل سورة يس مكتوبة كاملة pdf",
+      "quranvoice_content_length": 907,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1099
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "pdf-%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%b3%d9%88%d8%b1%d8%a9-%d9%8a%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+          "name": "PDF تنزيل سورة يس مكتوبة كاملة"
+        }
+      ],
+      "quranbook_tags": [
+        1100
+      ],
+      "quranvoice_tags": [
+        {
+          "nicename": "pdf-%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%b3%d9%88%d8%b1%d8%a9-%d9%8a%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+          "name": "PDF تنزيل سورة يس مكتوبة كاملة"
+        }
+      ]
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d9%8a%d8%a7%d8%b3%d9%8a%d9%86-%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%a7%d9%84%d8%aa%d8%b4%d9%83%d9%8a%d9%84-%d8%aa%d9%84%d8%a7%d9%88",
+      "quranbook_post_id": 7182,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة ياسين كاملة مكتوبة بالتشكيل: تلاوة سهلة وواضحة",
+      "quranbook_content_length": 6801,
+      "quranvoice_post_id": "7182",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة ياسين كاملة مكتوبة بالتشكيل: تلاوة سهلة وواضحة",
+      "quranvoice_content_length": 6801,
+      "shared_path": true,
+      "content_fingerprint_match": true,
+      "quranbook_categories": [
+        1099
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "pdf-%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%b3%d9%88%d8%b1%d8%a9-%d9%8a%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+          "name": "PDF تنزيل سورة يس مكتوبة كاملة"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d9%83%d9%88%d9%8a%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7",
+      "quranbook_post_id": 7178,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة التكوير مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 4256,
+      "quranvoice_post_id": "7178",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة التكوير مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 626,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%b9%d8%a8%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa",
+      "quranbook_post_id": 7175,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة عبس مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 5015,
+      "quranvoice_post_id": "7175",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة عبس مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 648,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%b9%d8%a7%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9",
+      "quranbook_post_id": 7171,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة النازعات مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 6828,
+      "quranvoice_post_id": "7171",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة النازعات مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 434,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d8%a8%d8%a3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7",
+      "quranbook_post_id": 7167,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة النبأ مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 6070,
+      "quranvoice_post_id": "7167",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة النبأ مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 621,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b3%d8%ac%d8%af%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84",
+      "quranbook_post_id": 7154,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة السجدة مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 9293,
+      "quranvoice_post_id": "7221",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة السجدة مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 565,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d9%84%d9%82%d9%85%d8%a7%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7",
+      "quranbook_post_id": 7147,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة لقمان مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 11658,
+      "quranvoice_post_id": "7220",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة لقمان مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 585,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b1%d9%88%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7",
+      "quranbook_post_id": 7146,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الروم مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 19115,
+      "quranvoice_post_id": "7219",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الروم مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 572,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d9%86%d9%83%d8%a8%d9%88%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9",
+      "quranbook_post_id": 7145,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة العنكبوت مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 23469,
+      "quranvoice_post_id": "7145",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة العنكبوت مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 590,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%b5%d8%b5-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7",
+      "quranbook_post_id": 7144,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة القصص مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 32100,
+      "quranvoice_post_id": "7218",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة القصص مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 596,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d9%85%d9%84-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d9%85%d8%a7%d8%b9-%d9%88%d8%a7",
+      "quranbook_post_id": 7143,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة النمل مكتوبة مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 26331,
+      "quranvoice_post_id": "7217",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة النمل مكتوبة مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 220,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        441
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "quran",
+          "name": "quran"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1%d8%a7%d8%a1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-2",
+      "quranbook_post_id": 7142,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الشعراء مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranbook_content_length": 36266,
+      "quranvoice_post_id": "7216",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الشعراء مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "quranvoice_content_length": 224,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1135
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1%d8%a7%d8%a1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9",
+          "name": "سورة الشعراء مكتوبة"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1%d8%a7%d8%a1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7",
+      "quranbook_post_id": 7137,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الشعراء مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية: قصص الأنبياء ومواقفهم العظيمة",
+      "quranbook_content_length": 36297,
+      "quranvoice_post_id": "7137",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الشعراء مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية: قصص الأنبياء ومواقفهم العظيمة",
+      "quranvoice_content_length": 255,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d8%b1%d9%82%d8%a7%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7",
+      "quranbook_post_id": 7134,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الفرقان مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية: تمييز الحق من الباطل",
+      "quranbook_content_length": 21794,
+      "quranvoice_post_id": "7134",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الفرقان مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية: تمييز الحق من الباطل",
+      "quranvoice_content_length": 238,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d9%88%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7",
+      "quranbook_post_id": 7132,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة النور مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية: الطهارة والآداب الاجتماعية",
+      "quranbook_content_length": 29144,
+      "quranvoice_post_id": "7214",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة النور مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية: الطهارة والآداب الاجتماعية",
+      "quranvoice_content_length": 233,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%82%d8%b1%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%a7%d9%84%d8%aa%d8%b4%d9%83%d9%8a%d9%84",
+      "quranbook_post_id": 7032,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة البقرة مكتوبة بالتشكيل بخط كبير (قراءة مريحة)",
+      "quranbook_content_length": 55074,
+      "quranvoice_post_id": "7032",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة البقرة مكتوبة بالتشكيل بخط كبير",
+      "quranvoice_content_length": 54515,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1125
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1%d9%87-%d8%a7%d9%84%d8%a8%d9%82%d8%b1%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d8%ac%d8%af%d8%a7",
+          "name": "سوره البقرة بخط كبير جدا"
+        }
+      ],
+      "quranbook_tags": [
+        1132,
+        1133
+      ],
+      "quranvoice_tags": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%82%d8%b1%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d8%a8%d8%af%d9%88%d9%86-%d8%a5%d9%86%d8%aa%d8%b1%d9%86",
+          "name": "سورة البقرة مكتوبة بخط كبير بدون إنترنت"
+        },
+        {
+          "nicename": "%f0%9f%95%8c-%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%82%d8%b1%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d8%a8%d8%a7%d9%84%d8%aa%d8%b4%d9%83%d9%8a%d9%84",
+          "name": "🕌 قراءة سورة البقرة كاملة بالتشكيل"
+        }
+      ]
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d9%85%d9%84-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7",
+      "quranbook_post_id": 7139,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة النمل مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية: حكم سليمان وعجائب مملكته",
+      "quranbook_content_length": 26325,
+      "quranvoice_post_id": "7215",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة النمل مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية: حكم سليمان وعجائب مملكته",
+      "quranvoice_content_length": 214,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%a4%d9%85%d9%86%d9%88%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9",
+      "quranbook_post_id": 7130,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة المؤمنون مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية: صفات أهل الإيمان الحقيقي",
+      "quranbook_content_length": 27071,
+      "quranvoice_post_id": "7130",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة المؤمنون مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية: صفات أهل الإيمان الحقيقي",
+      "quranvoice_content_length": 263,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d8%ac-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d9%87-%d8%a7%d9%84%d8%a7%d8%b3",
+      "quranbook_post_id": 7128,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الحج مكتوبة بخط كبير: مع خاصيه الاستماع والترجمه الانجليزيه",
+      "quranbook_content_length": 28615,
+      "quranvoice_post_id": "7213",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الحج مكتوبة بخط كبير: مع خاصيه الاستماع والترجمه الانجليزيه",
+      "quranvoice_content_length": 165,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%88%d8%b3%d8%b7-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%ad%d9%81%d8%b5-%d8%b9%d9%86-%d8%b9%d8%a7%d8%b5%d9%85-pdf",
+      "quranbook_post_id": 6965,
+      "quranbook_status": "publish",
+      "quranbook_title": "تحميل المصحف الوسط (حفص عن عاصم) PDF – نسخة واضحة ومميزة",
+      "quranbook_content_length": 1090,
+      "quranvoice_post_id": "6965",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "تحميل المصحف الوسط (حفص عن عاصم) PDF – نسخة واضحة ومميزة",
+      "quranvoice_content_length": 1090,
+      "shared_path": true,
+      "content_fingerprint_match": true,
+      "quranbook_categories": [
+        996
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "pdf-%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86",
+          "name": "pdf تحميل القران"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%86%d8%a8%d9%8a%d8%a7%d8%a1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1",
+      "quranbook_post_id": 7125,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الأنبياء مكتوبة بخط كبير",
+      "quranbook_content_length": 29129,
+      "quranvoice_post_id": "7125",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الأنبياء مكتوبة بخط كبير",
+      "quranvoice_content_length": 176,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%b7%d9%87-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1",
+      "quranbook_post_id": 7121,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة طه مكتوبة بخط كبير",
+      "quranbook_content_length": 29321,
+      "quranvoice_post_id": "7121",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة طه مكتوبة بخط كبير",
+      "quranvoice_content_length": 150,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d9%85%d8%b1%d9%8a%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1",
+      "quranbook_post_id": 7115,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة مريم مكتوبة بخط كبير",
+      "quranbook_content_length": 22291,
+      "quranvoice_post_id": "7115",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة مريم مكتوبة بخط كبير",
+      "quranvoice_content_length": 181,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%83%d9%87%d9%81-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%82%d8%b5%d8%b5-%d8%a7%d9%84%d8%b9%d8%a8%d8%b1%d8%a9-%d9%81",
+      "quranbook_post_id": 7114,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الكهف مع الترجمه الانجليزيه: قصص العبرة في حياة الإنسان",
+      "quranbook_content_length": 35989,
+      "quranvoice_post_id": "7114",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الكهف مع الترجمه الانجليزيه: قصص العبرة في حياة الإنسان",
+      "quranvoice_content_length": 179,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9%d8%ac%d8%b2%d8%a9-%d8%a7%d9%84%d8%a5",
+      "quranbook_post_id": 7113,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الإسراء مكتوبة بخط كبير: معجزة الإسراء والنهي عن الظلم",
+      "quranbook_content_length": 36981,
+      "quranvoice_post_id": "7113",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الإسراء مكتوبة بخط كبير: معجزة الإسراء والنهي عن الظلم",
+      "quranvoice_content_length": 527,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d8%ac%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d8%a7%d9%84%d8%aa%d8%ad%d8%b0%d9%8a%d8%b1-%d9%85%d9%86-%d8%a7",
+      "quranbook_post_id": 7100,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الحجر مكتوبة بخط كبير: التحذير من التكذيب بالرسل",
+      "quranbook_content_length": 18168,
+      "quranvoice_post_id": "7100",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الحجر مكتوبة بخط كبير: التحذير من التكذيب بالرسل",
+      "quranvoice_content_length": 174,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d9%8a%d9%88%d9%86%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d8%af%d8%b9%d9%88%d8%a9-%d8%a7%d9%84%d8%a3%d9%86%d8%a8%d9%8a%d8%a7",
+      "quranbook_post_id": 7080,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة يونس مكتوبة بخط كبير: دعوة الأنبياء إلى التوحيد",
+      "quranbook_content_length": 38886,
+      "quranvoice_post_id": "7080",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة يونس مكتوبة بخط كبير: دعوة الأنبياء إلى التوحيد",
+      "quranvoice_content_length": 175,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d9%88%d8%a8%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d8%a8%d8%b1%d8%a7%d8%a1%d8%a9-%d9%85%d9%86-%d8%a7%d9%84",
+      "quranbook_post_id": 7079,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة التوبة مكتوبة بخط كبير: براءة من العهود والمواثيق",
+      "quranbook_content_length": 58057,
+      "quranvoice_post_id": "7079",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة التوبة مكتوبة بخط كبير: براءة من العهود والمواثيق",
+      "quranvoice_content_length": 171,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        441
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "quran",
+          "name": "quran"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d8%ad%d9%84-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%86%d8%b9%d9%85-%d8%a7%d9%84%d9%84%d9%87-%d8%b9%d9%84%d9%89",
+      "quranbook_post_id": 7111,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة النحل مكتوبة بخط كبير: نعم الله على عباده",
+      "quranbook_content_length": 41943,
+      "quranvoice_post_id": "7111",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة النحل مكتوبة بخط كبير: نعم الله على عباده",
+      "quranvoice_content_length": 191,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d9%86%d9%81%d8%a7%d9%84-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d8%af%d8%b1%d9%88%d8%b3-%d9%81%d9%8a-%d8%a7%d9%84",
+      "quranbook_post_id": 7078,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الأنفال مكتوبة بخط كبير: دروس في النصر والجهاد",
+      "quranbook_content_length": 29101,
+      "quranvoice_post_id": "7078",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الأنفال مكتوبة بخط كبير: دروس في النصر والجهاد",
+      "quranvoice_content_length": 210,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%b9%d8%b1%d8%a7%d9%81-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%82%d8%b5%d8%a9-%d8%a7%d9%84%d8%b5%d8%b1%d8%a7",
+      "quranbook_post_id": 7073,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الأعراف مكتوبة بخط كبير: قصة الصراع بين الخير والشر",
+      "quranbook_content_length": 76112,
+      "quranvoice_post_id": "7073",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الأعراف مكتوبة بخط كبير: قصة الصراع بين الخير والشر",
+      "quranvoice_content_length": 591,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b1%d8%b9%d8%af-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d8%a2%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%88%d8%ad%d9%8a",
+      "quranbook_post_id": 7103,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة الرعد مكتوبة بخط كبير: آيات التوحيد وقدرة الله",
+      "quranbook_content_length": 18869,
+      "quranvoice_post_id": "7103",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة الرعد مكتوبة بخط كبير: آيات التوحيد وقدرة الله",
+      "quranvoice_content_length": 175,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a5%d8%a8%d8%b1%d8%a7%d9%87%d9%8a%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d8%af%d8%b9%d9%88%d8%a9-%d8%a7%d9%84%d8%aa%d9%88",
+      "quranbook_post_id": 7102,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة إبراهيم مكتوبة بخط كبير: دعوة التوحيد عبر العصور",
+      "quranbook_content_length": 18668,
+      "quranvoice_post_id": "7102",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة إبراهيم مكتوبة بخط كبير: دعوة التوحيد عبر العصور",
+      "quranvoice_content_length": 182,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    },
+    {
+      "quranbook_path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d9%8a%d9%88%d8%b3%d9%81-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d8%a3%d8%ac%d9%85%d9%84-%d8%a7%d9%84%d9%82%d8%b5%d8%b5-%d9%81%d9%8a",
+      "quranbook_post_id": 7097,
+      "quranbook_status": "publish",
+      "quranbook_title": "سورة يوسف مكتوبة بخط كبير: أجمل القصص في القرآن",
+      "quranbook_content_length": 38063,
+      "quranvoice_post_id": "7097",
+      "quranvoice_status": "publish",
+      "quranvoice_published": true,
+      "quranvoice_title": "سورة يوسف مكتوبة بخط كبير: أجمل القصص في القرآن",
+      "quranvoice_content_length": 174,
+      "shared_path": true,
+      "content_fingerprint_match": false,
+      "quranbook_categories": [
+        1134
+      ],
+      "quranvoice_categories": [
+        {
+          "nicename": "%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d9%87-%d8%a7%d9%84%d8%a7%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a%d9%87",
+          "name": "سور القران مع الترجمه الانجليزيه"
+        }
+      ],
+      "quranbook_tags": [],
+      "quranvoice_tags": []
+    }
+  ],
+  "quranbook_only_sample": [
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d8%b1%d8%a7%d8%a1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9",
+      "post_id": 7728,
+      "title": "سورة الإسراء مكتوبة",
+      "content_length": 37752
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d8%ad%d9%84-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9",
+      "post_id": 7725,
+      "title": "سورة النحل مكتوبة",
+      "content_length": 42651
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%aa%d9%87%d8%ac%d8%af-%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d9%85%d9%84%d9%88%d9%86%d8%a9-%d9%84%d8%a2%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7",
+      "post_id": 6933,
+      "title": "مصحف التهجد: قراءة ملونة لآيات القرآن الكريم",
+      "content_length": 4457
+    },
+    {
+      "path": "/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d8%a8%d8%af%d9%88%d9%86-%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa",
+      "post_id": 6675,
+      "title": "تحميل القرآن الكريم PDF بدون إنترنت",
+      "content_length": 1836
+    },
+    {
+      "path": "/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a8%d8%b5%d9%8a%d8%ba%d8%a9-pdf-%d9%85%d8%ac%d8%a7%d9%86%d9%8b%d8%a7",
+      "post_id": 6676,
+      "title": "تنزيل المصحف بصيغة PDF مجانًا",
+      "content_length": 2389
+    },
+    {
+      "path": "/%d9%83%d9%8a%d9%81-%d8%aa%d9%85-%d8%a8%d9%86%d8%a7%d8%a1-kitab-ly%d8%9f-%d8%af%d9%85%d8%ac-%d8%aa%d9%82%d9%86%d9%8a%d8%a7%d8%aa-css-%d8%a7%d9%84%d8%ad%d8%af%d9%8a%d8%ab%d8%a9-%d9%84%d8%ae%d8%af%d9%85",
+      "post_id": 7608,
+      "title": "كيف تم بناء Kitab.ly؟ دمج تقنيات CSS الحديثة لخدمة النص القرآني",
+      "content_length": 463
+    },
+    {
+      "path": "/%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d9%85%d8%aa%d8%a7%d8%b2-%d8%a7%d9%84%d9%86%d8%b3%d8%ae%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+      "post_id": 7532,
+      "title": "المصحف الممتاز (النسخة الكاملة)",
+      "content_length": 116
+    },
+    {
+      "path": "/%d8%a7%d9%84%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d9%88%d8%b6%d9%88%d8%b9%d9%8a-%d9%84%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a8%d9%84%d8%ba%d8%a9-%d8%a7",
+      "post_id": 7579,
+      "title": "التفسير الموضوعي للقرآن الكريم بلغة الإشارة – الإصدار الأول 🇸🇦",
+      "content_length": 1061
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d8%ad%d9%81%d8%b5-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5-%d9%82%d8%b1%d8%a7%d8%a1%d9%87-%d8%a7%d9%88%d9%86-%d9%84%d8%a7%d9%8a%d9%86-%d9%88%d8%aa",
+      "post_id": 7506,
+      "title": "مصحف حفص المصحف الخاص- قراءه اون لاين وتنزيل pdf",
+      "content_length": 465
+    },
+    {
+      "path": "/7459-2",
+      "post_id": 7459,
+      "title": "استمع إلى المصاحف المرتلة للقرآن الكريم",
+      "content_length": 590
+    },
+    {
+      "path": "/%d8%a7%d9%84%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d8%a7%d9%84%d8%b5%d9%88%d8%aa%d9%8a%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86%d9%8a%d8%a9",
+      "post_id": 7544,
+      "title": "المكتبة الصوتية القرآنية",
+      "content_length": 151
+    },
+    {
+      "path": "/%d8%a5%d8%b5%d8%af%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d8%b5%d8%ad%d9%81-%d8%ad%d9%81%d8%b5",
+      "post_id": 7526,
+      "title": "إصدارات مصحف حفص",
+      "content_length": 105
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d8%ad%d9%81%d8%b5-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d9%85%d8%aa%d8%a7%d8%b2",
+      "post_id": 7502,
+      "title": "مصحف حفص -المصحف الممتاز",
+      "content_length": 0
+    },
+    {
+      "path": "/%d8%a7%d9%84%d9%86%d8%b3%d8%ae%d8%a9-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d9%85%d8%b9%d8%aa%d9%85%d8%af%d8%a9-%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d9%85%d8%b9%d8%a7%d9%86%d9%8a",
+      "post_id": 7499,
+      "title": "النسخة الرقمية المعتمدة لترجمة معاني القرآن الكريم باللغة الأذرية (إصدار مجمع الملك فهد)",
+      "content_length": 430
+    },
+    {
+      "path": "/%d8%a7%d8%b3%d8%aa%d9%85%d8%b9-%d8%a5%d9%84%d9%89-%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a7%d9%84%d9%85%d8%b9%d8%aa%d9%85",
+      "post_id": 7456,
+      "title": "استمع إلى تلاوات القرآن الكريم المعتمدة من مجمع الملك فهد",
+      "content_length": 697
+    },
+    {
+      "path": "/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d9%85%d8%b9%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a8%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%a3%d8%b1",
+      "post_id": 7438,
+      "title": "ترجمة معاني القرآن الكريم باللغة الأرديـــة (اُردُو)",
+      "content_length": 425
+    },
+    {
+      "path": "/%d8%aa%d8%b1%d8%ac%d9%85%d8%a9-%d9%85%d8%b9%d8%a7%d9%86%d9%8a-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a8%d8%a7%d9%84%d9%84%d8%ba%d8%a9-%d8%a7%d9%84%d8%a3%d8%b0",
+      "post_id": 7431,
+      "title": "ترجمة معاني القرآن الكريم باللغة الأذربيجانية (Azərbaycan) للقراءة والفهم",
+      "content_length": 407
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%a7%d9%84%d9%86%d8%a8%d9%88%d9%8a%d8%a9-%d9%84%d9%84%d9%85%d9%83%d9%81%d9%88%d9%81%d9%8a%d9%86",
+      "post_id": 7385,
+      "title": "مصحف المدينة النبوية للمكفوفين (Braille)",
+      "content_length": 1148
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%b3%d9%88%d8%b3%d9%8a-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d8%b3%d9%8a-%d8%b9%d9%86-%d8%a3%d8%a8%d9%8a-%d8%b9%d9%85%d8%b1%d9%88",
+      "post_id": 7375,
+      "title": "مصحف السوسي : برواية السوسي عن أبي عمرو البصري",
+      "content_length": 663
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d8%b4%d8%b9%d8%a8%d8%a9-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%b4%d8%b9%d8%a8%d8%a9-%d8%b9%d9%86-%d8%b9%d8%a7%d8%b5%d9%85-%d8%a7%d9%84%d9%83%d9%88%d9%81%d9%8a",
+      "post_id": 7371,
+      "title": "مصحف شعبة : رواية شعبة عن عاصم الكوفي",
+      "content_length": 617
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d8%ad%d9%81%d8%b5-pdf-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d8%b5%d8%ad%d9%81-%d8%ad%d9%81%d8%b5",
+      "post_id": 7392,
+      "title": "مصحف حفص pdf-إصدارات مصحف حفص",
+      "content_length": 2893
+    },
+    {
+      "path": "/%e7%9b%b2%e4%ba%ba%e7%89%88%e3%80%8a%e5%8f%a4%e5%85%b0%e7%bb%8f%e3%80%8b",
+      "post_id": 7389,
+      "title": "盲人版《古兰经》",
+      "content_length": 511
+    },
+    {
+      "path": "/the-holy-quran-of-medina-for-the-blind",
+      "post_id": 7387,
+      "title": "The Holy Qur’an of Medina for the Blind",
+      "content_length": 1306
+    },
+    {
+      "path": "/7378-2",
+      "post_id": 7378,
+      "title": "مصحف المدينة النبوية بالخط البارز (Braille)- مصحف للمكفوفين",
+      "content_length": 1148
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d9%82%d8%a7%d9%84%d9%88%d9%86-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%82%d8%a7%d9%84%d9%88%d9%86-%d8%b9%d9%86-%d9%86%d8%a7%d9%81%d8%b9-%d8%a7%d9%84%d9%85%d8%af%d9%86",
+      "post_id": 7368,
+      "title": "مصحف قالون : برواية قالون عن نافع المدني",
+      "content_length": 661
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%b9%d9%86-%d8%a3%d8%a8%d9%8a-%d8%b9%d9%85%d8%b1%d9%88-%d8%a7%d9%84",
+      "post_id": 7358,
+      "title": "مصحف الدوري رواية الدوري عن أبي عمرو البصري",
+      "content_length": 770
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d9%88%d8%b1%d8%b4-%d8%b1%d8%ad%d9%84%d8%a9-%d8%b9%d8%a8%d8%b1-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%a5%d9%85%d8%a7%d9%85-%d9%88%d8%b1%d8%b4-%d8%b9%d9%86-%d9%86",
+      "post_id": 7349,
+      "title": "مصحف ورش- رواية الإمام ورش عن نافع بضبط وإتقان",
+      "content_length": 759
+    },
+    {
+      "path": "/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%ad%d8%b5%d8%b1%d9%8a-%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%85-%d9%84%d9%84%d8%a7%d8%b7%d9%81%d8%a7%d9%84-mp3",
+      "post_id": 6495,
+      "title": "تحميل المصحف المعلم للحصري مع التكرار",
+      "content_length": 365
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d9%8a%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d9%85%d8%b9-%d8%b9%d9%84%d8%a7%d9%85%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b1%d9%82%d9%8a%d9%85",
+      "post_id": 6759,
+      "title": "سورة يس مكتوبة كاملة مع علامات الترقيم: تلاوة دقيقة وواضحة",
+      "content_length": 6930
+    },
+    {
+      "path": "/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d8%ac%d9%88%d8%af%d8%a9-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9",
+      "post_id": 7323,
+      "title": "تحميل القرآن الكريم pdf جودة عالية",
+      "content_length": 1889
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%ac%d9%85%d8%a7%d9%87%d9%8a%d8%b1%d9%8a%d8%a9-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d9%82%d8%a7%d9%84%d9%88%d9%86-%d8%b9%d9%86-%d9%86%d8%a7%d9%81%d8%b9-%d8%a7",
+      "post_id": 7315,
+      "title": "مصحف الجماهيرية برواية قالون عن نافع المدني",
+      "content_length": 69
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%ac%d9%8a%d8%a8-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d9%87-%d8%ad%d9%81%d8%b5-%d9%82%d8%b1%d8%a7%d8%a1%d9%87-%d8%a7%d9%88%d9%86-%d9%84%d8%a7%d9%8a%d9%86-%d9%85%d8%ac",
+      "post_id": 7537,
+      "title": "مصحف الجيب بروايه حفص قراءه اون لاين مجموعه واسعه من المصاحف",
+      "content_length": 99
+    },
+    {
+      "path": "/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%ac%d8%b2%d8%a1-%d8%b9%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8-%d8%a8%d8%ae%d8%b7-%d8%a7%d9%84%d9%83%d8%a8%d9%8a%d8%b1",
+      "post_id": 7310,
+      "title": "تحميل جزء عم مكتوب بخط الكبيرالجزء الثلاثون جزء عم pdf",
+      "content_length": 2413
+    },
+    {
+      "path": "/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a7%d9%84%d8%ac%d8%b2%d8%a1-%d8%a7%d9%84%d8%ab%d9%84%d8%a7%d8%ab%d9%88%d9%86-%d8%ac%d8%b2",
+      "post_id": 7288,
+      "title": "تحميل القرآن الكريم الجزء الثلاثون جزء عم pdf",
+      "content_length": 2413
+    },
+    {
+      "path": "/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%aa%d8%ac%d9%88%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%84%d9%88%d9%86",
+      "post_id": 6960,
+      "title": "تحميل المصحف الملون نسخة جديدة PDF – طبعة فاخرة بجودة رهيبة",
+      "content_length": 442
+    },
+    {
+      "path": "/%d8%ac%d8%b2%d8%a1-%d8%b9%d9%85-%d9%83%d8%a7%d9%85%d9%84-%d9%85%d9%86-%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%aa%d8%ac%d9%88%d9%8a%d8%af-%d9%85%d9%84%d9%88%d9%86",
+      "post_id": 7287,
+      "title": "جزء عم كامل من مصحف التجويد - ملون",
+      "content_length": 1651
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%82%d8%b1%d8%a9-mp3",
+      "post_id": 7303,
+      "title": "سورة البقرة mp3 تحميل واستماع",
+      "content_length": 693
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%82%d8%b1%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81",
+      "post_id": 7300,
+      "title": "سورة البقرة مكتوبة بالتشكيل بخط كبير",
+      "content_length": 54893
+    },
+    {
+      "path": "/%d8%ac%d8%b2%d8%a1-%d8%b9%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8-%d8%a8%d8%ae%d8%b7-%d8%a7%d9%84%d9%83%d8%a8%d9%8a%d8%b1",
+      "post_id": 7284,
+      "title": "جزء عم مكتوب بخط الكبير-نسخة مخصصة لكبار السن وضعاف البصر",
+      "content_length": 2718
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b1%d8%b3%d9%84%d8%a7%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%ae%d8%a7%d8%b5%d9%8a%d8%a9",
+      "post_id": 7278,
+      "title": "سورة المرسلات مكتوبة بخط كبير مع خاصية الاستماع والترجمة الإنجليزية",
+      "content_length": 7886
+    },
+    {
+      "path": "/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d9%83%d8%a7%d9%85%d9%84-%d8%a8%d8%af%d9%88%d9%86-%d8%a7%d9%86%d8%aa%d8%b1%d9%86%d8%aa",
+      "post_id": 7263,
+      "title": "تحميل القرآن الكريم كامل بدون انترنت",
+      "content_length": 1832
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d9%88%d8%b1%d8%b4-%d8%b9%d9%86-%d9%86%d8%a7%d9%81%d8%b9-%d9%88%d9%86%d8%b3%d8%ae%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a7%d9%84",
+      "post_id": 7257,
+      "title": "مصحف ورش عن نافع ونسخة القرآن الكريم المخصصة للموبايل",
+      "content_length": 3124
+    },
+    {
+      "path": "/%d9%85%d8%b5%d8%ad%d9%81-%d9%88%d8%b1%d8%b4-%d8%b9%d9%86-%d9%86%d8%a7%d9%81%d8%b9",
+      "post_id": 7247,
+      "title": "مصحف ورش عن نافع ونسخة القرآن الكريم المخصصة للموبايل",
+      "content_length": 3124
+    },
+    {
+      "path": "/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d9%82%d8%a7%d9%84%d9%88%d9%86-pdf",
+      "post_id": 7244,
+      "title": "تحميل مصحف قالون PDF مع نسخة جزء عم للحفظ",
+      "content_length": 3097
+    },
+    {
+      "path": "/%d8%ac%d8%b2%d8%a1-%d8%b9%d9%85-%d9%84%d9%84%d8%ad%d9%81%d8%b8",
+      "post_id": 7248,
+      "title": "تحميل مصحف قالون PDF مع نسخة جزء عم للحفظ",
+      "content_length": 3089
+    },
+    {
+      "path": "/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d9%88%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%aa%d8%ac%d9%88%d9%8a%d8%af",
+      "post_id": 7240,
+      "title": "تحميل مصحف المدينة ومصحف التجويد",
+      "content_length": 3435
+    },
+    {
+      "path": "/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d9%83%d8%a7%d9%85%d9%84%d8%a7%d9%8b-pdf-%d8%a8%d8%af%d9%88%d9%86-%d9%86%d8%aa",
+      "post_id": 7237,
+      "title": "تنزيل القرآن الكريم كاملاً PDF بدون نت",
+      "content_length": 1501
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d8%b4%d9%82%d8%a7%d9%82-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d8%ac",
+      "post_id": 7230,
+      "title": "سورة الانشقاق مكتوبة بخط كبير مع الترجمة الإنجليزية والاستماع",
+      "content_length": 4369
+    },
+    {
+      "path": "/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-pdf-%d8%a8%d8%ac%d9%88%d8%af%d8%a9-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9",
+      "post_id": 6954,
+      "title": "تحميل المصحف بصيغة PDF بجودة عالية من طبعة رسمية معتمدة",
+      "content_length": 597
+    },
+    {
+      "path": "/%d8%a7%d8%b3%d8%aa%d9%85%d8%b9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a8%d8%b5%d9%88%d8%aa-%d8%a3%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%a8%d8%b4",
+      "post_id": 7019,
+      "title": "استمع إلى القرآن الكريم بصوت أحمد البشر بجودة عالية",
+      "content_length": 5652
+    }
+  ],
+  "quranvoice_only_sample": [
+    {
+      "path": "/",
+      "post_id": "7319",
+      "status": "draft",
+      "title": "تحميل كتاب مصحف التجويد الملون pdf"
+    },
+    {
+      "path": "/%d8%a7%d9%84%d8%a8%d8%a7%d8%ad%d8%ab-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86%d9%8a",
+      "post_id": "4043",
+      "status": "publish",
+      "title": "الباحث القرآني"
+    },
+    {
+      "path": "/%d8%ad%d8%af%d9%8a%d8%ab-%d9%84%d9%8a%d8%a4%d8%aa%d9%8a%d9%86-%d9%8a%d9%88%d9%85-%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d9%85%d8%a9-%d8%a8%d8%a7%d9%84%d8%b9%d8%b8%d9%8a%d9%85-%d8%a7%d9%84%d8%b7%d9%88%d9%8a",
+      "post_id": "4044",
+      "status": "publish",
+      "title": "حديث ليؤتين يوم القيامة بالعظيم الطويل الأكول الشروب فلا يزن عند الله جناح بعوضة"
+    },
+    {
+      "path": "/%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d8%aa%d8%b1%d8%ac%d9%85-%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-%e7%bf%bb%e8%ad%af%e5%8f%a4%e8%98%ad%e7%b6%93-%e4%b8%ad%e6%96%87%d9%85",
+      "post_id": "4046",
+      "status": "publish",
+      "title": "المصحف المترجم - الصينية | 翻譯古蘭經-中文|مصطفى إسماعيل - ترجمة للصينية |神圣的《古兰经》"
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%ad%d9%82%d8%a7%d9%81-%d8%a7%d9%84%d8%a2%d9%8a%d8%a9-29-35-%d8%a7%d9%84%d8%ad%d8%b3%d9%86-%d8%a8%d8%b1%d8%b9%d9%8a%d8%a9-%d8%aa%d9%84",
+      "post_id": "4070",
+      "status": "publish",
+      "title": "سورة الأحقاف - الآية [29 - 35] الحسن برعية | تلاوات الاطفال"
+    },
+    {
+      "path": "/%d8%b3%d8%b9%d9%88%d8%af-%d8%a7%d9%84%d9%81%d8%a7%d9%8a%d8%b2-%d8%a7%d9%84%d8%b1%d9%82%d9%8a%d8%a9-%d8%a7%d9%84%d8%b4%d8%b1%d8%b9%d9%8a%d8%a9-mp3",
+      "post_id": "4296",
+      "status": "publish",
+      "title": "سعود الفايز الرقية الشرعية mp3"
+    },
+    {
+      "path": "/%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d8%aa%d8%b1%d8%ac%d9%85-%d8%a7%d9%84%d8%a3%d9%88%d9%8a%d8%ba%d9%88%d8%b1%d9%8a%d8%a9-kuran-i-kerimin-anlamini-uygur-diline-cevirerek-okuma",
+      "post_id": "4361",
+      "status": "publish",
+      "title": "المصحف المترجم - الأويغورية | Kur'an-ı Kerim'in anlamını Uygur diline çevirerek okuma"
+    },
+    {
+      "path": "/4520-2",
+      "post_id": "4520",
+      "status": "publish",
+      "title": ""
+    },
+    {
+      "path": "/4521-2",
+      "post_id": "4521",
+      "status": "publish",
+      "title": ""
+    },
+    {
+      "path": "/4522-2",
+      "post_id": "4522",
+      "status": "publish",
+      "title": ""
+    },
+    {
+      "path": "/4523-2",
+      "post_id": "4523",
+      "status": "publish",
+      "title": ""
+    },
+    {
+      "path": "/4524-2",
+      "post_id": "4524",
+      "status": "publish",
+      "title": ""
+    },
+    {
+      "path": "/4539-2",
+      "post_id": "4539",
+      "status": "publish",
+      "title": ""
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%88%d8%a7%d9%82%d8%b9%d8%a9-%d8%a7%d9%84%d8%a2%d9%8a%d8%a9-10-57-%d8%b3%d8%b9%d8%af-%d8%a7%d9%84%d9%82%d8%b1%d9%86%d9%8a-%d8%aa%d9%84%d8%a7%d9%88%d8%a7-2",
+      "post_id": "4676",
+      "status": "publish",
+      "title": "سورة الواقعة - الآية [10 - 57] سعد القرني | تلاوات الاطفال"
+    },
+    {
+      "path": "/wadie-elyamani-beautiful-quran-recitation-%d9%88%d8%af%d9%8a%d8%b9-%d8%a7%d9%84%d9%8a%d9%85%d9%86%d9%8a-%d9%82%d8%a7%d8%b1%d8%a6-%d9%85%d9%86-%d8%af%d9%88%d9%84%d8%a9-%d8%a7%d9%84%d9%8a-2",
+      "post_id": "4677",
+      "status": "publish",
+      "title": "Wadie Elyamani / Beautiful Quran recitation وديع اليمني قارئ من دولة اليمن"
+    },
+    {
+      "path": "/%d9%85%d8%ae%d8%aa%d8%b5%d8%b1-%d8%b5%d8%ad%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a-%d9%85%d8%ae%d8%aa%d8%b5%d8%b1-%d8%a7%d9%84%d8%b2%d8%a8%d9%8a%d8%af%d9%8a-pdf-2",
+      "post_id": "4678",
+      "status": "publish",
+      "title": "مختصر صحيح البخاري ( مختصر الزبيدي )pdf"
+    },
+    {
+      "path": "/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d9%83%d8%a7%d9%85%d9%84-%d9%85%d9%83%d8%aa%d9%88-2",
+      "post_id": "4679",
+      "status": "publish",
+      "title": "القرآن الكريم pdf تحميل المصحف كامل مكتوب بخط كبير pdf تنزيل المصحف كامل للقراءة PDF"
+    },
+    {
+      "path": "/%d8%a7%d9%84%d8%af%d8%b9%d8%a7%d8%a1-%d9%85%d9%86-%d8%a7%d9%84%d9%83%d8%aa%d8%a7%d8%a8-%d9%88%d8%a7%d9%84%d8%b3%d9%86%d8%a9-%d8%a7%d9%84%d8%af%d8%b9%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%b3%d8%aa%d8%ac-2",
+      "post_id": "4680",
+      "status": "publish",
+      "title": "الدعاء من الكتاب والسنة | الدعاء المستجاب -سعيد بن علي بن وهف القحطاني"
+    },
+    {
+      "path": "/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d9%83%d8%aa%d8%a7%d8%a8-%d8%b5%d8%ad%d9%8a%d8%ad-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a-pdf_-%d8%a7%d9%84%d8%a8%d8%ae%d8%a7%d8%b1%d9%8a_-%d8%b5%d8%ad%d9%8a%d8%ad-2",
+      "post_id": "4681",
+      "status": "publish",
+      "title": "تحميل كتاب صحيح البخاري PDF_ البخاري_ صحيح البخاري _تنزيل صحيح البخاري بدون نت _ تحميل صحيح البخاري كامل"
+    },
+    {
+      "path": "/%d8%a3%d8%b1%d9%88%d8%b9-%d9%85%d8%a7-%d8%b3%d9%85%d8%b9%d8%aa-%d9%81%d9%8a-%d8%a7%d9%84%d9%86%d8%b5%d8%ad-%d8%aa%d8%a7%d8%a6%d9%8a%d8%a9-%d8%a3%d8%a8%d9%88-%d8%a5%d8%b3%d8%ad%d8%a7%d9%82-%d8%a7-2",
+      "post_id": "4682",
+      "status": "publish",
+      "title": "أروع ما سمعت في النصح | تائية أبو إسحاق الإلبيري"
+    },
+    {
+      "path": "/%d8%af%d8%b9%d8%a7%d8%a1-%d8%a7%d9%84%d9%82%d9%86%d9%88%d8%aa-%d8%aa%d9%88%d9%81%d9%8a%d9%82-%d8%a7%d9%84%d8%b5%d8%a7%d9%8a%d8%ba-%d8%a3%d8%af%d8%b9%d9%8a%d8%a9-%d9%85%d8%ae%d8%aa%d8%a7%d8%b1%d8%a9-2",
+      "post_id": "4683",
+      "status": "publish",
+      "title": "دعاء القنوت توفيق الصايغ / أدعية مختارة"
+    },
+    {
+      "path": "/%d8%a3%d9%8e%d8%ba%d9%8a%d8%a8-%d9%88%d9%8e%d8%b0%d9%88-%d8%a7%d9%84%d9%84%d8%b7%d8%a7%d8%a6%d9%81-%d9%84%d8%a7-%d9%8a%d9%8e%d8%ba%d9%8a%d8%a8-%d9%88%d9%8e%d8%a3%d9%8e%d8%b1%d8%ac%d9%88%d9%87-%d8%b1-2",
+      "post_id": "4684",
+      "status": "publish",
+      "title": "أَغيب وَذو اللطائف لا يَغيب وَأَرجوه رجاء لا يخيب"
+    },
+    {
+      "path": "/%d8%a3%d9%86%d8%a7-%d8%a7%d9%84%d8%b9%d8%a8%d8%af-%d9%85%d8%b4%d8%a7%d8%b1%d9%8a-%d8%b1%d8%a7%d8%b4%d8%af-%d8%a7%d9%84%d8%b9%d9%81%d8%a7%d8%b3%d9%8a-2",
+      "post_id": "4685",
+      "status": "publish",
+      "title": "أنا العبد | مشاري راشد العفاسي"
+    },
+    {
+      "path": "/%d9%87%d9%84-%d8%b3%d9%85%d8%b9%d8%aa-%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%82%d8%b1%d8%a9-%d8%a8%d8%b7%d8%b1%d9%8a%d9%82%d8%a9-%d8%a7%d9%84%d8%b2%d9%85%d8%b2%d9%85%d8%a9-%d9%81%d9%8a-41-2",
+      "post_id": "4686",
+      "status": "publish",
+      "title": "هل سمعت سورة البقرة بطريقة الزمزمة في 41 دقيقة ؟ مشاري راشد العفاسي"
+    },
+    {
+      "path": "/%d8%b1%d9%88%d8%a7%d8%a6%d9%80%d8%b9-%d8%a7%d9%84%d9%80%d9%82%d9%80%d8%b5%d8%a7%d8%a6%d9%80%d8%af-%d8%b9%d9%80%d8%a8%d9%80%d8%af%d8%a7%d9%84%d9%80%d9%88%d8%a7%d8%ad%d8%af-%d8%a7%d9%84%d9%85%d9%80-2",
+      "post_id": "4687",
+      "status": "publish",
+      "title": "روائـع الـقـصائـد عـبـدالـواحد المـغربـي عالية الوضوح MP3 HQ"
+    },
+    {
+      "path": "/surah-ibrahim-14-40-52-khalid-al-jalil-beautiful-quran-recitation-2",
+      "post_id": "4688",
+      "status": "publish",
+      "title": "Surah Ibrahim [14: 40-52] Khalid Al-Jalil / Beautiful Quran recitation"
+    },
+    {
+      "path": "/%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d8%ae%d8%a7%d8%b4%d8%b9%d8%a9-%d8%a7%d9%84%d9%85%d8%ae%d8%aa%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-2",
+      "post_id": "4689",
+      "status": "publish",
+      "title": "تلاوات خاشعة - المختارات - القرآن الكريم تحميل و استماع"
+    },
+    {
+      "path": "/%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d8%ae%d8%a7%d8%b4%d8%b9%d8%a9-%d8%b1%d9%85%d8%b6%d8%a7%d9%86-%d9%83%d8%b1%d9%8a%d9%85-%d8%a7%d8%b4%d9%87%d8%b1-%d9%82%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d9%82-2",
+      "post_id": "4690",
+      "status": "publish",
+      "title": "تلاوات خاشعة | رمضان كريم| اشهر قراء القران الكريم فى شهر رمضان المبارك"
+    },
+    {
+      "path": "/%d8%a3%d9%86%d8%b4%d9%88%d8%af%d8%a9-%d8%a8%d9%83-%d8%a3%d8%b3%d8%aa%d8%ac%d9%8a%d8%b1-%d9%88%d9%85%d9%86-%d9%8a%d8%ac%d9%8a%d8%b1-%d8%b3%d9%88%d8%a7%d9%83-2",
+      "post_id": "4691",
+      "status": "publish",
+      "title": "أنشودة بك أستجير ومن يجير سواك"
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b2%d9%85%d8%b1-%d8%a7%d9%84%d8%a2%d9%8a%d8%a9-6-9-%d8%b3%d9%84%d9%85%d8%a7%d9%86-%d8%a7%d9%84%d8%b9%d8%aa%d9%8a%d8%a8%d9%8a-%d8%aa%d9%84%d8%a7%d9%88-2",
+      "post_id": "4692",
+      "status": "publish",
+      "title": "سورة الزمر - الآية [6 - 9] سلمان العتيبي / تلاوات خاشعة"
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d8%a8%d8%b1%d8%a7%d9%87%d9%8a%d9%85-%d8%a7%d9%84%d8%a2%d9%8a%d8%a9-35-41-%d9%85%d9%86%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d8%b3%d8%a7%d9%84%d9%85%d9%8a-2",
+      "post_id": "4693",
+      "status": "publish",
+      "title": "سورة ابراهيم - الآية [35 - 41] منصور السالمي / تلاوات خاشعة"
+    },
+    {
+      "path": "/%d8%af%d8%b9%d8%a7%d8%a1-%d8%ae%d8%aa%d9%85-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%b1%d8%a7%d9%85%d9%8a-%d8%a7%d9%84%d8%af%d8%b9%d9%8a%d8%b3-2",
+      "post_id": "4694",
+      "status": "publish",
+      "title": "دعاء ختم القرآن | رامي الدعيس"
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b2%d9%85%d8%b1-%d8%a7%d9%84%d8%a2%d9%8a%d8%a9-53-64-%d8%ae%d8%a7%d9%84%d8%af-%d8%a7%d9%84%d8%ac%d9%84%d9%8a%d9%84-%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-2",
+      "post_id": "4695",
+      "status": "publish",
+      "title": "سورة الزمر - الآية [53 - 64] خالد الجليل / تلاوات خاشعة"
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d9%82-%d8%a7%d9%84%d8%a2%d9%8a%d8%a9-16-35-%d9%85%d8%ad%d9%85%d8%af-%d8%b7%d9%87-%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%b7%d9%81%d8%a7%d9%84-2",
+      "post_id": "4696",
+      "status": "publish",
+      "title": "سورة ق - الآية [16 - 35] محمد طه | تلاوات الاطفال"
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d9%85%d8%b1%d9%8a%d9%85-%d8%a7%d9%84%d8%a2%d9%8a%d8%a9-66-98-%d9%8a%d9%88%d8%b3%d9%81-%d9%83%d8%a7%d9%84%d9%88-%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7-2",
+      "post_id": "4697",
+      "status": "publish",
+      "title": "سورة مريم - الآية [66 - 98] يوسف كالو | تلاوات الاطفال"
+    },
+    {
+      "path": "/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%ad%d9%82%d8%a7%d9%81-%d8%a7%d9%84%d8%a2%d9%8a%d8%a9-29-35-%d8%a7%d9%84%d8%ad%d8%b3%d9%86-%d8%a8%d8%b1%d8%b9%d9%8a%d8%a9-%d8%aa%d9%84-2",
+      "post_id": "4698",
+      "status": "publish",
+      "title": "سورة الأحقاف - الآية [29 - 35] الحسن برعية | تلاوات الاطفال"
+    },
+    {
+      "path": "/%d8%a3%d8%b0%d9%83%d8%a7%d8%b1-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad-%d9%85%d8%b4%d8%a7%d8%b1%d9%8a-%d8%a7%d9%84%d8%b9%d9%81%d8%a7%d8%b3%d9%8a-2",
+      "post_id": "4699",
+      "status": "publish",
+      "title": "أذكار الصباح | مشاري العفاسي"
+    },
+    {
+      "path": "/%d8%a3%d8%b0%d9%83%d8%a7%d8%b1-%d8%a7%d9%84%d9%85%d8%b3%d8%a7%d8%a1-%d9%81%d8%a7%d8%b1%d8%b3-%d8%b9%d8%a8%d8%a7%d8%af-2",
+      "post_id": "4700",
+      "status": "publish",
+      "title": "أذكار المساء | فارس عباد"
+    },
+    {
+      "path": "/%d8%a3%d8%b0%d9%83%d8%a7%d8%b1-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad-%d9%81%d8%a7%d8%b1%d8%b3-%d8%b9%d8%a8%d8%a7%d8%af-2",
+      "post_id": "4701",
+      "status": "publish",
+      "title": "أذكار الصباح | فارس عباد"
+    },
+    {
+      "path": "/%d8%a3%d8%b0%d9%83%d8%a7%d8%b1-%d8%a7%d9%84%d9%8a%d9%88%d9%85-%d8%a3%d8%b0%d9%83%d8%a7%d8%b1-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad-%d9%88%d8%a7%d9%84%d9%85%d8%b3%d8%a7%d8%a1-%d9%86%d8%a7%d8%b5%d8%b1-2",
+      "post_id": "4702",
+      "status": "publish",
+      "title": "أذكار اليوم | أذكار الصباح والمساء| ناصر القماطي"
+    },
+    {
+      "path": "/%d8%a3%d8%b0%d9%83%d8%a7%d8%b1-%d8%a7%d9%84%d9%85%d8%b3%d8%a7%d8%a1-%d9%85%d8%ad%d9%85%d8%af-%d8%ac%d8%a8%d8%b1%d9%8a%d9%84-2",
+      "post_id": "4703",
+      "status": "publish",
+      "title": "أذكار المساء| محمد جبريل"
+    },
+    {
+      "path": "/%d8%a3%d8%b0%d9%83%d8%a7%d8%b1-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad-%d9%85%d8%ad%d9%85%d8%af-%d8%ac%d8%a8%d8%b1%d9%8a%d9%84-2",
+      "post_id": "4704",
+      "status": "publish",
+      "title": "أذكار الصباح | محمد جبريل"
+    },
+    {
+      "path": "/%d9%85%d8%ad%d9%85%d8%af-%d8%b5%d8%af%d9%8a%d9%82-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d8%a7%d9%88%d9%8a-%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d9%86%d8%a7%d8%af%d8%b1%d8%a9-2",
+      "post_id": "4706",
+      "status": "publish",
+      "title": "محمد صديق المنشاوي| تلاوات نادرة"
+    },
+    {
+      "path": "/%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d8%ae%d8%a7%d8%b4%d8%b9%d8%a9-%d9%85%d8%a7%d8%ac%d8%af-%d8%a7%d9%84%d8%b2%d8%a7%d9%85%d9%84-2",
+      "post_id": "4707",
+      "status": "publish",
+      "title": "تلاوات خاشعة | ماجد الزامل"
+    },
+    {
+      "path": "/%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d8%ae%d8%a7%d8%b4%d8%b9%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d9%85%d8%ae%d8%aa%d8%a7%d8%b1%d8%a9-2",
+      "post_id": "4708",
+      "status": "publish",
+      "title": "تلاوات خاشعة | مجموعة مختارة"
+    },
+    {
+      "path": "/%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d8%ae%d8%a7%d8%b4%d8%b9%d8%a9-%d8%a7%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%ad%d9%85%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%b1-2",
+      "post_id": "4709",
+      "status": "publish",
+      "title": "تلاوات خاشعة| احمد الحمادي | القران الكريم تحميل واستماع"
+    },
+    {
+      "path": "/%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d8%ae%d8%a7%d8%b4%d8%b9%d8%a9-%d8%a7%d8%ad%d9%85%d8%af-%d8%a7%d9%84%d8%b9%d8%ac%d9%85%d9%8a-2",
+      "post_id": "4710",
+      "status": "publish",
+      "title": "تلاوات خاشعة | احمد العجمي"
+    },
+    {
+      "path": "/%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d8%ae%d8%a7%d8%b4%d8%b9%d8%a9-%d9%87%d8%a7%d8%af%d9%8a-%d8%a2%d9%84-%d8%b9%d8%b3%d9%83%d8%b1-2",
+      "post_id": "4711",
+      "status": "publish",
+      "title": "تلاوات خاشعة | هادي آل عسكر"
+    },
+    {
+      "path": "/%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d8%ae%d8%a7%d8%b4%d8%b9%d8%a9-%d9%82%d8%a7%d8%b3%d9%85-%d9%81%d8%b6%d8%a7%d8%a6%d9%84-2",
+      "post_id": "4712",
+      "status": "publish",
+      "title": "تلاوات خاشعة | قاسم فضائل"
+    },
+    {
+      "path": "/%d8%aa%d9%84%d8%a7%d9%88%d8%a7%d8%aa-%d8%ae%d8%a7%d8%b4%d8%b9%d8%a9-%d9%85%d8%a7%d9%87%d8%b1-%d8%a7%d9%84%d9%85%d8%b9%d9%8a%d9%82%d9%84%d9%8a-2",
+      "post_id": "4713",
+      "status": "publish",
+      "title": "تلاوات خاشعة | ماهر المعيقلي"
+    }
+  ]
+}

@@ -11,3 +11,17 @@ node_modules/
 # OS/editor
 .DS_Store
 Thumbs.db
+
+# local scratch scripts
+scripts/_*
+scripts/apply_clean2.mjs
+scripts/apply_mushaf_pilot.mjs
+scripts/build.base.mjs
+scripts/build_fixed.mjs
+scripts/fix_*.mjs
+scripts/fix_*.py
+scripts/inspect_header.mjs
+scripts/make_clean.*
+scripts/patch_build.mjs
+scripts/verify_mushaf.mjs
+

@@ -1,0 +1,51 @@
+{
+  "number": 95,
+  "name": "At-Tin",
+  "arabicName": "سُورَةُ التِّينِ",
+  "englishName": "At-Tin",
+  "englishNameTranslation": "The Fig",
+  "revelationType": "Meccan",
+  "numberOfAyahs": 8,
+  "ayahs": [
+    {
+      "numberInSurah": 1,
+      "text": "بِّسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلتِّينِ وَٱلزَّيْتُونِ",
+      "en": "By the fig and the olive"
+    },
+    {
+      "numberInSurah": 2,
+      "text": "وَطُورِ سِينِينَ",
+      "en": "And [by] Mount Sinai"
+    },
+    {
+      "numberInSurah": 3,
+      "text": "وَهَٰذَا ٱلْبَلَدِ ٱلْأَمِينِ",
+      "en": "And [by] this secure city [Makkah],"
+    },
+    {
+      "numberInSurah": 4,
+      "text": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِىٓ أَحْسَنِ تَقْوِيمٍۢ",
+      "en": "We have certainly created man in the best of stature;"
+    },
+    {
+      "numberInSurah": 5,
+      "text": "ثُمَّ رَدَدْنَٰهُ أَسْفَلَ سَٰفِلِينَ",
+      "en": "Then We return him to the lowest of the low,"
+    },
+    {
+      "numberInSurah": 6,
+      "text": "إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍۢ",
+      "en": "Except for those who believe and do righteous deeds, for they will have a reward uninterrupted."
+    },
+    {
+      "numberInSurah": 7,
+      "text": "فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ",
+      "en": "So what yet causes you to deny the Recompense?"
+    },
+    {
+      "numberInSurah": 8,
+      "text": "أَلَيْسَ ٱللَّهُ بِأَحْكَمِ ٱلْحَٰكِمِينَ",
+      "en": "Is not Allah the most just of judges?"
+    }
+  ]
+}

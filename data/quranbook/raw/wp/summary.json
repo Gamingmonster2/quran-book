@@ -1,0 +1,25 @@
+{
+  "posts": {
+    "total": 862,
+    "fetched": 862
+  },
+  "pages": {
+    "total": 11,
+    "fetched": 11
+  },
+  "categories": {
+    "total": 549,
+    "fetched": 549
+  },
+  "tags": {
+    "total": 556,
+    "fetched": 556
+  },
+  "users": {
+    "total": 3,
+    "fetched": 3
+  },
+  "media": {
+    "total": 356
+  }
+}

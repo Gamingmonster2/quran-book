@@ -1,0 +1,261 @@
+{
+  "number": 77,
+  "name": "Al-Mursalaat",
+  "arabicName": "سُورَةُ المُرۡسَلَاتِ",
+  "englishName": "Al-Mursalaat",
+  "englishNameTranslation": "The Emissaries",
+  "revelationType": "Meccan",
+  "numberOfAyahs": 50,
+  "ayahs": [
+    {
+      "numberInSurah": 1,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلْمُرْسَلَٰتِ عُرْفًۭا",
+      "en": "By those [winds] sent forth in gusts"
+    },
+    {
+      "numberInSurah": 2,
+      "text": "فَٱلْعَٰصِفَٰتِ عَصْفًۭا",
+      "en": "And the winds that blow violently"
+    },
+    {
+      "numberInSurah": 3,
+      "text": "وَٱلنَّٰشِرَٰتِ نَشْرًۭا",
+      "en": "And [by] the winds that spread [clouds]"
+    },
+    {
+      "numberInSurah": 4,
+      "text": "فَٱلْفَٰرِقَٰتِ فَرْقًۭا",
+      "en": "And those [angels] who bring criterion"
+    },
+    {
+      "numberInSurah": 5,
+      "text": "فَٱلْمُلْقِيَٰتِ ذِكْرًا",
+      "en": "And those [angels] who deliver a message"
+    },
+    {
+      "numberInSurah": 6,
+      "text": "عُذْرًا أَوْ نُذْرًا",
+      "en": "As justification or warning,"
+    },
+    {
+      "numberInSurah": 7,
+      "text": "إِنَّمَا تُوعَدُونَ لَوَٰقِعٌۭ",
+      "en": "Indeed, what you are promised is to occur."
+    },
+    {
+      "numberInSurah": 8,
+      "text": "فَإِذَا ٱلنُّجُومُ طُمِسَتْ",
+      "en": "So when the stars are obliterated"
+    },
+    {
+      "numberInSurah": 9,
+      "text": "وَإِذَا ٱلسَّمَآءُ فُرِجَتْ",
+      "en": "And when the heaven is opened"
+    },
+    {
+      "numberInSurah": 10,
+      "text": "وَإِذَا ٱلْجِبَالُ نُسِفَتْ",
+      "en": "And when the mountains are blown away"
+    },
+    {
+      "numberInSurah": 11,
+      "text": "وَإِذَا ٱلرُّسُلُ أُقِّتَتْ",
+      "en": "And when the messengers' time has come..."
+    },
+    {
+      "numberInSurah": 12,
+      "text": "لِأَىِّ يَوْمٍ أُجِّلَتْ",
+      "en": "For what Day was it postponed?"
+    },
+    {
+      "numberInSurah": 13,
+      "text": "لِيَوْمِ ٱلْفَصْلِ",
+      "en": "For the Day of Judgement."
+    },
+    {
+      "numberInSurah": 14,
+      "text": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلْفَصْلِ",
+      "en": "And what can make you know what is the Day of Judgement?"
+    },
+    {
+      "numberInSurah": 15,
+      "text": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "en": "Woe, that Day, to the deniers."
+    },
+    {
+      "numberInSurah": 16,
+      "text": "أَلَمْ نُهْلِكِ ٱلْأَوَّلِينَ",
+      "en": "Did We not destroy the former peoples?"
+    },
+    {
+      "numberInSurah": 17,
+      "text": "ثُمَّ نُتْبِعُهُمُ ٱلْءَاخِرِينَ",
+      "en": "Then We will follow them with the later ones."
+    },
+    {
+      "numberInSurah": 18,
+      "text": "كَذَٰلِكَ نَفْعَلُ بِٱلْمُجْرِمِينَ",
+      "en": "Thus do We deal with the criminals."
+    },
+    {
+      "numberInSurah": 19,
+      "text": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "en": "Woe, that Day, to the deniers."
+    },
+    {
+      "numberInSurah": 20,
+      "text": "أَلَمْ نَخْلُقكُّم مِّن مَّآءٍۢ مَّهِينٍۢ",
+      "en": "Did We not create you from a liquid disdained?"
+    },
+    {
+      "numberInSurah": 21,
+      "text": "فَجَعَلْنَٰهُ فِى قَرَارٍۢ مَّكِينٍ",
+      "en": "And We placed it in a firm lodging"
+    },
+    {
+      "numberInSurah": 22,
+      "text": "إِلَىٰ قَدَرٍۢ مَّعْلُومٍۢ",
+      "en": "For a known extent."
+    },
+    {
+      "numberInSurah": 23,
+      "text": "فَقَدَرْنَا فَنِعْمَ ٱلْقَٰدِرُونَ",
+      "en": "And We determined [it], and excellent [are We] to determine."
+    },
+    {
+      "numberInSurah": 24,
+      "text": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "en": "Woe, that Day, to the deniers."
+    },
+    {
+      "numberInSurah": 25,
+      "text": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ كِفَاتًا",
+      "en": "Have We not made the earth a container"
+    },
+    {
+      "numberInSurah": 26,
+      "text": "أَحْيَآءًۭ وَأَمْوَٰتًۭا",
+      "en": "Of the living and the dead?"
+    },
+    {
+      "numberInSurah": 27,
+      "text": "وَجَعَلْنَا فِيهَا رَوَٰسِىَ شَٰمِخَٰتٍۢ وَأَسْقَيْنَٰكُم مَّآءًۭ فُرَاتًۭا",
+      "en": "And We placed therein lofty, firmly set mountains and have given you to drink sweet water."
+    },
+    {
+      "numberInSurah": 28,
+      "text": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "en": "Woe, that Day, to the deniers."
+    },
+    {
+      "numberInSurah": 29,
+      "text": "ٱنطَلِقُوٓا۟ إِلَىٰ مَا كُنتُم بِهِۦ تُكَذِّبُونَ",
+      "en": "[They will be told], \"Proceed to that which you used to deny."
+    },
+    {
+      "numberInSurah": 30,
+      "text": "ٱنطَلِقُوٓا۟ إِلَىٰ ظِلٍّۢ ذِى ثَلَٰثِ شُعَبٍۢ",
+      "en": "Proceed to a shadow [of smoke] having three columns"
+    },
+    {
+      "numberInSurah": 31,
+      "text": "لَّا ظَلِيلٍۢ وَلَا يُغْنِى مِنَ ٱللَّهَبِ",
+      "en": "[But having] no cool shade and availing not against the flame.\""
+    },
+    {
+      "numberInSurah": 32,
+      "text": "إِنَّهَا تَرْمِى بِشَرَرٍۢ كَٱلْقَصْرِ",
+      "en": "Indeed, it throws sparks [as huge] as a fortress,"
+    },
+    {
+      "numberInSurah": 33,
+      "text": "كَأَنَّهُۥ جِمَٰلَتٌۭ صُفْرٌۭ",
+      "en": "As if they were yellowish [black] camels."
+    },
+    {
+      "numberInSurah": 34,
+      "text": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "en": "Woe, that Day, to the deniers."
+    },
+    {
+      "numberInSurah": 35,
+      "text": "هَٰذَا يَوْمُ لَا يَنطِقُونَ",
+      "en": "This is a Day they will not speak,"
+    },
+    {
+      "numberInSurah": 36,
+      "text": "وَلَا يُؤْذَنُ لَهُمْ فَيَعْتَذِرُونَ",
+      "en": "Nor will it be permitted for them to make an excuse."
+    },
+    {
+      "numberInSurah": 37,
+      "text": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "en": "Woe, that Day, to the deniers."
+    },
+    {
+      "numberInSurah": 38,
+      "text": "هَٰذَا يَوْمُ ٱلْفَصْلِ ۖ جَمَعْنَٰكُمْ وَٱلْأَوَّلِينَ",
+      "en": "This is the Day of Judgement; We will have assembled you and the former peoples."
+    },
+    {
+      "numberInSurah": 39,
+      "text": "فَإِن كَانَ لَكُمْ كَيْدٌۭ فَكِيدُونِ",
+      "en": "So if you have a plan, then plan against Me."
+    },
+    {
+      "numberInSurah": 40,
+      "text": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "en": "Woe, that Day, to the deniers."
+    },
+    {
+      "numberInSurah": 41,
+      "text": "إِنَّ ٱلْمُتَّقِينَ فِى ظِلَٰلٍۢ وَعُيُونٍۢ",
+      "en": "Indeed, the righteous will be among shades and springs"
+    },
+    {
+      "numberInSurah": 42,
+      "text": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+      "en": "And fruits from whatever they desire,"
+    },
+    {
+      "numberInSurah": 43,
+      "text": "كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَا كُنتُمْ تَعْمَلُونَ",
+      "en": "[Being told], \"Eat and drink in satisfaction for what you used to do.\""
+    },
+    {
+      "numberInSurah": 44,
+      "text": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+      "en": "Indeed, We thus reward the doers of good."
+    },
+    {
+      "numberInSurah": 45,
+      "text": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "en": "Woe, that Day, to the deniers."
+    },
+    {
+      "numberInSurah": 46,
+      "text": "كُلُوا۟ وَتَمَتَّعُوا۟ قَلِيلًا إِنَّكُم مُّجْرِمُونَ",
+      "en": "[O disbelievers], eat and enjoy yourselves a little; indeed, you are criminals."
+    },
+    {
+      "numberInSurah": 47,
+      "text": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "en": "Woe, that Day, to the deniers."
+    },
+    {
+      "numberInSurah": 48,
+      "text": "وَإِذَا قِيلَ لَهُمُ ٱرْكَعُوا۟ لَا يَرْكَعُونَ",
+      "en": "And when it is said to them, \"Bow [in prayer],\" they do not bow."
+    },
+    {
+      "numberInSurah": 49,
+      "text": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "en": "Woe, that Day, to the deniers."
+    },
+    {
+      "numberInSurah": 50,
+      "text": "فَبِأَىِّ حَدِيثٍۭ بَعْدَهُۥ يُؤْمِنُونَ",
+      "en": "Then in what statement after the Qur'an will they believe?"
+    }
+  ]
+}

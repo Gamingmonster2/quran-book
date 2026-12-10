@@ -1,0 +1,921 @@
+{
+  "number": 37,
+  "name": "As-Saaffaat",
+  "arabicName": "سُورَةُ الصَّافَّاتِ",
+  "englishName": "As-Saaffaat",
+  "englishNameTranslation": "Those drawn up in Ranks",
+  "revelationType": "Meccan",
+  "numberOfAyahs": 182,
+  "ayahs": [
+    {
+      "numberInSurah": 1,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلصَّٰٓفَّٰتِ صَفًّۭا",
+      "en": "By those [angels] lined up in rows"
+    },
+    {
+      "numberInSurah": 2,
+      "text": "فَٱلزَّٰجِرَٰتِ زَجْرًۭا",
+      "en": "And those who drive [the clouds]"
+    },
+    {
+      "numberInSurah": 3,
+      "text": "فَٱلتَّٰلِيَٰتِ ذِكْرًا",
+      "en": "And those who recite the message,"
+    },
+    {
+      "numberInSurah": 4,
+      "text": "إِنَّ إِلَٰهَكُمْ لَوَٰحِدٌۭ",
+      "en": "Indeed, your God is One,"
+    },
+    {
+      "numberInSurah": 5,
+      "text": "رَّبُّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا بَيْنَهُمَا وَرَبُّ ٱلْمَشَٰرِقِ",
+      "en": "Lord of the heavens and the earth and that between them and Lord of the sunrises."
+    },
+    {
+      "numberInSurah": 6,
+      "text": "إِنَّا زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنْيَا بِزِينَةٍ ٱلْكَوَاكِبِ",
+      "en": "Indeed, We have adorned the nearest heaven with an adornment of stars"
+    },
+    {
+      "numberInSurah": 7,
+      "text": "وَحِفْظًۭا مِّن كُلِّ شَيْطَٰنٍۢ مَّارِدٍۢ",
+      "en": "And as protection against every rebellious devil"
+    },
+    {
+      "numberInSurah": 8,
+      "text": "لَّا يَسَّمَّعُونَ إِلَى ٱلْمَلَإِ ٱلْأَعْلَىٰ وَيُقْذَفُونَ مِن كُلِّ جَانِبٍۢ",
+      "en": "[So] they may not listen to the exalted assembly [of angels] and are pelted from every side,"
+    },
+    {
+      "numberInSurah": 9,
+      "text": "دُحُورًۭا ۖ وَلَهُمْ عَذَابٌۭ وَاصِبٌ",
+      "en": "Repelled; and for them is a constant punishment,"
+    },
+    {
+      "numberInSurah": 10,
+      "text": "إِلَّا مَنْ خَطِفَ ٱلْخَطْفَةَ فَأَتْبَعَهُۥ شِهَابٌۭ ثَاقِبٌۭ",
+      "en": "Except one who snatches [some words] by theft, but they are pursued by a burning flame, piercing [in brightness]."
+    },
+    {
+      "numberInSurah": 11,
+      "text": "فَٱسْتَفْتِهِمْ أَهُمْ أَشَدُّ خَلْقًا أَم مَّنْ خَلَقْنَآ ۚ إِنَّا خَلَقْنَٰهُم مِّن طِينٍۢ لَّازِبٍۭ",
+      "en": "Then inquire of them, [O Muhammad], \"Are they a stronger [or more difficult] creation or those [others] We have created?\" Indeed, We created men from sticky clay."
+    },
+    {
+      "numberInSurah": 12,
+      "text": "بَلْ عَجِبْتَ وَيَسْخَرُونَ",
+      "en": "But you wonder, while they mock,"
+    },
+    {
+      "numberInSurah": 13,
+      "text": "وَإِذَا ذُكِّرُوا۟ لَا يَذْكُرُونَ",
+      "en": "And when they are reminded, they remember not."
+    },
+    {
+      "numberInSurah": 14,
+      "text": "وَإِذَا رَأَوْا۟ ءَايَةًۭ يَسْتَسْخِرُونَ",
+      "en": "And when they see a sign, they ridicule"
+    },
+    {
+      "numberInSurah": 15,
+      "text": "وَقَالُوٓا۟ إِنْ هَٰذَآ إِلَّا سِحْرٌۭ مُّبِينٌ",
+      "en": "And say, \"This is not but obvious magic."
+    },
+    {
+      "numberInSurah": 16,
+      "text": "أَءِذَا مِتْنَا وَكُنَّا تُرَابًۭا وَعِظَٰمًا أَءِنَّا لَمَبْعُوثُونَ",
+      "en": "When we have died and become dust and bones, are we indeed to be resurrected?"
+    },
+    {
+      "numberInSurah": 17,
+      "text": "أَوَءَابَآؤُنَا ٱلْأَوَّلُونَ",
+      "en": "And our forefathers [as well]?\""
+    },
+    {
+      "numberInSurah": 18,
+      "text": "قُلْ نَعَمْ وَأَنتُمْ دَٰخِرُونَ",
+      "en": "Say, \"Yes, and you will be [rendered] contemptible.\""
+    },
+    {
+      "numberInSurah": 19,
+      "text": "فَإِنَّمَا هِىَ زَجْرَةٌۭ وَٰحِدَةٌۭ فَإِذَا هُمْ يَنظُرُونَ",
+      "en": "It will be only one shout, and at once they will be observing."
+    },
+    {
+      "numberInSurah": 20,
+      "text": "وَقَالُوا۟ يَٰوَيْلَنَا هَٰذَا يَوْمُ ٱلدِّينِ",
+      "en": "They will say, \"O woe to us! This is the Day of Recompense.\""
+    },
+    {
+      "numberInSurah": 21,
+      "text": "هَٰذَا يَوْمُ ٱلْفَصْلِ ٱلَّذِى كُنتُم بِهِۦ تُكَذِّبُونَ",
+      "en": "[They will be told], \"This is the Day of Judgement which you used to deny.\""
+    },
+    {
+      "numberInSurah": 22,
+      "text": "۞ ٱحْشُرُوا۟ ٱلَّذِينَ ظَلَمُوا۟ وَأَزْوَٰجَهُمْ وَمَا كَانُوا۟ يَعْبُدُونَ",
+      "en": "[The angels will be ordered], \"Gather those who committed wrong, their kinds, and what they used to worship"
+    },
+    {
+      "numberInSurah": 23,
+      "text": "مِن دُونِ ٱللَّهِ فَٱهْدُوهُمْ إِلَىٰ صِرَٰطِ ٱلْجَحِيمِ",
+      "en": "Other than Allah, and guide them to the path of Hellfire"
+    },
+    {
+      "numberInSurah": 24,
+      "text": "وَقِفُوهُمْ ۖ إِنَّهُم مَّسْـُٔولُونَ",
+      "en": "And stop them; indeed, they are to be questioned.\""
+    },
+    {
+      "numberInSurah": 25,
+      "text": "مَا لَكُمْ لَا تَنَاصَرُونَ",
+      "en": "[They will be asked], \"What is [wrong] with you? Why do you not help each other?\""
+    },
+    {
+      "numberInSurah": 26,
+      "text": "بَلْ هُمُ ٱلْيَوْمَ مُسْتَسْلِمُونَ",
+      "en": "But they, that Day, are in surrender."
+    },
+    {
+      "numberInSurah": 27,
+      "text": "وَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍۢ يَتَسَآءَلُونَ",
+      "en": "And they will approach one another blaming each other."
+    },
+    {
+      "numberInSurah": 28,
+      "text": "قَالُوٓا۟ إِنَّكُمْ كُنتُمْ تَأْتُونَنَا عَنِ ٱلْيَمِينِ",
+      "en": "They will say, \"Indeed, you used to come at us from the right.\""
+    },
+    {
+      "numberInSurah": 29,
+      "text": "قَالُوا۟ بَل لَّمْ تَكُونُوا۟ مُؤْمِنِينَ",
+      "en": "The oppressors will say, \"Rather, you [yourselves] were not believers,"
+    },
+    {
+      "numberInSurah": 30,
+      "text": "وَمَا كَانَ لَنَا عَلَيْكُم مِّن سُلْطَٰنٍۭ ۖ بَلْ كُنتُمْ قَوْمًۭا طَٰغِينَ",
+      "en": "And we had over you no authority, but you were a transgressing people."
+    },
+    {
+      "numberInSurah": 31,
+      "text": "فَحَقَّ عَلَيْنَا قَوْلُ رَبِّنَآ ۖ إِنَّا لَذَآئِقُونَ",
+      "en": "So the word of our Lord has come into effect upon us; indeed, we will taste [punishment]."
+    },
+    {
+      "numberInSurah": 32,
+      "text": "فَأَغْوَيْنَٰكُمْ إِنَّا كُنَّا غَٰوِينَ",
+      "en": "And we led you to deviation; indeed, we were deviators.\""
+    },
+    {
+      "numberInSurah": 33,
+      "text": "فَإِنَّهُمْ يَوْمَئِذٍۢ فِى ٱلْعَذَابِ مُشْتَرِكُونَ",
+      "en": "So indeed they, that Day, will be sharing in the punishment."
+    },
+    {
+      "numberInSurah": 34,
+      "text": "إِنَّا كَذَٰلِكَ نَفْعَلُ بِٱلْمُجْرِمِينَ",
+      "en": "Indeed, that is how We deal with the criminals."
+    },
+    {
+      "numberInSurah": 35,
+      "text": "إِنَّهُمْ كَانُوٓا۟ إِذَا قِيلَ لَهُمْ لَآ إِلَٰهَ إِلَّا ٱللَّهُ يَسْتَكْبِرُونَ",
+      "en": "Indeed they, when it was said to them, \"There is no deity but Allah,\" were arrogant"
+    },
+    {
+      "numberInSurah": 36,
+      "text": "وَيَقُولُونَ أَئِنَّا لَتَارِكُوٓا۟ ءَالِهَتِنَا لِشَاعِرٍۢ مَّجْنُونٍۭ",
+      "en": "And were saying, \"Are we to leave our gods for a mad poet?\""
+    },
+    {
+      "numberInSurah": 37,
+      "text": "بَلْ جَآءَ بِٱلْحَقِّ وَصَدَّقَ ٱلْمُرْسَلِينَ",
+      "en": "Rather, the Prophet has come with the truth and confirmed the [previous] messengers."
+    },
+    {
+      "numberInSurah": 38,
+      "text": "إِنَّكُمْ لَذَآئِقُوا۟ ٱلْعَذَابِ ٱلْأَلِيمِ",
+      "en": "Indeed, you [disbelievers] will be tasters of the painful punishment,"
+    },
+    {
+      "numberInSurah": 39,
+      "text": "وَمَا تُجْزَوْنَ إِلَّا مَا كُنتُمْ تَعْمَلُونَ",
+      "en": "And you will not be recompensed except for what you used to do -"
+    },
+    {
+      "numberInSurah": 40,
+      "text": "إِلَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ",
+      "en": "But not the chosen servants of Allah."
+    },
+    {
+      "numberInSurah": 41,
+      "text": "أُو۟لَٰٓئِكَ لَهُمْ رِزْقٌۭ مَّعْلُومٌۭ",
+      "en": "Those will have a provision determined -"
+    },
+    {
+      "numberInSurah": 42,
+      "text": "فَوَٰكِهُ ۖ وَهُم مُّكْرَمُونَ",
+      "en": "Fruits; and they will be honored"
+    },
+    {
+      "numberInSurah": 43,
+      "text": "فِى جَنَّٰتِ ٱلنَّعِيمِ",
+      "en": "In gardens of pleasure"
+    },
+    {
+      "numberInSurah": 44,
+      "text": "عَلَىٰ سُرُرٍۢ مُّتَقَٰبِلِينَ",
+      "en": "On thrones facing one another."
+    },
+    {
+      "numberInSurah": 45,
+      "text": "يُطَافُ عَلَيْهِم بِكَأْسٍۢ مِّن مَّعِينٍۭ",
+      "en": "There will be circulated among them a cup [of wine] from a flowing spring,"
+    },
+    {
+      "numberInSurah": 46,
+      "text": "بَيْضَآءَ لَذَّةٍۢ لِّلشَّٰرِبِينَ",
+      "en": "White and delicious to the drinkers;"
+    },
+    {
+      "numberInSurah": 47,
+      "text": "لَا فِيهَا غَوْلٌۭ وَلَا هُمْ عَنْهَا يُنزَفُونَ",
+      "en": "No bad effect is there in it, nor from it will they be intoxicated."
+    },
+    {
+      "numberInSurah": 48,
+      "text": "وَعِندَهُمْ قَٰصِرَٰتُ ٱلطَّرْفِ عِينٌۭ",
+      "en": "And with them will be women limiting [their] glances, with large, [beautiful] eyes,"
+    },
+    {
+      "numberInSurah": 49,
+      "text": "كَأَنَّهُنَّ بَيْضٌۭ مَّكْنُونٌۭ",
+      "en": "As if they were [delicate] eggs, well-protected."
+    },
+    {
+      "numberInSurah": 50,
+      "text": "فَأَقْبَلَ بَعْضُهُمْ عَلَىٰ بَعْضٍۢ يَتَسَآءَلُونَ",
+      "en": "And they will approach one another, inquiring of each other."
+    },
+    {
+      "numberInSurah": 51,
+      "text": "قَالَ قَآئِلٌۭ مِّنْهُمْ إِنِّى كَانَ لِى قَرِينٌۭ",
+      "en": "A speaker among them will say, \"Indeed, I had a companion [on earth]"
+    },
+    {
+      "numberInSurah": 52,
+      "text": "يَقُولُ أَءِنَّكَ لَمِنَ ٱلْمُصَدِّقِينَ",
+      "en": "Who would say, 'Are you indeed of those who believe"
+    },
+    {
+      "numberInSurah": 53,
+      "text": "أَءِذَا مِتْنَا وَكُنَّا تُرَابًۭا وَعِظَٰمًا أَءِنَّا لَمَدِينُونَ",
+      "en": "That when we have died and become dust and bones, we will indeed be recompensed?'\""
+    },
+    {
+      "numberInSurah": 54,
+      "text": "قَالَ هَلْ أَنتُم مُّطَّلِعُونَ",
+      "en": "He will say, \"Would you [care to] look?\""
+    },
+    {
+      "numberInSurah": 55,
+      "text": "فَٱطَّلَعَ فَرَءَاهُ فِى سَوَآءِ ٱلْجَحِيمِ",
+      "en": "And he will look and see him in the midst of the Hellfire."
+    },
+    {
+      "numberInSurah": 56,
+      "text": "قَالَ تَٱللَّهِ إِن كِدتَّ لَتُرْدِينِ",
+      "en": "He will say, \"By Allah, you almost ruined me."
+    },
+    {
+      "numberInSurah": 57,
+      "text": "وَلَوْلَا نِعْمَةُ رَبِّى لَكُنتُ مِنَ ٱلْمُحْضَرِينَ",
+      "en": "If not for the favor of my Lord, I would have been of those brought in [to Hell]."
+    },
+    {
+      "numberInSurah": 58,
+      "text": "أَفَمَا نَحْنُ بِمَيِّتِينَ",
+      "en": "Then, are we not to die"
+    },
+    {
+      "numberInSurah": 59,
+      "text": "إِلَّا مَوْتَتَنَا ٱلْأُولَىٰ وَمَا نَحْنُ بِمُعَذَّبِينَ",
+      "en": "Except for our first death, and we will not be punished?\""
+    },
+    {
+      "numberInSurah": 60,
+      "text": "إِنَّ هَٰذَا لَهُوَ ٱلْفَوْزُ ٱلْعَظِيمُ",
+      "en": "Indeed, this is the great attainment."
+    },
+    {
+      "numberInSurah": 61,
+      "text": "لِمِثْلِ هَٰذَا فَلْيَعْمَلِ ٱلْعَٰمِلُونَ",
+      "en": "For the like of this let the workers [on earth] work."
+    },
+    {
+      "numberInSurah": 62,
+      "text": "أَذَٰلِكَ خَيْرٌۭ نُّزُلًا أَمْ شَجَرَةُ ٱلزَّقُّومِ",
+      "en": "Is Paradise a better accommodation or the tree of zaqqum?"
+    },
+    {
+      "numberInSurah": 63,
+      "text": "إِنَّا جَعَلْنَٰهَا فِتْنَةًۭ لِّلظَّٰلِمِينَ",
+      "en": "Indeed, We have made it a torment for the wrongdoers."
+    },
+    {
+      "numberInSurah": 64,
+      "text": "إِنَّهَا شَجَرَةٌۭ تَخْرُجُ فِىٓ أَصْلِ ٱلْجَحِيمِ",
+      "en": "Indeed, it is a tree issuing from the bottom of the Hellfire,"
+    },
+    {
+      "numberInSurah": 65,
+      "text": "طَلْعُهَا كَأَنَّهُۥ رُءُوسُ ٱلشَّيَٰطِينِ",
+      "en": "Its emerging fruit as if it was heads of the devils."
+    },
+    {
+      "numberInSurah": 66,
+      "text": "فَإِنَّهُمْ لَءَاكِلُونَ مِنْهَا فَمَالِـُٔونَ مِنْهَا ٱلْبُطُونَ",
+      "en": "And indeed, they will eat from it and fill with it their bellies."
+    },
+    {
+      "numberInSurah": 67,
+      "text": "ثُمَّ إِنَّ لَهُمْ عَلَيْهَا لَشَوْبًۭا مِّنْ حَمِيمٍۢ",
+      "en": "Then indeed, they will have after it a mixture of scalding water."
+    },
+    {
+      "numberInSurah": 68,
+      "text": "ثُمَّ إِنَّ مَرْجِعَهُمْ لَإِلَى ٱلْجَحِيمِ",
+      "en": "Then indeed, their return will be to the Hellfire."
+    },
+    {
+      "numberInSurah": 69,
+      "text": "إِنَّهُمْ أَلْفَوْا۟ ءَابَآءَهُمْ ضَآلِّينَ",
+      "en": "Indeed they found their fathers astray."
+    },
+    {
+      "numberInSurah": 70,
+      "text": "فَهُمْ عَلَىٰٓ ءَاثَٰرِهِمْ يُهْرَعُونَ",
+      "en": "So they hastened [to follow] in their footsteps."
+    },
+    {
+      "numberInSurah": 71,
+      "text": "وَلَقَدْ ضَلَّ قَبْلَهُمْ أَكْثَرُ ٱلْأَوَّلِينَ",
+      "en": "And there had already strayed before them most of the former peoples,"
+    },
+    {
+      "numberInSurah": 72,
+      "text": "وَلَقَدْ أَرْسَلْنَا فِيهِم مُّنذِرِينَ",
+      "en": "And We had already sent among them warners."
+    },
+    {
+      "numberInSurah": 73,
+      "text": "فَٱنظُرْ كَيْفَ كَانَ عَٰقِبَةُ ٱلْمُنذَرِينَ",
+      "en": "Then look how was the end of those who were warned -"
+    },
+    {
+      "numberInSurah": 74,
+      "text": "إِلَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ",
+      "en": "But not the chosen servants of Allah."
+    },
+    {
+      "numberInSurah": 75,
+      "text": "وَلَقَدْ نَادَىٰنَا نُوحٌۭ فَلَنِعْمَ ٱلْمُجِيبُونَ",
+      "en": "And Noah had certainly called Us, and [We are] the best of responders."
+    },
+    {
+      "numberInSurah": 76,
+      "text": "وَنَجَّيْنَٰهُ وَأَهْلَهُۥ مِنَ ٱلْكَرْبِ ٱلْعَظِيمِ",
+      "en": "And We saved him and his family from the great affliction."
+    },
+    {
+      "numberInSurah": 77,
+      "text": "وَجَعَلْنَا ذُرِّيَّتَهُۥ هُمُ ٱلْبَاقِينَ",
+      "en": "And We made his descendants those remaining [on the earth]"
+    },
+    {
+      "numberInSurah": 78,
+      "text": "وَتَرَكْنَا عَلَيْهِ فِى ٱلْءَاخِرِينَ",
+      "en": "And left for him [favorable mention] among later generations:"
+    },
+    {
+      "numberInSurah": 79,
+      "text": "سَلَٰمٌ عَلَىٰ نُوحٍۢ فِى ٱلْعَٰلَمِينَ",
+      "en": "\"Peace upon Noah among the worlds.\""
+    },
+    {
+      "numberInSurah": 80,
+      "text": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+      "en": "Indeed, We thus reward the doers of good."
+    },
+    {
+      "numberInSurah": 81,
+      "text": "إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+      "en": "Indeed, he was of Our believing servants."
+    },
+    {
+      "numberInSurah": 82,
+      "text": "ثُمَّ أَغْرَقْنَا ٱلْءَاخَرِينَ",
+      "en": "Then We drowned the disbelievers."
+    },
+    {
+      "numberInSurah": 83,
+      "text": "۞ وَإِنَّ مِن شِيعَتِهِۦ لَإِبْرَٰهِيمَ",
+      "en": "And indeed, among his kind was Abraham,"
+    },
+    {
+      "numberInSurah": 84,
+      "text": "إِذْ جَآءَ رَبَّهُۥ بِقَلْبٍۢ سَلِيمٍ",
+      "en": "When he came to his Lord with a sound heart"
+    },
+    {
+      "numberInSurah": 85,
+      "text": "إِذْ قَالَ لِأَبِيهِ وَقَوْمِهِۦ مَاذَا تَعْبُدُونَ",
+      "en": "[And] when he said to his father and his people, \"What do you worship?"
+    },
+    {
+      "numberInSurah": 86,
+      "text": "أَئِفْكًا ءَالِهَةًۭ دُونَ ٱللَّهِ تُرِيدُونَ",
+      "en": "Is it falsehood [as] gods other than Allah you desire?"
+    },
+    {
+      "numberInSurah": 87,
+      "text": "فَمَا ظَنُّكُم بِرَبِّ ٱلْعَٰلَمِينَ",
+      "en": "Then what is your thought about the Lord of the worlds?\""
+    },
+    {
+      "numberInSurah": 88,
+      "text": "فَنَظَرَ نَظْرَةًۭ فِى ٱلنُّجُومِ",
+      "en": "And he cast a look at the stars"
+    },
+    {
+      "numberInSurah": 89,
+      "text": "فَقَالَ إِنِّى سَقِيمٌۭ",
+      "en": "And said, \"Indeed, I am [about to be] ill.\""
+    },
+    {
+      "numberInSurah": 90,
+      "text": "فَتَوَلَّوْا۟ عَنْهُ مُدْبِرِينَ",
+      "en": "So they turned away from him, departing."
+    },
+    {
+      "numberInSurah": 91,
+      "text": "فَرَاغَ إِلَىٰٓ ءَالِهَتِهِمْ فَقَالَ أَلَا تَأْكُلُونَ",
+      "en": "Then he turned to their gods and said, \"Do you not eat?"
+    },
+    {
+      "numberInSurah": 92,
+      "text": "مَا لَكُمْ لَا تَنطِقُونَ",
+      "en": "What is [wrong] with you that you do not speak?\""
+    },
+    {
+      "numberInSurah": 93,
+      "text": "فَرَاغَ عَلَيْهِمْ ضَرْبًۢا بِٱلْيَمِينِ",
+      "en": "And he turned upon them a blow with [his] right hand."
+    },
+    {
+      "numberInSurah": 94,
+      "text": "فَأَقْبَلُوٓا۟ إِلَيْهِ يَزِفُّونَ",
+      "en": "Then the people came toward him, hastening."
+    },
+    {
+      "numberInSurah": 95,
+      "text": "قَالَ أَتَعْبُدُونَ مَا تَنْحِتُونَ",
+      "en": "He said, \"Do you worship that which you [yourselves] carve,"
+    },
+    {
+      "numberInSurah": 96,
+      "text": "وَٱللَّهُ خَلَقَكُمْ وَمَا تَعْمَلُونَ",
+      "en": "While Allah created you and that which you do?\""
+    },
+    {
+      "numberInSurah": 97,
+      "text": "قَالُوا۟ ٱبْنُوا۟ لَهُۥ بُنْيَٰنًۭا فَأَلْقُوهُ فِى ٱلْجَحِيمِ",
+      "en": "They said, \"Construct for him a furnace and throw him into the burning fire.\""
+    },
+    {
+      "numberInSurah": 98,
+      "text": "فَأَرَادُوا۟ بِهِۦ كَيْدًۭا فَجَعَلْنَٰهُمُ ٱلْأَسْفَلِينَ",
+      "en": "And they intended for him a plan, but We made them the most debased."
+    },
+    {
+      "numberInSurah": 99,
+      "text": "وَقَالَ إِنِّى ذَاهِبٌ إِلَىٰ رَبِّى سَيَهْدِينِ",
+      "en": "And [then] he said, \"Indeed, I will go to [where I am ordered by] my Lord; He will guide me."
+    },
+    {
+      "numberInSurah": 100,
+      "text": "رَبِّ هَبْ لِى مِنَ ٱلصَّٰلِحِينَ",
+      "en": "My Lord, grant me [a child] from among the righteous.\""
+    },
+    {
+      "numberInSurah": 101,
+      "text": "فَبَشَّرْنَٰهُ بِغُلَٰمٍ حَلِيمٍۢ",
+      "en": "So We gave him good tidings of a forbearing boy."
+    },
+    {
+      "numberInSurah": 102,
+      "text": "فَلَمَّا بَلَغَ مَعَهُ ٱلسَّعْىَ قَالَ يَٰبُنَىَّ إِنِّىٓ أَرَىٰ فِى ٱلْمَنَامِ أَنِّىٓ أَذْبَحُكَ فَٱنظُرْ مَاذَا تَرَىٰ ۚ قَالَ يَٰٓأَبَتِ ٱفْعَلْ مَا تُؤْمَرُ ۖ سَتَجِدُنِىٓ إِن شَآءَ ٱللَّهُ مِنَ ٱلصَّٰبِرِينَ",
+      "en": "And when he reached with him [the age of] exertion, he said, \"O my son, indeed I have seen in a dream that I [must] sacrifice you, so see what you think.\" He said, \"O my father, do as you are commanded. You will find me, if Allah wills, of the steadfast.\""
+    },
+    {
+      "numberInSurah": 103,
+      "text": "فَلَمَّآ أَسْلَمَا وَتَلَّهُۥ لِلْجَبِينِ",
+      "en": "And when they had both submitted and he put him down upon his forehead,"
+    },
+    {
+      "numberInSurah": 104,
+      "text": "وَنَٰدَيْنَٰهُ أَن يَٰٓإِبْرَٰهِيمُ",
+      "en": "We called to him, \"O Abraham,"
+    },
+    {
+      "numberInSurah": 105,
+      "text": "قَدْ صَدَّقْتَ ٱلرُّءْيَآ ۚ إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+      "en": "You have fulfilled the vision.\" Indeed, We thus reward the doers of good."
+    },
+    {
+      "numberInSurah": 106,
+      "text": "إِنَّ هَٰذَا لَهُوَ ٱلْبَلَٰٓؤُا۟ ٱلْمُبِينُ",
+      "en": "Indeed, this was the clear trial."
+    },
+    {
+      "numberInSurah": 107,
+      "text": "وَفَدَيْنَٰهُ بِذِبْحٍ عَظِيمٍۢ",
+      "en": "And We ransomed him with a great sacrifice,"
+    },
+    {
+      "numberInSurah": 108,
+      "text": "وَتَرَكْنَا عَلَيْهِ فِى ٱلْءَاخِرِينَ",
+      "en": "And We left for him [favorable mention] among later generations:"
+    },
+    {
+      "numberInSurah": 109,
+      "text": "سَلَٰمٌ عَلَىٰٓ إِبْرَٰهِيمَ",
+      "en": "\"Peace upon Abraham.\""
+    },
+    {
+      "numberInSurah": 110,
+      "text": "كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+      "en": "Indeed, We thus reward the doers of good."
+    },
+    {
+      "numberInSurah": 111,
+      "text": "إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+      "en": "Indeed, he was of Our believing servants."
+    },
+    {
+      "numberInSurah": 112,
+      "text": "وَبَشَّرْنَٰهُ بِإِسْحَٰقَ نَبِيًّۭا مِّنَ ٱلصَّٰلِحِينَ",
+      "en": "And We gave him good tidings of Isaac, a prophet from among the righteous."
+    },
+    {
+      "numberInSurah": 113,
+      "text": "وَبَٰرَكْنَا عَلَيْهِ وَعَلَىٰٓ إِسْحَٰقَ ۚ وَمِن ذُرِّيَّتِهِمَا مُحْسِنٌۭ وَظَالِمٌۭ لِّنَفْسِهِۦ مُبِينٌۭ",
+      "en": "And We blessed him and Isaac. But among their descendants is the doer of good and the clearly unjust to himself."
+    },
+    {
+      "numberInSurah": 114,
+      "text": "وَلَقَدْ مَنَنَّا عَلَىٰ مُوسَىٰ وَهَٰرُونَ",
+      "en": "And We did certainly confer favor upon Moses and Aaron."
+    },
+    {
+      "numberInSurah": 115,
+      "text": "وَنَجَّيْنَٰهُمَا وَقَوْمَهُمَا مِنَ ٱلْكَرْبِ ٱلْعَظِيمِ",
+      "en": "And We saved them and their people from the great affliction,"
+    },
+    {
+      "numberInSurah": 116,
+      "text": "وَنَصَرْنَٰهُمْ فَكَانُوا۟ هُمُ ٱلْغَٰلِبِينَ",
+      "en": "And We supported them so it was they who overcame."
+    },
+    {
+      "numberInSurah": 117,
+      "text": "وَءَاتَيْنَٰهُمَا ٱلْكِتَٰبَ ٱلْمُسْتَبِينَ",
+      "en": "And We gave them the explicit Scripture,"
+    },
+    {
+      "numberInSurah": 118,
+      "text": "وَهَدَيْنَٰهُمَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "en": "And We guided them on the straight path."
+    },
+    {
+      "numberInSurah": 119,
+      "text": "وَتَرَكْنَا عَلَيْهِمَا فِى ٱلْءَاخِرِينَ",
+      "en": "And We left for them [favorable mention] among later generations:"
+    },
+    {
+      "numberInSurah": 120,
+      "text": "سَلَٰمٌ عَلَىٰ مُوسَىٰ وَهَٰرُونَ",
+      "en": "\"Peace upon Moses and Aaron.\""
+    },
+    {
+      "numberInSurah": 121,
+      "text": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+      "en": "Indeed, We thus reward the doers of good."
+    },
+    {
+      "numberInSurah": 122,
+      "text": "إِنَّهُمَا مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+      "en": "Indeed, they were of Our believing servants."
+    },
+    {
+      "numberInSurah": 123,
+      "text": "وَإِنَّ إِلْيَاسَ لَمِنَ ٱلْمُرْسَلِينَ",
+      "en": "And indeed, Elias was from among the messengers,"
+    },
+    {
+      "numberInSurah": 124,
+      "text": "إِذْ قَالَ لِقَوْمِهِۦٓ أَلَا تَتَّقُونَ",
+      "en": "When he said to his people, \"Will you not fear Allah?"
+    },
+    {
+      "numberInSurah": 125,
+      "text": "أَتَدْعُونَ بَعْلًۭا وَتَذَرُونَ أَحْسَنَ ٱلْخَٰلِقِينَ",
+      "en": "Do you call upon Ba'l and leave the best of creators -"
+    },
+    {
+      "numberInSurah": 126,
+      "text": "ٱللَّهَ رَبَّكُمْ وَرَبَّ ءَابَآئِكُمُ ٱلْأَوَّلِينَ",
+      "en": "Allah, your Lord and the Lord of your first forefathers?\""
+    },
+    {
+      "numberInSurah": 127,
+      "text": "فَكَذَّبُوهُ فَإِنَّهُمْ لَمُحْضَرُونَ",
+      "en": "And they denied him, so indeed, they will be brought [for punishment],"
+    },
+    {
+      "numberInSurah": 128,
+      "text": "إِلَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ",
+      "en": "Except the chosen servants of Allah."
+    },
+    {
+      "numberInSurah": 129,
+      "text": "وَتَرَكْنَا عَلَيْهِ فِى ٱلْءَاخِرِينَ",
+      "en": "And We left for him [favorable mention] among later generations:"
+    },
+    {
+      "numberInSurah": 130,
+      "text": "سَلَٰمٌ عَلَىٰٓ إِلْ يَاسِينَ",
+      "en": "\"Peace upon Elias.\""
+    },
+    {
+      "numberInSurah": 131,
+      "text": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+      "en": "Indeed, We thus reward the doers of good."
+    },
+    {
+      "numberInSurah": 132,
+      "text": "إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُؤْمِنِينَ",
+      "en": "Indeed, he was of Our believing servants."
+    },
+    {
+      "numberInSurah": 133,
+      "text": "وَإِنَّ لُوطًۭا لَّمِنَ ٱلْمُرْسَلِينَ",
+      "en": "And indeed, Lot was among the messengers."
+    },
+    {
+      "numberInSurah": 134,
+      "text": "إِذْ نَجَّيْنَٰهُ وَأَهْلَهُۥٓ أَجْمَعِينَ",
+      "en": "[So mention] when We saved him and his family, all,"
+    },
+    {
+      "numberInSurah": 135,
+      "text": "إِلَّا عَجُوزًۭا فِى ٱلْغَٰبِرِينَ",
+      "en": "Except his wife among those who remained [with the evildoers]."
+    },
+    {
+      "numberInSurah": 136,
+      "text": "ثُمَّ دَمَّرْنَا ٱلْءَاخَرِينَ",
+      "en": "Then We destroyed the others."
+    },
+    {
+      "numberInSurah": 137,
+      "text": "وَإِنَّكُمْ لَتَمُرُّونَ عَلَيْهِم مُّصْبِحِينَ",
+      "en": "And indeed, you pass by them in the morning"
+    },
+    {
+      "numberInSurah": 138,
+      "text": "وَبِٱلَّيْلِ ۗ أَفَلَا تَعْقِلُونَ",
+      "en": "And at night. Then will you not use reason?"
+    },
+    {
+      "numberInSurah": 139,
+      "text": "وَإِنَّ يُونُسَ لَمِنَ ٱلْمُرْسَلِينَ",
+      "en": "And indeed, Jonah was among the messengers."
+    },
+    {
+      "numberInSurah": 140,
+      "text": "إِذْ أَبَقَ إِلَى ٱلْفُلْكِ ٱلْمَشْحُونِ",
+      "en": "[Mention] when he ran away to the laden ship."
+    },
+    {
+      "numberInSurah": 141,
+      "text": "فَسَاهَمَ فَكَانَ مِنَ ٱلْمُدْحَضِينَ",
+      "en": "And he drew lots and was among the losers."
+    },
+    {
+      "numberInSurah": 142,
+      "text": "فَٱلْتَقَمَهُ ٱلْحُوتُ وَهُوَ مُلِيمٌۭ",
+      "en": "Then the fish swallowed him, while he was blameworthy."
+    },
+    {
+      "numberInSurah": 143,
+      "text": "فَلَوْلَآ أَنَّهُۥ كَانَ مِنَ ٱلْمُسَبِّحِينَ",
+      "en": "And had he not been of those who exalt Allah,"
+    },
+    {
+      "numberInSurah": 144,
+      "text": "لَلَبِثَ فِى بَطْنِهِۦٓ إِلَىٰ يَوْمِ يُبْعَثُونَ",
+      "en": "He would have remained inside its belly until the Day they are resurrected."
+    },
+    {
+      "numberInSurah": 145,
+      "text": "۞ فَنَبَذْنَٰهُ بِٱلْعَرَآءِ وَهُوَ سَقِيمٌۭ",
+      "en": "But We threw him onto the open shore while he was ill."
+    },
+    {
+      "numberInSurah": 146,
+      "text": "وَأَنۢبَتْنَا عَلَيْهِ شَجَرَةًۭ مِّن يَقْطِينٍۢ",
+      "en": "And We caused to grow over him a gourd vine."
+    },
+    {
+      "numberInSurah": 147,
+      "text": "وَأَرْسَلْنَٰهُ إِلَىٰ مِا۟ئَةِ أَلْفٍ أَوْ يَزِيدُونَ",
+      "en": "And We sent him to [his people of] a hundred thousand or more."
+    },
+    {
+      "numberInSurah": 148,
+      "text": "فَـَٔامَنُوا۟ فَمَتَّعْنَٰهُمْ إِلَىٰ حِينٍۢ",
+      "en": "And they believed, so We gave them enjoyment [of life] for a time."
+    },
+    {
+      "numberInSurah": 149,
+      "text": "فَٱسْتَفْتِهِمْ أَلِرَبِّكَ ٱلْبَنَاتُ وَلَهُمُ ٱلْبَنُونَ",
+      "en": "So inquire of them, [O Muhammad], \"Does your Lord have daughters while they have sons?"
+    },
+    {
+      "numberInSurah": 150,
+      "text": "أَمْ خَلَقْنَا ٱلْمَلَٰٓئِكَةَ إِنَٰثًۭا وَهُمْ شَٰهِدُونَ",
+      "en": "Or did We create the angels as females while they were witnesses?\""
+    },
+    {
+      "numberInSurah": 151,
+      "text": "أَلَآ إِنَّهُم مِّنْ إِفْكِهِمْ لَيَقُولُونَ",
+      "en": "Unquestionably, it is out of their [invented] falsehood that they say,"
+    },
+    {
+      "numberInSurah": 152,
+      "text": "وَلَدَ ٱللَّهُ وَإِنَّهُمْ لَكَٰذِبُونَ",
+      "en": "\" Allah has begotten,\" and indeed, they are liars."
+    },
+    {
+      "numberInSurah": 153,
+      "text": "أَصْطَفَى ٱلْبَنَاتِ عَلَى ٱلْبَنِينَ",
+      "en": "Has He chosen daughters over sons?"
+    },
+    {
+      "numberInSurah": 154,
+      "text": "مَا لَكُمْ كَيْفَ تَحْكُمُونَ",
+      "en": "What is [wrong] with you? How do you make judgement?"
+    },
+    {
+      "numberInSurah": 155,
+      "text": "أَفَلَا تَذَكَّرُونَ",
+      "en": "Then will you not be reminded?"
+    },
+    {
+      "numberInSurah": 156,
+      "text": "أَمْ لَكُمْ سُلْطَٰنٌۭ مُّبِينٌۭ",
+      "en": "Or do you have a clear authority?"
+    },
+    {
+      "numberInSurah": 157,
+      "text": "فَأْتُوا۟ بِكِتَٰبِكُمْ إِن كُنتُمْ صَٰدِقِينَ",
+      "en": "Then produce your scripture, if you should be truthful."
+    },
+    {
+      "numberInSurah": 158,
+      "text": "وَجَعَلُوا۟ بَيْنَهُۥ وَبَيْنَ ٱلْجِنَّةِ نَسَبًۭا ۚ وَلَقَدْ عَلِمَتِ ٱلْجِنَّةُ إِنَّهُمْ لَمُحْضَرُونَ",
+      "en": "And they have claimed between Him and the jinn a lineage, but the jinn have already known that they [who made such claims] will be brought to [punishment]."
+    },
+    {
+      "numberInSurah": 159,
+      "text": "سُبْحَٰنَ ٱللَّهِ عَمَّا يَصِفُونَ",
+      "en": "Exalted is Allah above what they describe,"
+    },
+    {
+      "numberInSurah": 160,
+      "text": "إِلَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ",
+      "en": "Except the chosen servants of Allah [who do not share in that sin]."
+    },
+    {
+      "numberInSurah": 161,
+      "text": "فَإِنَّكُمْ وَمَا تَعْبُدُونَ",
+      "en": "So indeed, you [disbelievers] and whatever you worship,"
+    },
+    {
+      "numberInSurah": 162,
+      "text": "مَآ أَنتُمْ عَلَيْهِ بِفَٰتِنِينَ",
+      "en": "You cannot tempt [anyone] away from Him"
+    },
+    {
+      "numberInSurah": 163,
+      "text": "إِلَّا مَنْ هُوَ صَالِ ٱلْجَحِيمِ",
+      "en": "Except he who is to [enter and] burn in the Hellfire."
+    },
+    {
+      "numberInSurah": 164,
+      "text": "وَمَا مِنَّآ إِلَّا لَهُۥ مَقَامٌۭ مَّعْلُومٌۭ",
+      "en": "[The angels say], \"There is not among us any except that he has a known position."
+    },
+    {
+      "numberInSurah": 165,
+      "text": "وَإِنَّا لَنَحْنُ ٱلصَّآفُّونَ",
+      "en": "And indeed, we are those who line up [for prayer]."
+    },
+    {
+      "numberInSurah": 166,
+      "text": "وَإِنَّا لَنَحْنُ ٱلْمُسَبِّحُونَ",
+      "en": "And indeed, we are those who exalt Allah.\""
+    },
+    {
+      "numberInSurah": 167,
+      "text": "وَإِن كَانُوا۟ لَيَقُولُونَ",
+      "en": "And indeed, the disbelievers used to say,"
+    },
+    {
+      "numberInSurah": 168,
+      "text": "لَوْ أَنَّ عِندَنَا ذِكْرًۭا مِّنَ ٱلْأَوَّلِينَ",
+      "en": "\"If we had a message from [those of] the former peoples,"
+    },
+    {
+      "numberInSurah": 169,
+      "text": "لَكُنَّا عِبَادَ ٱللَّهِ ٱلْمُخْلَصِينَ",
+      "en": "We would have been the chosen servants of Allah.\""
+    },
+    {
+      "numberInSurah": 170,
+      "text": "فَكَفَرُوا۟ بِهِۦ ۖ فَسَوْفَ يَعْلَمُونَ",
+      "en": "But they disbelieved in it, so they are going to know."
+    },
+    {
+      "numberInSurah": 171,
+      "text": "وَلَقَدْ سَبَقَتْ كَلِمَتُنَا لِعِبَادِنَا ٱلْمُرْسَلِينَ",
+      "en": "And Our word has already preceded for Our servants, the messengers,"
+    },
+    {
+      "numberInSurah": 172,
+      "text": "إِنَّهُمْ لَهُمُ ٱلْمَنصُورُونَ",
+      "en": "[That] indeed, they would be those given victory"
+    },
+    {
+      "numberInSurah": 173,
+      "text": "وَإِنَّ جُندَنَا لَهُمُ ٱلْغَٰلِبُونَ",
+      "en": "And [that] indeed, Our soldiers will be those who overcome."
+    },
+    {
+      "numberInSurah": 174,
+      "text": "فَتَوَلَّ عَنْهُمْ حَتَّىٰ حِينٍۢ",
+      "en": "So, [O Muhammad], leave them for a time."
+    },
+    {
+      "numberInSurah": 175,
+      "text": "وَأَبْصِرْهُمْ فَسَوْفَ يُبْصِرُونَ",
+      "en": "And see [what will befall] them, for they are going to see."
+    },
+    {
+      "numberInSurah": 176,
+      "text": "أَفَبِعَذَابِنَا يَسْتَعْجِلُونَ",
+      "en": "Then for Our punishment are they impatient?"
+    },
+    {
+      "numberInSurah": 177,
+      "text": "فَإِذَا نَزَلَ بِسَاحَتِهِمْ فَسَآءَ صَبَاحُ ٱلْمُنذَرِينَ",
+      "en": "But when it descends in their territory, then evil is the morning of those who were warned."
+    },
+    {
+      "numberInSurah": 178,
+      "text": "وَتَوَلَّ عَنْهُمْ حَتَّىٰ حِينٍۢ",
+      "en": "And leave them for a time."
+    },
+    {
+      "numberInSurah": 179,
+      "text": "وَأَبْصِرْ فَسَوْفَ يُبْصِرُونَ",
+      "en": "And see, for they are going to see."
+    },
+    {
+      "numberInSurah": 180,
+      "text": "سُبْحَٰنَ رَبِّكَ رَبِّ ٱلْعِزَّةِ عَمَّا يَصِفُونَ",
+      "en": "Exalted is your Lord, the Lord of might, above what they describe."
+    },
+    {
+      "numberInSurah": 181,
+      "text": "وَسَلَٰمٌ عَلَى ٱلْمُرْسَلِينَ",
+      "en": "And peace upon the messengers."
+    },
+    {
+      "numberInSurah": 182,
+      "text": "وَٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "en": "And praise to Allah, Lord of the worlds."
+    }
+  ]
+}

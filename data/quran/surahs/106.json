@@ -1,0 +1,31 @@
+{
+  "number": 106,
+  "name": "Quraish",
+  "arabicName": "سُورَةُ قُرَيۡشٍ",
+  "englishName": "Quraish",
+  "englishNameTranslation": "Quraysh",
+  "revelationType": "Meccan",
+  "numberOfAyahs": 4,
+  "ayahs": [
+    {
+      "numberInSurah": 1,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ لِإِيلَٰفِ قُرَيْشٍ",
+      "en": "For the accustomed security of the Quraysh -"
+    },
+    {
+      "numberInSurah": 2,
+      "text": "إِۦلَٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ",
+      "en": "Their accustomed security [in] the caravan of winter and summer -"
+    },
+    {
+      "numberInSurah": 3,
+      "text": "فَلْيَعْبُدُوا۟ رَبَّ هَٰذَا ٱلْبَيْتِ",
+      "en": "Let them worship the Lord of this House,"
+    },
+    {
+      "numberInSurah": 4,
+      "text": "ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍۢ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+      "en": "Who has fed them, [saving them] from hunger and made them safe, [saving them] from fear."
+    }
+  ]
+}

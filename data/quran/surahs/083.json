@@ -1,0 +1,191 @@
+{
+  "number": 83,
+  "name": "Al-Mutaffifin",
+  "arabicName": "سُورَةُ المُطَفِّفِينَ",
+  "englishName": "Al-Mutaffifin",
+  "englishNameTranslation": "Defrauding",
+  "revelationType": "Meccan",
+  "numberOfAyahs": 36,
+  "ayahs": [
+    {
+      "numberInSurah": 1,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَيْلٌۭ لِّلْمُطَفِّفِينَ",
+      "en": "Woe to those who give less [than due],"
+    },
+    {
+      "numberInSurah": 2,
+      "text": "ٱلَّذِينَ إِذَا ٱكْتَالُوا۟ عَلَى ٱلنَّاسِ يَسْتَوْفُونَ",
+      "en": "Who, when they take a measure from people, take in full."
+    },
+    {
+      "numberInSurah": 3,
+      "text": "وَإِذَا كَالُوهُمْ أَو وَّزَنُوهُمْ يُخْسِرُونَ",
+      "en": "But if they give by measure or by weight to them, they cause loss."
+    },
+    {
+      "numberInSurah": 4,
+      "text": "أَلَا يَظُنُّ أُو۟لَٰٓئِكَ أَنَّهُم مَّبْعُوثُونَ",
+      "en": "Do they not think that they will be resurrected"
+    },
+    {
+      "numberInSurah": 5,
+      "text": "لِيَوْمٍ عَظِيمٍۢ",
+      "en": "For a tremendous Day -"
+    },
+    {
+      "numberInSurah": 6,
+      "text": "يَوْمَ يَقُومُ ٱلنَّاسُ لِرَبِّ ٱلْعَٰلَمِينَ",
+      "en": "The Day when mankind will stand before the Lord of the worlds?"
+    },
+    {
+      "numberInSurah": 7,
+      "text": "كَلَّآ إِنَّ كِتَٰبَ ٱلْفُجَّارِ لَفِى سِجِّينٍۢ",
+      "en": "No! Indeed, the record of the wicked is in sijjeen."
+    },
+    {
+      "numberInSurah": 8,
+      "text": "وَمَآ أَدْرَىٰكَ مَا سِجِّينٌۭ",
+      "en": "And what can make you know what is sijjeen?"
+    },
+    {
+      "numberInSurah": 9,
+      "text": "كِتَٰبٌۭ مَّرْقُومٌۭ",
+      "en": "It is [their destination recorded in] a register inscribed."
+    },
+    {
+      "numberInSurah": 10,
+      "text": "وَيْلٌۭ يَوْمَئِذٍۢ لِّلْمُكَذِّبِينَ",
+      "en": "Woe, that Day, to the deniers,"
+    },
+    {
+      "numberInSurah": 11,
+      "text": "ٱلَّذِينَ يُكَذِّبُونَ بِيَوْمِ ٱلدِّينِ",
+      "en": "Who deny the Day of Recompense."
+    },
+    {
+      "numberInSurah": 12,
+      "text": "وَمَا يُكَذِّبُ بِهِۦٓ إِلَّا كُلُّ مُعْتَدٍ أَثِيمٍ",
+      "en": "And none deny it except every sinful transgressor."
+    },
+    {
+      "numberInSurah": 13,
+      "text": "إِذَا تُتْلَىٰ عَلَيْهِ ءَايَٰتُنَا قَالَ أَسَٰطِيرُ ٱلْأَوَّلِينَ",
+      "en": "When Our verses are recited to him, he says, \"Legends of the former peoples.\""
+    },
+    {
+      "numberInSurah": 14,
+      "text": "كَلَّا ۖ بَلْ ۜ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا۟ يَكْسِبُونَ",
+      "en": "No! Rather, the stain has covered their hearts of that which they were earning."
+    },
+    {
+      "numberInSurah": 15,
+      "text": "كَلَّآ إِنَّهُمْ عَن رَّبِّهِمْ يَوْمَئِذٍۢ لَّمَحْجُوبُونَ",
+      "en": "No! Indeed, from their Lord, that Day, they will be partitioned."
+    },
+    {
+      "numberInSurah": 16,
+      "text": "ثُمَّ إِنَّهُمْ لَصَالُوا۟ ٱلْجَحِيمِ",
+      "en": "Then indeed, they will [enter and] burn in Hellfire."
+    },
+    {
+      "numberInSurah": 17,
+      "text": "ثُمَّ يُقَالُ هَٰذَا ٱلَّذِى كُنتُم بِهِۦ تُكَذِّبُونَ",
+      "en": "Then it will be said [to them], \"This is what you used to deny.\""
+    },
+    {
+      "numberInSurah": 18,
+      "text": "كَلَّآ إِنَّ كِتَٰبَ ٱلْأَبْرَارِ لَفِى عِلِّيِّينَ",
+      "en": "No! Indeed, the record of the righteous is in 'illiyyun."
+    },
+    {
+      "numberInSurah": 19,
+      "text": "وَمَآ أَدْرَىٰكَ مَا عِلِّيُّونَ",
+      "en": "And what can make you know what is 'illiyyun?"
+    },
+    {
+      "numberInSurah": 20,
+      "text": "كِتَٰبٌۭ مَّرْقُومٌۭ",
+      "en": "It is [their destination recorded in] a register inscribed"
+    },
+    {
+      "numberInSurah": 21,
+      "text": "يَشْهَدُهُ ٱلْمُقَرَّبُونَ",
+      "en": "Which is witnessed by those brought near [to Allah]."
+    },
+    {
+      "numberInSurah": 22,
+      "text": "إِنَّ ٱلْأَبْرَارَ لَفِى نَعِيمٍ",
+      "en": "Indeed, the righteous will be in pleasure"
+    },
+    {
+      "numberInSurah": 23,
+      "text": "عَلَى ٱلْأَرَآئِكِ يَنظُرُونَ",
+      "en": "On adorned couches, observing."
+    },
+    {
+      "numberInSurah": 24,
+      "text": "تَعْرِفُ فِى وُجُوهِهِمْ نَضْرَةَ ٱلنَّعِيمِ",
+      "en": "You will recognize in their faces the radiance of pleasure."
+    },
+    {
+      "numberInSurah": 25,
+      "text": "يُسْقَوْنَ مِن رَّحِيقٍۢ مَّخْتُومٍ",
+      "en": "They will be given to drink [pure] wine [which was] sealed."
+    },
+    {
+      "numberInSurah": 26,
+      "text": "خِتَٰمُهُۥ مِسْكٌۭ ۚ وَفِى ذَٰلِكَ فَلْيَتَنَافَسِ ٱلْمُتَنَٰفِسُونَ",
+      "en": "The last of it is musk. So for this let the competitors compete."
+    },
+    {
+      "numberInSurah": 27,
+      "text": "وَمِزَاجُهُۥ مِن تَسْنِيمٍ",
+      "en": "And its mixture is of Tasneem,"
+    },
+    {
+      "numberInSurah": 28,
+      "text": "عَيْنًۭا يَشْرَبُ بِهَا ٱلْمُقَرَّبُونَ",
+      "en": "A spring from which those near [to Allah] drink."
+    },
+    {
+      "numberInSurah": 29,
+      "text": "إِنَّ ٱلَّذِينَ أَجْرَمُوا۟ كَانُوا۟ مِنَ ٱلَّذِينَ ءَامَنُوا۟ يَضْحَكُونَ",
+      "en": "Indeed, those who committed crimes used to laugh at those who believed."
+    },
+    {
+      "numberInSurah": 30,
+      "text": "وَإِذَا مَرُّوا۟ بِهِمْ يَتَغَامَزُونَ",
+      "en": "And when they passed by them, they would exchange derisive glances."
+    },
+    {
+      "numberInSurah": 31,
+      "text": "وَإِذَا ٱنقَلَبُوٓا۟ إِلَىٰٓ أَهْلِهِمُ ٱنقَلَبُوا۟ فَكِهِينَ",
+      "en": "And when they returned to their people, they would return jesting."
+    },
+    {
+      "numberInSurah": 32,
+      "text": "وَإِذَا رَأَوْهُمْ قَالُوٓا۟ إِنَّ هَٰٓؤُلَآءِ لَضَآلُّونَ",
+      "en": "And when they saw them, they would say, \"Indeed, those are truly lost.\""
+    },
+    {
+      "numberInSurah": 33,
+      "text": "وَمَآ أُرْسِلُوا۟ عَلَيْهِمْ حَٰفِظِينَ",
+      "en": "But they had not been sent as guardians over them."
+    },
+    {
+      "numberInSurah": 34,
+      "text": "فَٱلْيَوْمَ ٱلَّذِينَ ءَامَنُوا۟ مِنَ ٱلْكُفَّارِ يَضْحَكُونَ",
+      "en": "So Today those who believed are laughing at the disbelievers,"
+    },
+    {
+      "numberInSurah": 35,
+      "text": "عَلَى ٱلْأَرَآئِكِ يَنظُرُونَ",
+      "en": "On adorned couches, observing."
+    },
+    {
+      "numberInSurah": 36,
+      "text": "هَلْ ثُوِّبَ ٱلْكُفَّارُ مَا كَانُوا۟ يَفْعَلُونَ",
+      "en": "Have the disbelievers [not] been rewarded [this Day] for what they used to do?"
+    }
+  ]
+}

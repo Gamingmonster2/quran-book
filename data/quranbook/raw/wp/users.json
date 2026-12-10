@@ -1,0 +1,41 @@
+[
+  {
+    "id": 3,
+    "name": "Abdullah",
+    "url": "",
+    "description": "",
+    "link": "https://quranbook.org/author/abdullah/",
+    "slug": "abdullah",
+    "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/75e1f66d8f9a10c8cb418b5177a2122773ed401e1e45cc1eceec4e57d8786c37?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/75e1f66d8f9a10c8cb418b5177a2122773ed401e1e45cc1eceec4e57d8786c37?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/75e1f66d8f9a10c8cb418b5177a2122773ed401e1e45cc1eceec4e57d8786c37?s=96&d=mm&r=g"
+    }
+  },
+  {
+    "id": 1,
+    "name": "At God's door",
+    "url": "https://quranbook.org",
+    "description": "",
+    "link": "https://quranbook.org/author/admin/",
+    "slug": "admin",
+    "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/5803deb3abbfc4698936afd18c094da1ddbf11477c3eeb0d673f090a9b0ad8bf?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/5803deb3abbfc4698936afd18c094da1ddbf11477c3eeb0d673f090a9b0ad8bf?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/5803deb3abbfc4698936afd18c094da1ddbf11477c3eeb0d673f090a9b0ad8bf?s=96&d=mm&r=g"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Servant of Islam",
+    "url": "",
+    "description": "",
+    "link": "https://quranbook.org/author/servant-of-islam/",
+    "slug": "servant-of-islam",
+    "avatar_urls": {
+      "24": "https://secure.gravatar.com/avatar/eb0c1a3d639b88dda1d6c3dac0327b3e70d1d28f55053a6d0f6e26f33df36cbf?s=24&d=mm&r=g",
+      "48": "https://secure.gravatar.com/avatar/eb0c1a3d639b88dda1d6c3dac0327b3e70d1d28f55053a6d0f6e26f33df36cbf?s=48&d=mm&r=g",
+      "96": "https://secure.gravatar.com/avatar/eb0c1a3d639b88dda1d6c3dac0327b3e70d1d28f55053a6d0f6e26f33df36cbf?s=96&d=mm&r=g"
+    }
+  }
+]

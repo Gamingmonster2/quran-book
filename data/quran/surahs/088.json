@@ -1,0 +1,141 @@
+{
+  "number": 88,
+  "name": "Al-Ghaashiya",
+  "arabicName": "سُورَةُ الغَاشِيَةِ",
+  "englishName": "Al-Ghaashiya",
+  "englishNameTranslation": "The Overwhelming",
+  "revelationType": "Meccan",
+  "numberOfAyahs": 26,
+  "ayahs": [
+    {
+      "numberInSurah": 1,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ هَلْ أَتَىٰكَ حَدِيثُ ٱلْغَٰشِيَةِ",
+      "en": "Has there reached you the report of the Overwhelming [event]?"
+    },
+    {
+      "numberInSurah": 2,
+      "text": "وُجُوهٌۭ يَوْمَئِذٍ خَٰشِعَةٌ",
+      "en": "[Some] faces, that Day, will be humbled,"
+    },
+    {
+      "numberInSurah": 3,
+      "text": "عَامِلَةٌۭ نَّاصِبَةٌۭ",
+      "en": "Working [hard] and exhausted."
+    },
+    {
+      "numberInSurah": 4,
+      "text": "تَصْلَىٰ نَارًا حَامِيَةًۭ",
+      "en": "They will [enter to] burn in an intensely hot Fire."
+    },
+    {
+      "numberInSurah": 5,
+      "text": "تُسْقَىٰ مِنْ عَيْنٍ ءَانِيَةٍۢ",
+      "en": "They will be given drink from a boiling spring."
+    },
+    {
+      "numberInSurah": 6,
+      "text": "لَّيْسَ لَهُمْ طَعَامٌ إِلَّا مِن ضَرِيعٍۢ",
+      "en": "For them there will be no food except from a poisonous, thorny plant"
+    },
+    {
+      "numberInSurah": 7,
+      "text": "لَّا يُسْمِنُ وَلَا يُغْنِى مِن جُوعٍۢ",
+      "en": "Which neither nourishes nor avails against hunger."
+    },
+    {
+      "numberInSurah": 8,
+      "text": "وُجُوهٌۭ يَوْمَئِذٍۢ نَّاعِمَةٌۭ",
+      "en": "[Other] faces, that Day, will show pleasure."
+    },
+    {
+      "numberInSurah": 9,
+      "text": "لِّسَعْيِهَا رَاضِيَةٌۭ",
+      "en": "With their effort [they are] satisfied"
+    },
+    {
+      "numberInSurah": 10,
+      "text": "فِى جَنَّةٍ عَالِيَةٍۢ",
+      "en": "In an elevated garden,"
+    },
+    {
+      "numberInSurah": 11,
+      "text": "لَّا تَسْمَعُ فِيهَا لَٰغِيَةًۭ",
+      "en": "Wherein they will hear no unsuitable speech."
+    },
+    {
+      "numberInSurah": 12,
+      "text": "فِيهَا عَيْنٌۭ جَارِيَةٌۭ",
+      "en": "Within it is a flowing spring."
+    },
+    {
+      "numberInSurah": 13,
+      "text": "فِيهَا سُرُرٌۭ مَّرْفُوعَةٌۭ",
+      "en": "Within it are couches raised high"
+    },
+    {
+      "numberInSurah": 14,
+      "text": "وَأَكْوَابٌۭ مَّوْضُوعَةٌۭ",
+      "en": "And cups put in place"
+    },
+    {
+      "numberInSurah": 15,
+      "text": "وَنَمَارِقُ مَصْفُوفَةٌۭ",
+      "en": "And cushions lined up"
+    },
+    {
+      "numberInSurah": 16,
+      "text": "وَزَرَابِىُّ مَبْثُوثَةٌ",
+      "en": "And carpets spread around."
+    },
+    {
+      "numberInSurah": 17,
+      "text": "أَفَلَا يَنظُرُونَ إِلَى ٱلْإِبِلِ كَيْفَ خُلِقَتْ",
+      "en": "Then do they not look at the camels - how they are created?"
+    },
+    {
+      "numberInSurah": 18,
+      "text": "وَإِلَى ٱلسَّمَآءِ كَيْفَ رُفِعَتْ",
+      "en": "And at the sky - how it is raised?"
+    },
+    {
+      "numberInSurah": 19,
+      "text": "وَإِلَى ٱلْجِبَالِ كَيْفَ نُصِبَتْ",
+      "en": "And at the mountains - how they are erected?"
+    },
+    {
+      "numberInSurah": 20,
+      "text": "وَإِلَى ٱلْأَرْضِ كَيْفَ سُطِحَتْ",
+      "en": "And at the earth - how it is spread out?"
+    },
+    {
+      "numberInSurah": 21,
+      "text": "فَذَكِّرْ إِنَّمَآ أَنتَ مُذَكِّرٌۭ",
+      "en": "So remind, [O Muhammad]; you are only a reminder."
+    },
+    {
+      "numberInSurah": 22,
+      "text": "لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ",
+      "en": "You are not over them a controller."
+    },
+    {
+      "numberInSurah": 23,
+      "text": "إِلَّا مَن تَوَلَّىٰ وَكَفَرَ",
+      "en": "However, he who turns away and disbelieves -"
+    },
+    {
+      "numberInSurah": 24,
+      "text": "فَيُعَذِّبُهُ ٱللَّهُ ٱلْعَذَابَ ٱلْأَكْبَرَ",
+      "en": "Then Allah will punish him with the greatest punishment."
+    },
+    {
+      "numberInSurah": 25,
+      "text": "إِنَّ إِلَيْنَآ إِيَابَهُمْ",
+      "en": "Indeed, to Us is their return."
+    },
+    {
+      "numberInSurah": 26,
+      "text": "ثُمَّ إِنَّ عَلَيْنَا حِسَابَهُم",
+      "en": "Then indeed, upon Us is their account."
+    }
+  ]
+}

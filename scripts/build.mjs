@@ -1,4 +1,4 @@
-import fs from 'node:fs';
+﻿import fs from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
@@ -20,7 +20,11 @@ const itemPath = (item) => {
 };
 
 const meta = readJson('quranbook/meta.json');
-const posts = readJson('quranbook/raw/wp/posts.json')
+const generatedSurahPosts = readJsonOptional('quranbook/generated-surah-posts.json') || [];
+const rawPosts = readJson('quranbook/raw/wp/posts.json');
+const postBySlug = new Set(rawPosts.map((p) => String(p.slug || '')));
+const extraSurahPosts = generatedSurahPosts.filter((p) => p && p.status === 'publish' && p.type === 'post' && !postBySlug.has(String(p.slug || '')));
+const posts = [...rawPosts, ...extraSurahPosts]
   .filter((p) => p.status === 'publish' && p.type === 'post')
   .map((p) => ({
     ...p,
@@ -28,7 +32,8 @@ const posts = readJson('quranbook/raw/wp/posts.json')
     title: typeof p.title === 'string' ? p.title : (p.title?.rendered || ''),
     content: typeof p.content === 'string' ? p.content : (p.content?.rendered || ''),
     excerpt: typeof p.excerpt === 'string' ? p.excerpt : (p.excerpt?.rendered || ''),
-  }));
+  }))
+  .sort((a,b)=> String(b.date||'').localeCompare(String(a.date||'')));
 const pages = readJson('quranbook/raw/wp/pages.json')
   .filter((p) => p.status === 'publish' && p.type === 'page')
   .map((p) => ({
@@ -53,6 +58,136 @@ const asma = readJsonOptional('quranbook/inventory/asma.json');
 const imageMap = readJsonOptional('quranbook/inventory/image-map.json');
 const imageLookup = new Map(Object.entries(imageMap));
 const imagePathLookup = new Map([...imageLookup.values()].filter((x) => x?.path && x?.width && x?.height).map((x) => [x.path, x]));
+
+const surahIndex = readJsonOptional('quran/index.json');
+const surahCache = new Map();
+function getSurah(n){
+  const k = String(n).padStart(3,'0');
+  if (surahCache.has(k)) return surahCache.get(k);
+  const file = path.join(dataDir, 'quran/surahs', k + '.json');
+  if (!fs.existsSync(file)) { surahCache.set(k, null); return null; }
+  const surah = JSON.parse(fs.readFileSync(file, 'utf8'));
+  surahCache.set(k, surah);
+  return surah;
+}
+const SURAH_NAMES = (surahIndex && surahIndex.names) || [];
+function normAr(str=''){ return String(str).replace(/[إأآٱ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/ء/g,'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/\s+/g,' ').trim(); }
+const SURAH_LOOKUP = new Map(SURAH_NAMES.map((n,i)=>[normAr(n), i+1]));
+function detectSurahNumber(item){
+  const rawTitle = String(item?.title || '');
+  const rawSlug = decodeURIComponentSafe(item?.slug || '');
+  const hay = [rawTitle, rawSlug, item?.path].filter(Boolean).join(' ');
+  const n = normAr(hay);
+  const slugN = normAr(rawSlug.replace(/[-_/]+/g, ' '));
+  const titleN = normAr(rawTitle);
+  const sorted = [...SURAH_LOOKUP.entries()].sort((a,b)=>b[0].length-a[0].length);
+
+  // Primary: explicit "سورة <name>" in title/slug/path (normalized). Avoid false positives like "الناس".
+  for (const [name,num] of sorted){
+    const nameN = normAr(name);
+    const noAl = nameN.replace(/^ال/, '');
+    const patterns = [
+      'سوره ' + nameN,
+      'سورة ' + nameN,
+      'سوره ال ' + noAl,
+      'سورة ال ' + noAl,
+      'سوره ال' + noAl,
+      'سورة ال' + noAl
+    ];
+    if (patterns.some(p => n.includes(p))) return num;
+    if (patterns.some(p => slugN.includes(p))) return num;
+  }
+
+  // Secondary: slug starts/contains "سورة-<name>" as bounded token.
+  const m = rawSlug.match(/(?:^|\/)سورة-([^\/]+)/);
+  if (m){
+    const cand = normAr(m[1].replace(/-(?:مكتوبة|كاملة|مع|بخط|mp3|مكتوبه|كامل|pdf).*$/,'').replace(/-/g,' ').trim());
+    if (SURAH_LOOKUP.has(cand)) return SURAH_LOOKUP.get(cand);
+    for (const [name,num] of sorted){
+      const nn = normAr(name);
+      if (cand === nn || cand.startsWith(nn + ' ') || ('ال' + cand) === nn) return num;
+    }
+  }
+
+  // Tertiary: title starts with سورة <name>
+  for (const [name,num] of sorted){
+    const nameN = normAr(name);
+    if (titleN.startsWith('سوره ' + nameN) || titleN.startsWith('سورة ' + nameN)) return num;
+  }
+
+  return null;
+}function isQuranSurahPost(item){ return detectSurahNumber(item) !== null; }
+function renderSurahArticle(item){
+  const surahNum = detectSurahNumber(item);
+  const surah = getSurah(surahNum);
+  const name = SURAH_NAMES[surahNum-1] || (surah && surah.name) || item.title || '';
+  const displayTitle = item.title || ('سورة ' + name + ' مكتوبة كاملة');
+  if(!surah){
+    return { displayTitle, contentHtml: cleanContent(item.content||'', {title:displayTitle}), desc: makeDesc(item), surahNum, isMushaf:false };
+  }
+  const ayahCount = surah.numberOfAyahs || (surah.ayahs?surah.ayahs.length:0);
+  const typeLabel = surah.revelationType === 'Meccan' ? 'مكية' : (surah.revelationType === 'Medinan' ? 'مدنية' : (surah.revelationType||''));
+  const intro = `<p class="q-intro">تقرأون في هذه الصفحة <strong>${esc(displayTitle)}</strong> كاملة بالتشكيل من المصحف الشريف، مع إمكانية إظهار الترجمة الإنجليزية (Sahih International)، والاستماع للتلاوة، وتكبير الخط ونسخ النص.</p>`;
+  const infoTable = `
+    <div class="q-info">
+      <div class="q-info__row"><span class="q-info__k">السورة</span><span class="q-info__v">سورة ${esc(name)}</span></div>
+      <div class="q-info__row"><span class="q-info__k">رقم السورة</span><span class="q-info__v">${surahNum}</span></div>
+      <div class="q-info__row"><span class="q-info__k">عدد الآيات</span><span class="q-info__v">${ayahCount}</span></div>
+      <div class="q-info__row"><span class="q-info__k">النوع</span><span class="q-info__v">${esc(typeLabel)}</span></div>
+    </div>`;
+  const toolbar = `
+    <div class="q-toolbar" data-quran-toolbar>
+      <div class="q-toolbar__row">
+        <span class="q-toolbar__label">الخط</span>
+        <button type="button" class="q-btn" data-q-action="font-inc" aria-label="تكبير الخط">أ+</button>
+        <button type="button" class="q-btn" data-q-action="font-dec" aria-label="تصغير الخط">أ-</button>
+        <button type="button" class="q-btn" data-q-action="font-toggle">تبديل الخط</button>
+        <button type="button" class="q-btn" data-q-action="toggle-trans">إظهار/إخفاء الترجمة</button>
+        <button type="button" class="q-btn" data-q-action="copy">نسخ النص</button>
+      </div>
+      <div class="q-toolbar__row q-toolbar__row--audio">
+        <label class="q-toolbar__label" for="q-reciter-${surahNum}">القارئ</label>
+        <select id="q-reciter-${surahNum}" class="q-select" data-q-reciter>
+          <option value="ar.alafasy">مشاري راشد العفاسي</option>
+          <option value="ar.abdulbasitmurattal">عبد الباسط عبد الصمد (مرتل)</option>
+          <option value="ar.abdulbasitmujawwad">عبد الباسط عبد الصمد (مجوّد)</option>
+          <option value="ar.husary">محمود خليل الحصري</option>
+          <option value="ar.minshawi">محمد صديق المنشاوي</option>
+          <option value="ar.mahermuaiqly">ماهر المعيقلي</option>
+          <option value="ar.ahmedajamy">أحمد بن علي العجمي</option>
+          <option value="ar.saoodshuraym">سعود الشريم</option>
+        </select>
+        <audio class="q-audio" data-q-audio controls preload="none" src="https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/${surahNum}.mp3"></audio>
+      </div>
+    </div>`;
+  const bism = (surahNum !== 1 && surahNum !== 9) ? '<div class="q-bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>' : '';
+  const ayahs = surah.ayahs.map(a => {
+    let text = String(a.text || '').trim();
+    if (surahNum !== 1 && a.numberInSurah === 1) text = text.replace(/^بِسْمِ\s+ٱللَّهِ\s+ٱلرَّحْمَٰنِ\s+ٱلرَّحِيمِ\s*/,'').trim();
+    return `
+      <div class="q-ayah">
+        <p class="q-ar" dir="rtl"><span class="q-ar-text">${esc(text)}</span> <span class="q-ayah-num">﴿${a.numberInSurah}﴾</span></p>
+        <p class="q-en" lang="en" dir="ltr" hidden>${esc(a.en || '')}</p>
+      </div>`;
+  }).join('\n');
+  const contentHtml = `
+    <section class="quran-reader" data-quran-reader data-surah="${surahNum}">
+      ${intro}
+      ${infoTable}
+      ${toolbar}
+      <div class="q-sheet">
+        <div class="q-sheet__head">
+          <span class="q-sheet__label">سورة ${esc(name)}</span>
+          <span class="q-sheet__meta">${ayahCount} آيات • ${esc(typeLabel)}</span>
+        </div>
+        ${bism}
+        <div class="q-ayahs" id="q-ayahs">${ayahs}</div>
+      </div>
+      <p class="q-note">النص القرآني: المصحف العثماني. الترجمة الإنجليزية: Sahih International. مصدر الصوت: Islamic Network CDN (قابل للتبديل بالقارئ).</p>
+    </section>`;
+  const desc = `سورة ${name} مكتوبة كاملة بالتشكيل من المصحف الشريف مع ترجمة إنجليزية (Sahih International) والاستماع للتلاوة.`;
+  return { displayTitle, contentHtml, desc, surahNum, surahName:name, isMushaf:true };
+}
 const reciters = Array.isArray(readJsonOptional('quranbook/inventory/reciters.json')) ? readJsonOptional('quranbook/inventory/reciters.json') : [];
 const tvquranCache = readJsonOptional('quranbook/inventory/tvquran.json') || {};
 const youtubeMeta = readJsonOptional('quranbook/inventory/youtube-meta.json') || {};
@@ -185,17 +320,20 @@ function generateContentPage(item, kind) {
     : (enh?.description || makeDesc(item));
   const canonical = siteUrl + item.path;
   const ogType = kind === 'post' ? 'article' : 'website';
-  const contentHtml = isBuilder ? renderAsmaBuilder() : isReciterHub ? renderReciterHub() : cleanContent(enh?.content || item.content || '', { title: displayTitle });
+  const mushaf = (!isBuilder && !isReciterHub && kind === 'post' && isQuranSurahPost(item)) ? renderSurahArticle(item) : null;
+  const contentHtml = isBuilder ? renderAsmaBuilder() : isReciterHub ? renderReciterHub() : (mushaf ? mushaf.contentHtml : cleanContent(enh?.content || item.content || '', { title: (mushaf ? mushaf.displayTitle : displayTitle) }));
   const dateStr = fmtDate(item.date);
   const modifiedDate = enh?.dateModified || item.modified || item.date;
   const cats = (item.categories || []).map(c => { const rc = resolveCategory(c); return `<a href="/category/${catSlug(rc)}/">${esc(rc.name)}</a>`; }).join('، ');
   const isHome = kind === 'page' && item.path === '/';
   const hideTitle = isBuilder || isReciterHub;
+  const pageTitle = (typeof mushaf !== 'undefined' && mushaf) ? mushaf.displayTitle : displayTitle;
+  const pageDesc = (typeof mushaf !== 'undefined' && mushaf) ? mushaf.desc : desc;
   const breadcrumb = (kind === 'post' || (kind === 'page' && !isHome))
-    ? `<nav class="breadcrumbs"><a href="/">???????>????????</a> / ${kind === 'post' ? '<a href="/blog/">???????>????????</a> / ' : ''}<span>${esc(displayTitle)}</span></nav>`
+    ? `<nav class="breadcrumbs"><a href="/">الرئيسية</a> / ${kind === 'post' ? ((typeof mushaf !== 'undefined' && mushaf) ? '<a href="/blog/">المقالات</a> / <a href="/category/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8/">المصحف مكتوب كامل</a> / ' : '<a href="/blog/">المقالات</a> / ') : ''}<span>${esc(pageTitle)}</span></nav>`
     : '';
   const metaLine = kind === 'post'
-    ? `<div class="meta">${enh ? '' : `<span>?? ${dateStr}</span>`}${cats ? `<span>?? ${cats}</span>` : ''}</div>`
+    ? `<div class="meta">${enh ? '' : `<span>📅 ${dateStr}</span>`}${cats ? `<span>🏷 ${cats}</span>` : ''}</div>`
     : '';
   const strip = enh ? articleStrip(enh, dateStr) : '';
   const oldComments = kind === 'post' ? (comments[String(item.id)] || []) : [];
@@ -218,68 +356,73 @@ function generateContentPage(item, kind) {
       <section class="home-hero">
         <div class="home-hero__inner">
           <div class="home-hero__main">
-            <p class="home-hero__eyebrow">? ???? ?????? ???????</p>
+            <p class="home-hero__eyebrow">✦ منصة قرآنية متكاملة</p>
             <h1>${esc(siteName)}</h1>
-            <p class="home-hero__lead">????? ?????? ??????? ?????? ???? ??????? ???????? ?? ???? ????. ???? ?????? ??????? ?????? ?? ?????? ??? ?? ??????? ???????? ??????.</p>
+            <p class="home-hero__lead">مكتبة قرآنية ومقالات منتقاة تجمع القراءة والمعرفة في مكان واحد. نبني النسخة الجديدة بهدوء، مع الحفاظ على كل الروابط والمحتوى الأصلي.</p>
             <div class="home-hero__actions">
-              <a class="btn btn--primary" href="/blog/">???? ???????>????????</a>
-              <a class="btn btn--ghost" href="/the-quranic-library/">??????? ???????>????????</a>
+              <a class="btn btn--primary" href="/blog/">تصفح المقالات</a>
+              <a class="btn btn--ghost" href="/the-quranic-library/">المكتبة القرآنية</a>
             </div>
           </div>
-          <aside class="home-hero__aside" aria-label="???">
-            <p class="hero-verse">? ??????? ???????????? ???????? ????????? ??????????????? ???????? ?<span class="hero-verse__ref">???? ? ? 29</span></p>
+          <aside class="home-hero__aside" aria-label="آية">
+            <p class="hero-verse">﴿ كِتَابٌ أَنزَلْنَاهُ إِلَيْكَ مُبَارَكٌ لِّيَدَّبَّرُوا آيَاتِهِ ﴾<span class="hero-verse__ref">سورة ص — 29</span></p>
           </aside>
         </div>
       </section>
 
-      <section class="stats-strip" aria-label="???????">
-        <div class="stat-card"><span class="stat-card__num">${posts.length}</span><span class="stat-card__label">???? ??????</span></div>
-        <div class="stat-card"><span class="stat-card__num">${categories.length || ''}</span><span class="stat-card__label">?????</span></div>
-        <div class="stat-card"><span class="stat-card__num">${(tags||[]).length || ''}</span><span class="stat-card__label">???</span></div>
-        <div class="stat-card"><span class="stat-card__num">v2</span><span class="stat-card__label">???? ??? ???????</span></div>
+      <section class="stats-strip" aria-label="إحصاءات">
+        <div class="stat-card"><span class="stat-card__num">${posts.length}</span><span class="stat-card__label">مقال ومنشور</span></div>
+        <div class="stat-card"><span class="stat-card__num">${categories.length || ''}</span><span class="stat-card__label">تصنيف</span></div>
+        <div class="stat-card"><span class="stat-card__num">${(tags||[]).length || ''}</span><span class="stat-card__label">وسم</span></div>
+        <div class="stat-card"><span class="stat-card__num">v2</span><span class="stat-card__label">نسخة قيد التطوير</span></div>
       </section>
 
       <div class="section-head">
+      <div class="section-head">
         <div>
-          <h2>???? ????????</h2>
-          <p>??????? ????? ?? ????? Quran Book.</p>
+          <p class="section-kicker">محتوى مختار</p>
+          <h2>المقالات</h2>
+          <p>مختارات حديثة من مكتبة Quran Book.</p>
         </div>
-        <a class="section-link" href="/blog/">?? ???????? >????????</a>
+        <a class="section-link" href="/blog/">كل المقالات ←</a>
       </div>
-      <section class="grid">${latest || '<div class="empty">?? ???? ????? ???.</div>'}</section>
+      <section class="grid">${latest || '<div class="empty">لا يوجد محتوى حالياً.</div>'}</section>
+
+      <div class="section-head">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">التصنيفات</p>
+          <h2>تصفح حسب الموضوع</h2>
+          <p>تصنيفات تساعدك على الوصول السريع.</p>
+        </div>
+      </div>
+      <div class="topics-wrap">${catsHtml || '<p class="muted">لا توجد تصنيفات حالياً.</p>'}</div>
 
       <div class="section-head">
         <div>
-          <h2>???? ??? ???????</h2>
-          <p>??????? ?????? ??? ?????? ??????.</p>
-        </div>
-      </div>
-      <div class="topics-wrap">${catsHtml || '<p class="muted">???? ????? ????????? ???.</p>'}</div>
-
-      <div class="section-head">
-        <div>
-          <h2>?????? Quran Book</h2>
-          <p>?????? ?????? ?????? ?? ??? ??????.</p>
+          <p class="section-kicker">المشاريع المرتبطة</p>
+          <h2>منظومة Quran Book</h2>
+          <p>مشاريع مرتبطة تتكامل مع هذه المنصة.</p>
         </div>
       </div>
       <div class="eco-grid">
-        <a class="eco-card" href="https://quran.com.ly" target="_blank" rel="noopener"><span class="eco-card__icon">?</span><h3>?????? ??????</h3><p>????? ?????? ?????? ?????? ???????? ?????? ?????.</p></a>
-        <a class="eco-card" href="https://quranvoice.org" target="_blank" rel="noopener"><span class="eco-card__icon">?</span><h3>Quran Voice</h3><p>??????? ???????? ????????? ???????? ???????.</p></a>
-        <a class="eco-card" href="https://www.qurancomplex.ly" target="_blank" rel="noopener"><span class="eco-card__icon">?</span><h3>???? ?????? ??????</h3><p>???? ??????? ??????? ????????? ????????.</p></a>
-        <a class="eco-card" href="https://q.com.ly" target="_blank" rel="noopener"><span class="eco-card__icon">?</span><h3>Q.com.ly</h3><p>????? ?????? ?????? ?????? ??? ????????.</p></a>
+        <a class="eco-card" href="https://quran.com.ly" target="_blank" rel="noopener"><span class="eco-card__icon">📖</span><h3>القرآن الكريم</h3><p>تصفح وقراءة القرآن الكريم بواجهة واضحة.</p></a>
+        <a class="eco-card" href="https://quranvoice.org" target="_blank" rel="noopener"><span class="eco-card__icon">🎧</span><h3>Quran Voice</h3><p>مشاريع صوتية وخدمات قرآنية وتجارب تفاعلية.</p></a>
+        <a class="eco-card" href="https://www.qurancomplex.ly" target="_blank" rel="noopener"><span class="eco-card__icon">🏛</span><h3>مجمع القرآن الكريم</h3><p>موقع المجمع والجهود والخدمات القرآنية.</p></a>
+        <a class="eco-card" href="https://q.com.ly" target="_blank" rel="noopener"><span class="eco-card__icon">🔗</span><h3>Q.com.ly</h3><p>بوابة وروابط ومشاريع ضمن المنظومة.</p></a>
       </div>
 
       <section class="home-about">
         <div class="home-about__inner">
           <div>
-            <p class="hero__eyebrow">?? ???????</p>
-            <h2>???? ???? ?????? ???? ?????</h2>
-            <p>Quran Book ????? ???? ??????? ??????? ????????? ???????? ??????? ?? ????? ????? ??????. ??? ?????? ?? ?????? (??????) ???? ?????? ???? ?????.</p>
+            <p class="hero__eyebrow">عن المنصة</p>
+            <h2>نبني منصة قرآنية أوضح وأنفع</h2>
+            <p>Quran Book منصة تجمع المقالات والمكتبة والموارد القرآنية في مكان واحد منظم. هذه نسخة قيد التطوير (v2) مع الحفاظ على الروابط الأصلية.</p>
           </div>
-          <a class="btn btn--ghost" href="/about/">???? ????>????????</a>
+          <a class="btn btn--ghost" href="/about-us/">عن المنصة ←</a>
         </div>
       </section>`;
-    const html = render({ title: siteName, description: desc || '????? ?????? ??????? ?????? ? Quran Book', canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'WebSite',name:siteName,url:siteUrl} });
+    const html = render({ title: siteName, description: desc || 'منصة قرآنية تجمع المقالات والمكتبة — Quran Book', canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'WebSite',name:siteName,url:siteUrl} });
     writePage(item.path, html);
     allPages.push({ loc: canonical, lastmod: (item.modified || item.date || '').slice(0,10) });
     return;
@@ -291,7 +434,7 @@ function generateContentPage(item, kind) {
       ${strip}
       ${hideTitle ? '' : `<h1>${title}</h1>`}
       ${metaLine}
-      <div class="prose">${contentHtml || '<p class="empty">?? ???? ????? ??????.</p>'}</div>
+      <div class="prose">${contentHtml || '<p class="empty">لا يوجد محتوى حالياً.</p>'}</div>
       ${kind === 'post' ? commentsSection(oldComments) : ''}
       ${kind === 'post' ? commentForm(displayTitle, canonical) : ''}
     </article>`;
@@ -315,21 +458,21 @@ function generateContentPage(item, kind) {
 
 function commentForm(title, pageUrl) {
   return `<section class="comment-form-wrap" id="respond" aria-labelledby="reply-title">
-    <h2 id="reply-title">??? ???????</h2>
-    <p class="form-note">?????? ????? ???????? ??? ?????. ?? ??? ??? ?????? ??????????.</p>
+    <h2 id="reply-title">اترك تعليقاً</h2>
+    <p class="form-note">سيتم حفظ التعليقات بعد المراجعة. لن يتم نشر البريد الإلكتروني.</p>
     <form class="comment-form" action="/api/contact" method="post">
       <input type="hidden" name="kind" value="comment">
       <input type="hidden" name="pageTitle" value="${esc(title)}">
       <input type="hidden" name="pageUrl" value="${esc(pageUrl)}">
       <div class="form-row">
-        <label>????? (???????)<input type="text" name="identity" maxlength="120" autocomplete="name"></label>
-        <label>?????? ?????????? (???????)<input type="text" name="email" maxlength="200" autocomplete="email"></label>
+        <label>الاسم (اختياري)<input type="text" name="identity" maxlength="120" autocomplete="name"></label>
+        <label>البريد الإلكتروني (اختياري)<input type="text" name="email" maxlength="200" autocomplete="email"></label>
       </div>
-      <label>???????<textarea name="message" rows="4" maxlength="4000" required placeholder="???? ?????? ???..."></textarea></label>
-      <div class="form-honey" aria-hidden="true"><label>?? ???? ??? ?????<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <label>التعليق<textarea name="message" rows="4" maxlength="4000" required placeholder="اكتب تعليقك هنا..."></textarea></label>
+      <div class="form-honey" aria-hidden="true"><label>لا تملأ هذا الحقل<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
       <div class="form-actions">
-        <button type="submit" class="form-submit">????? ???????</button>
-        <span class="form-note">?? ???? ??????? ????? ??? ??? ???????.</span>
+        <button type="submit" class="form-submit">إرسال التعليق</button>
+        <span class="form-note">لن يظهر التعليق مباشرة بعد الإرسال.</span>
       </div>
     </form>
   </section>`;
@@ -381,12 +524,11 @@ function commentBody(raw) {
 
 function articleStrip(enh, publishedDate) {
   return `<div class="article-strip" aria-label="معلومات المقالة">
-      <span class="article-strip__brand">? ${siteName}</span>
+      <span class="article-strip__brand">✦ ${siteName}</span>
+      <span>⏱ وقت القراءة ${esc(enh.readingMinutes || 1)} دقيقة</span>
       <span class="article-strip__sep" aria-hidden="true">•</span>
-      <span>? ??? ??????? ${esc(enh.readingMinutes || 1)} ?????</span>
-      <span class="article-strip__sep" aria-hidden="true">•</span>
-      <span>????: ${esc(publishedDate)}</span>
-      <span class="article-strip__updated">??? ????? ${esc(fmtDate(enh.dateModified))}</span>
+      <span>نُشر: ${esc(publishedDate)}</span>
+      <span class="article-strip__updated">آخر تحديث ${esc(fmtDate(enh.dateModified))}</span>
     </div>`;
 }
 
@@ -403,7 +545,7 @@ function generateBlogIndex() {
       ${pagination}`;
     const pth = i === 1 ? '/blog/' : `/blog/page/${i}/`;
     const canonical = siteUrl + pth;
-    const html = render({ title: i===1 ? `???????? | ${siteName}` : `???????? - ???? ${i} | ${siteName}`, description: `????? ???????? ?? ${siteName} - ???? ${i}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:'المدونة',url:canonical} });
+    const html = render({ title: i===1 ? `المقالات | ${siteName}` : `المقالات - صفحة ${i} | ${siteName}`, description: `أرشيف المقالات في ${siteName} - صفحة ${i}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:'المدونة',url:canonical} });
     writePage(pth, html);
     allPages.push({ loc: canonical, lastmod: posts[0]?.modified?.slice(0,10) || '' });
   }
@@ -424,11 +566,11 @@ function generateCategoryPages() {
     const pth = `/category/${slug}/`;
     const cards = cps.map(card).join('\n');
     const content = `
-      <nav class="breadcrumbs"><a href="/">???????>????????</a> / <a href="/blog/">???????>????????</a> / <span>${esc(cat.name)}</span></nav>
-      <section class="hero hero--page"><p class="hero__eyebrow">?????</p><h1>${esc(cat.name)}</h1><p>${cps.length} ???? ??? ??? ???????.</p></section>
+      <nav class="breadcrumbs"><a href="/">الرئيسية</a> / <a href="/blog/">المقالات</a> / <span>${esc(cat.name)}</span></nav>
+      <section class="hero hero--page"><p class="hero__eyebrow">تصنيف</p><h1>${esc(cat.name)}</h1><p>${cps.length} عنصر ضمن هذا التصنيف.</p></section>
       <section class="grid">${cards}</section>`;
     const canonical = siteUrl + pth;
-    const html = render({ title: `${esc(cat.name)} | ${siteName}`, description: `???? ??????? ??? ????? ${cat.name} ??? ${siteName}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:cat.name,url:canonical} });
+    const html = render({ title: `${esc(cat.name)} | ${siteName}`, description: `مقالات وتصنيفات ضمن قسم ${cat.name} في ${siteName}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:cat.name,url:canonical} });
     writePage(pth, html);
     allPages.push({ loc: canonical, lastmod: cps[0]?.modified?.slice(0,10) || '' });
   }
@@ -459,11 +601,11 @@ function generateTagPages() {
     const pth = `/tag/${slug}/`;
     const cards = entry.posts.slice(0, 24).map(card).join('\n');
     const content = `
-      <nav class="breadcrumbs"><a href="/">???????>????????</a> / <a href="/blog/">???????>????????</a> / <span>${esc(tag?.name || slug)}</span></nav>
-      <section class="hero hero--page"><p class="hero__eyebrow">???</p><h1>${esc(tag?.name || slug)}</h1><p>${entry.posts.length} ${entry.posts.length === 1 ? '????' : '????'} ?????? ???? ?????.</p></section>
+      <nav class="breadcrumbs"><a href="/">الرئيسية</a> / <a href="/blog/">المقالات</a> / <span>${esc(tag?.name || slug)}</span></nav>
+      <section class="hero hero--page"><p class="hero__eyebrow">وسم</p><h1>${esc(tag?.name || slug)}</h1><p>${entry.posts.length} ${entry.posts.length === 1 ? 'مقال' : 'مقالات'} مرتبطة بهذا الوسم.</p></section>
       <section class="grid">${cards || '<div class="empty">لا يوجد محتوى.</div>'}</section>`;
     const canonical = siteUrl + pth;
-    const html = render({ title: `${esc(tag?.name || slug)} | ${siteName}`, description: `???? ?????? ???? ${tag?.name || slug} ??? ${siteName}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:tag?.name || slug,url:canonical} });
+    const html = render({ title: `${esc(tag?.name || slug)} | ${siteName}`, description: `مقالات مرتبطة بوسم ${tag?.name || slug} في ${siteName}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:tag?.name || slug,url:canonical} });
     writePage(pth, html);
     allPages.push({ loc: canonical, lastmod: '' });
   }
@@ -472,20 +614,18 @@ function generateTagPages() {
 function generate404() {
   const latest = posts.slice(0, 3).map(card).join('\n');
   const content = `<section class="not-found" aria-labelledby="not-found-title">
-    <div class="not-found__ornament" aria-hidden="true">?</div>
-    <p class="not-found__eyebrow">??? 404</p>
-    <h1 id="not-found-title">?????? ??? ??????</h1>
-    <p class="not-found__lead">???? ?? ??? ?????? ?? ??????. ????? ?????? ??? ???????? ?? ???? ????????.</p>
+    <p class="not-found__eyebrow">خطأ 404</p>
+    <h1 id="not-found-title">الصفحة غير موجودة</h1>
+    <p class="not-found__lead">تعذر العثور على الصفحة المطلوبة. ربما نُقلت أو لم تعد موجودة.</p>
     <div class="not-found__actions">
-      <a class="btn btn--primary" href="/">?????? ????????</a>
-      <a class="btn btn--ghost" href="/blog/">????????</a>
-      <a class="btn btn--ghost" href="/#site-contact">????? ????</a>
+      <a class="btn btn--primary" href="/">الصفحة الرئيسية</a>
+      <a class="btn btn--ghost" href="/blog/">المقالات</a>
+      <a class="btn btn--ghost" href="/contact-us/">تواصل معنا</a>
     </div>
-  </section>
-  ${latest ? `<section class="not-found__latest"><div class="section-head"><div><h2>?????? ??????</h2><p>?? ??? ?? ???? ??? ???.</p></div><a class="section-link" href="/blog/">?? ???????? ?</a></div><div class="grid">${latest}</div></section>` : ''}`;
+  ${latest ? `<section class="not-found__latest"><div class="section-head"><div><h2>مقالات مقترحة</h2><p>قد تجد ما تبحث عنه هنا.</p></div><a class="section-link" href="/blog/">كل المقالات ←</a></div><div class="grid">${latest}</div></section>` : ''}`;
   const html = render({
     title: `404 | ${siteName}`,
-    description: '?????? ??? ?????? - Quran Book',
+    description: 'الصفحة غير موجودة - Quran Book',
     canonical: siteUrl + '/404/',
     ogType: 'website',
     content,
@@ -539,7 +679,7 @@ function imageInfoFor(imagePath) {
 
 function paginate(current, total, href) {
   if (total <= 1) return '';
-  let out = '<nav class="pagination" aria-label="????? ???????">';
+  let out = '<nav class="pagination" aria-label="ترقيم الصفحات">';
   for (let i=1;i<=total;i++) {
     if (i===current) out += `<span class="current">${i}</span>`;
     else out += `<a href="${href(i)}">${i}</a>`;
@@ -1216,3 +1356,6 @@ function readJsonOptional(name) {
   const file = path.join(dataDir, name);
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
 }
+
+
+

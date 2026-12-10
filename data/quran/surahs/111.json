@@ -1,0 +1,36 @@
+{
+  "number": 111,
+  "name": "Al-Masad",
+  "arabicName": "سُورَةُ المَسَدِ",
+  "englishName": "Al-Masad",
+  "englishNameTranslation": "The Palm Fibre",
+  "revelationType": "Meccan",
+  "numberOfAyahs": 5,
+  "ayahs": [
+    {
+      "numberInSurah": 1,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ تَبَّتْ يَدَآ أَبِى لَهَبٍۢ وَتَبَّ",
+      "en": "May the hands of Abu Lahab be ruined, and ruined is he."
+    },
+    {
+      "numberInSurah": 2,
+      "text": "مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ",
+      "en": "His wealth will not avail him or that which he gained."
+    },
+    {
+      "numberInSurah": 3,
+      "text": "سَيَصْلَىٰ نَارًۭا ذَاتَ لَهَبٍۢ",
+      "en": "He will [enter to] burn in a Fire of [blazing] flame"
+    },
+    {
+      "numberInSurah": 4,
+      "text": "وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ",
+      "en": "And his wife [as well] - the carrier of firewood."
+    },
+    {
+      "numberInSurah": 5,
+      "text": "فِى جِيدِهَا حَبْلٌۭ مِّن مَّسَدٍۭ",
+      "en": "Around her neck is a rope of [twisted] fiber."
+    }
+  ]
+}

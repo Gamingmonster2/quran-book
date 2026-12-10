@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-05T00:00:00.000Z",
+  "source": "quranbook.WordPress.2026-12-05.xml",
+  "site": {
+    "title": "Quran Book",
+    "link": "https://quranbook.org",
+    "description": "موسوعة القرآن الكريم - تنزيل السور كاملة، تلاوة صوتية، ترجمات إنجليزية ونسخ PDF للقراءة والحفظ.",
+    "base_site_url": "https://quranbook.org",
+    "base_blog_url": "https://quranbook.org"
+  },
+  "counts": {
+    "totalItems": 1968,
+    "posts": 862,
+    "postsPublished": 862,
+    "pages": 11,
+    "pagesPublished": 11,
+    "attachments": 356,
+    "redirects": 0
+  }
+}

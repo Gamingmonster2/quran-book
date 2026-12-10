@@ -1,0 +1,314 @@
+{
+  "generatedAt": "2026-12-04T15:50:39.570Z",
+  "source": {
+    "site": "https://quranbook.org",
+    "api": true,
+    "wxr": false
+  },
+  "counts": {
+    "posts": 862,
+    "pages": 11,
+    "categories": 549,
+    "tags": 556,
+    "users": 3,
+    "media": 356,
+    "knownUrls": 1978
+  },
+  "pages": [
+    {
+      "id": 620,
+      "slug": "qurans",
+      "link": "https://quranbook.org/",
+      "title": "Quran Book"
+    },
+    {
+      "id": 7039,
+      "slug": "%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a8%d8%b9%d8%af%d8%a9-%d9%84%d8%ba%d8%a7%d8%aa-%d9%85%d8%b9-32-%d9%82%d8%a7%d8%b1%d8%a6%d9%8b%d8%a7-%d8%a7%d8%b3",
+      "link": "https://quranbook.org/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a8%d8%b9%d8%af%d8%a9-%d9%84%d8%ba%d8%a7%d8%aa-%d9%85%d8%b9-32-%d9%82%d8%a7%d8%b1%d8%a6%d9%8b%d8%a7-%d8%a7%d8%b3/",
+      "title": "القرآن الكريم بعدة لغات مع 32 قارئًا – استمع وحمّل كامل المصحف"
+    },
+    {
+      "id": 7488,
+      "slug": "%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%b4%d8%a7%d9%85%d9%84%d8%a9-%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a7%d8%aa-%d9%85%d8%b9%d8%a7",
+      "link": "https://quranbook.org/%d8%a7%d9%84%d9%85%d9%88%d8%b3%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%b4%d8%a7%d9%85%d9%84%d8%a9-%d9%84%d8%aa%d8%b1%d8%ac%d9%85%d8%a7%d8%aa-%d9%85%d8%b9%d8%a7/",
+      "title": "مكتبة ترجمات القرآن الكريم"
+    },
+    {
+      "id": 7045,
+      "slug": "%d9%81%d9%87%d8%b1%d8%b3-%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85",
+      "link": "https://quranbook.org/%d9%81%d9%87%d8%b1%d8%b3-%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85/",
+      "title": "فهرس سور القران الكريم"
+    },
+    {
+      "id": 7510,
+      "slug": "%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d8%a7%d9%84%d8%aa%d9%81%d8%a7%d8%b3%d9%8a%d8%b1-%d9%88%d8%a7%d9%84%d9%83%d8%aa%d8%a8-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85%d9%8a%d8%a9",
+      "link": "https://quranbook.org/%d9%85%d9%83%d8%aa%d8%a8%d8%a9-%d8%a7%d9%84%d8%aa%d9%81%d8%a7%d8%b3%d9%8a%d8%b1-%d9%88%d8%a7%d9%84%d9%83%d8%aa%d8%a8-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85%d9%8a%d8%a9/",
+      "title": "مكتبة التفاسير والكتب الإسلامية"
+    },
+    {
+      "id": 7553,
+      "slug": "%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d8%a1",
+      "link": "https://quranbook.org/%d9%85%d9%86%d8%b5%d8%a9-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d8%a1/",
+      "title": "منصة القراء"
+    },
+    {
+      "id": 43,
+      "slug": "about",
+      "link": "https://quranbook.org/about/",
+      "title": "About"
+    },
+    {
+      "id": 49,
+      "slug": "blog",
+      "link": "https://quranbook.org/blog/",
+      "title": "Blog"
+    },
+    {
+      "id": 44,
+      "slug": "contact",
+      "link": "https://quranbook.org/contact/",
+      "title": "Contact"
+    },
+    {
+      "id": 23,
+      "slug": "quranonline",
+      "link": "https://quranbook.org/quranonline/",
+      "title": "Digital Quran Repository"
+    },
+    {
+      "id": 7539,
+      "slug": "the-quranic-library",
+      "link": "https://quranbook.org/the-quranic-library/",
+      "title": "The Quranic Library"
+    }
+  ],
+  "embeds": {
+    "youtubeRefs": 150,
+    "tvquranLikeRefs": 492,
+    "audioFileRefs": 157,
+    "uniqueIframes": 584,
+    "hosts": {
+      "archive.org": 44,
+      "www.youtube.com": 150,
+      "qurancomplex.gov.sa": 6,
+      "www.tvquran.com": 492,
+      "docs.google.com": 1,
+      "suratmp3.com": 1,
+      "w.soundcloud.com": 1
+    }
+  },
+  "links": {
+    "internal": 799,
+    "external": 1713,
+    "wpUploadLinks": 16
+  },
+  "sampleSpecial": [
+    {
+      "id": 6675,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d8%a8%d8%af%d9%88%d9%86-%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa/",
+      "title": "تحميل القرآن الكريم PDF بدون إنترنت"
+    },
+    {
+      "id": 6676,
+      "link": "https://quranbook.org/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a8%d8%b5%d9%8a%d8%ba%d8%a9-pdf-%d9%85%d8%ac%d8%a7%d9%86%d9%8b%d8%a7/",
+      "title": "تنزيل المصحف بصيغة PDF مجانًا"
+    },
+    {
+      "id": 7392,
+      "link": "https://quranbook.org/%d9%85%d8%b5%d8%ad%d9%81-%d8%ad%d9%81%d8%b5-pdf-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1%d8%a7%d8%aa-%d9%85%d8%b5%d8%ad%d9%81-%d8%ad%d9%81%d8%b5/",
+      "title": "مصحف حفص pdf-إصدارات مصحف حفص"
+    },
+    {
+      "id": 6495,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%ad%d8%b5%d8%b1%d9%8a-%d8%a7%d9%84%d9%85%d8%b9%d9%84%d9%85-%d9%84%d9%84%d8%a7%d8%b7%d9%81%d8%a7%d9%84-mp3/",
+      "title": "تحميل المصحف المعلم للحصري مع التكرار"
+    },
+    {
+      "id": 7323,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d8%ac%d9%88%d8%af%d8%a9-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9/",
+      "title": "تحميل القرآن الكريم pdf جودة عالية"
+    },
+    {
+      "id": 7303,
+      "link": "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%82%d8%b1%d8%a9-mp3/",
+      "title": "سورة البقرة mp3 تحميل واستماع"
+    },
+    {
+      "id": 7244,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d9%82%d8%a7%d9%84%d9%88%d9%86-pdf/",
+      "title": "تحميل مصحف قالون PDF مع نسخة جزء عم للحفظ"
+    },
+    {
+      "id": 7237,
+      "link": "https://quranbook.org/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d9%83%d8%a7%d9%85%d9%84%d8%a7%d9%8b-pdf-%d8%a8%d8%af%d9%88%d9%86-%d9%86%d8%aa/",
+      "title": "تنزيل القرآن الكريم كاملاً PDF بدون نت"
+    },
+    {
+      "id": 6981,
+      "link": "https://quranbook.org/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d9%85%d8%ac%d9%85%d8%b9-%d8%a7%d9%84%d9%85%d9%84%d9%83-%d9%81%d9%87%d8%af-pdf-%d9%85%d9%81%d9%87%d8%b1%d8%b3-%d8%a8%d8%ad%d8%ac%d9%85-%d8%b5/",
+      "title": "تنزيل مصحف مجمع الملك فهد PDF مفهرس بحجم صغير"
+    },
+    {
+      "id": 7184,
+      "link": "https://quranbook.org/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%b3%d9%88%d8%b1%d8%a9-%d9%8a%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9-pdf/",
+      "title": "تنزيل سورة يس مكتوبة كاملة pdf"
+    },
+    {
+      "id": 6965,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%88%d8%b3%d8%b7-%d8%a8%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%ad%d9%81%d8%b5-%d8%b9%d9%86-%d8%b9%d8%a7%d8%b5%d9%85-pdf/",
+      "title": "تحميل المصحف الوسط (حفص عن عاصم) PDF – نسخة واضحة ومميزة"
+    },
+    {
+      "id": 6963,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d9%88%d8%b1%d8%b4-%d8%b9%d9%86-%d9%86%d8%a7%d9%81%d8%b9-pdf-%d9%86%d8%b3%d8%ae%d8%a9-%d9%88%d8%a7%d8%b6%d8%ad%d8%a9-%d9%88%d9%85/",
+      "title": "تحميل مصحف ورش عن نافع PDF – نسخة واضحة ومجانية"
+    },
+    {
+      "id": 6961,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%aa%d8%ac%d9%88%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%84%d9%88%d9%86-pdf-%d8%a8%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%a8%d8%a7%d8%b4/",
+      "title": "تحميل مصحف التجويد الملون برابط مباشر PDF – طبعة واضحة وممتازة"
+    },
+    {
+      "id": 6954,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-pdf-%d8%a8%d8%ac%d9%88%d8%af%d8%a9-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9/",
+      "title": "تحميل المصحف بصيغة PDF بجودة عالية من طبعة رسمية معتمدة"
+    },
+    {
+      "id": 6952,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d8%a8%d8%b5%d9%8a%d8%ba%d8%a9-pdf/",
+      "title": "تحميل المصحف الإلكتروني برواية حفص عن عاصم PDF النسخة الرسمية"
+    },
+    {
+      "id": 6978,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d9%84%d9%84%d8%ac%d9%88%d8%a7%d9%84-%d8%b7%d8%a8%d8%b9%d8%a9-%d9%85%d8%ac%d9%85%d8%b9/",
+      "title": "تحميل القرآن الكريم PDF للجوال – طبعة مجمع الملك فهد مفهرسة بدقة"
+    },
+    {
+      "id": 6974,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d9%84%d9%84%d9%85%d9%88%d8%a8%d8%a7%d9%8a%d9%84/",
+      "title": "تحميل القرآن الكريم PDF للموبايل – نسخة خفيفة وسهلة القراءة"
+    },
+    {
+      "id": 6948,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%aa%d8%ac%d9%88%d9%8a%d8%af-%d8%a7%d9%84%d9%85%d9%84%d9%88%d9%86-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af-pdf-%d8%a8%d8%ac%d9%88/",
+      "title": "تحميل مصحف التجويد الملون الجديد PDF بجودة عالية – نسخة فاخرة ملونة"
+    },
+    {
+      "id": 6958,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d9%84%d9%88%d9%86-%d9%86%d8%b3%d8%ae%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-pdf-%d8%a8%d8%ac%d9%88%d8%af%d8%a9/",
+      "title": "تحميل المصحف الملون نسخة جديدة PDF – طبعة فاخرة بجودة رهيبة"
+    },
+    {
+      "id": 6938,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-pdf/",
+      "title": "تحميل القرآن الكريم كاملاً بخط كبير وواضح: روابط مباشرة للتنزيل"
+    },
+    {
+      "id": 6967,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d9%85%d8%b9-%d9%87%d8%a7%d9%85%d8%b4-%d8%a7%d9%84%d8%aa%d9%81%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d9%8a%d8%b3%d8%b1-pdf-%d8%a8%d8%ac%d9%88/",
+      "title": "تحميل مصحف التفسير الميسر PDF – نسخة واضحة وشرح مبسط"
+    },
+    {
+      "id": 6720,
+      "link": "https://quranbook.org/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d9%83%d8%a7%d9%85%d9%84/",
+      "title": "تنزيل القران الكريم pdf كامل"
+    },
+    {
+      "id": 6722,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d9%83%d8%a7%d9%85%d9%84-%d8%a8%d8%af%d9%88%d9%86-%d9%86%d8%aa-pdf-%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d9%85%d8%ac%d8%a7%d9%86%d9%8a/",
+      "title": "تحميل المصحف كامل بدون نت PDF: تنزيل مجاني لجميع الأجهزة"
+    },
+    {
+      "id": 6818,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%83%d9%87%d9%81-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-pdf-%d9%86%d8%b5-%d9%88%d8%a7%d8%b6%d8%ad-%d9%88%d8%b3%d9%87%d9%84-%d8%a7/",
+      "title": "تحميل سورة الكهف مكتوبة PDF: نص واضح وسهل الوصول"
+    },
+    {
+      "id": 6763,
+      "link": "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d9%8a%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-pdf-%d9%82%d8%b1%d8%a7%d8%a1%d8%a9-%d9%85%d8%b1/",
+      "title": "سورة يس مكتوبة كاملة بخط كبير PDF: قراءة مريحة وواضحة"
+    },
+    {
+      "id": 6737,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d9%85%d8%ac%d8%a7%d9%86%d8%a7%d9%8b-%d8%a8%d8%ac%d9%88%d8%af%d8%a9-%d8%b9%d8%a7%d9%84/",
+      "title": "تحميل القرآن الكريم PDF مجاناً بجودة عالية: حمل الآن"
+    },
+    {
+      "id": 6716,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d9%83%d8%a7%d9%85%d9%84%d8%a7%d9%8b-pdf-%d8%a8%d8%ac%d9%88%d8%af%d8%a9-%d8%b9%d8%a7%d9%84/",
+      "title": "تحميل القران الكريم كاملاً PDF بجودة عالية: روابط مباشرة للتنزيل"
+    },
+    {
+      "id": 6711,
+      "link": "https://quranbook.org/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d9%84%d8%ac%d9%85%d9%8a/",
+      "title": "تنزيل القران الكريم PDF: تحميل مباشر لجميع الروايات والمصاحف"
+    },
+    {
+      "id": 6714,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a7%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8-pdf/",
+      "title": "تحميل القران مكتوب PDF: نسخ واضحة لقراءة سهلة وحفظ"
+    },
+    {
+      "id": 6677,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-pdf-%d8%a8%d8%ac%d9%88%d8%af%d8%a9-%d8%b9%d8%a7%d9%84%d9%8a%d8%a9-%d8%ad%d9%85%d9%84%d9%87-%d8%a7%d9%84%d8%a2%d9%86-%d9%88%d8%a7/",
+      "title": "تحميل القرآن PDF بجودة عالية &#8211; حمله الآن واقرأ بوضوح"
+    },
+    {
+      "id": 6713,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d9%83%d8%a7%d9%85%d9%84-pdf-2/",
+      "title": "تحميل المصحف كامل PDF: أفضل النسخ المتاحة للتحميل المجاني"
+    },
+    {
+      "id": 6708,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d9%81-pdf-%d8%a3%d9%81%d8%b6%d9%84-%d8%a7%d9%84%d8%a5%d8%b5%d8%af%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7/",
+      "title": "تحميل المصحف الشريف PDF: أفضل الإصدارات الإلكترونية للقراءة والحفظ"
+    },
+    {
+      "id": 6674,
+      "link": "https://quranbook.org/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d9%83%d8%a7%d9%85%d9%84/",
+      "title": "تنزيل القرآن الكريم PDF كامل &#8211; مصحف المدينة النبوية"
+    },
+    {
+      "id": 6669,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%b4%d8%b1%d9%8a%d9%81-pdf-%d9%85%d8%ac%d8%a7%d9%86%d9%8b%d8%a7-%d8%a8%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%a8%d8%a7/",
+      "title": "تحميل المصحف الشريف pdf مجانًا برابط مباشر"
+    },
+    {
+      "id": 6532,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-pdf-2/",
+      "title": "تحميل المصحف PDF"
+    },
+    {
+      "id": 6644,
+      "link": "https://quranbook.org/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%ac%d9%85%d8%a7%d9%87%d9%8a%d8%b1%d9%8a%d8%a9-pdf/",
+      "title": "تنزيل مصحف الجماهيرية pdf"
+    },
+    {
+      "id": 6646,
+      "link": "https://quranbook.org/%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d8%ac%d9%85%d8%a7%d9%87%d9%8a%d8%b1%d9%8a%d8%a9-pdf/",
+      "title": "مصحف الجماهيرية pdf"
+    },
+    {
+      "id": 6538,
+      "link": "https://quranbook.org/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d9%85%d8%b5%d8%ad%d9%81-%d8%a7%d9%84%d9%85%d8%af%d9%8a%d9%86%d8%a9/",
+      "title": "القرآن الكريم PDF مصحف المدينة"
+    },
+    {
+      "id": 6537,
+      "link": "https://quranbook.org/%d8%aa%d8%ad%d9%85%d9%8a%d9%84-%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-pdf-%d9%83%d8%aa%d8%a7%d8%a8%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d9%85%d8%ac/",
+      "title": "تحميل القرآن الكريم PDF كتابة بخط كبير مجاناً وملون"
+    },
+    {
+      "id": 6539,
+      "link": "https://quranbook.org/%d8%aa%d9%86%d8%b2%d9%8a%d9%84-%d8%a7%d9%84%d9%85%d8%b5%d8%ad%d9%81-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-pdf/",
+      "title": "تنزيل المصحف بخط كبير PDF"
+    }
+  ],
+  "notes": [
+    "WP REST API is publicly accessible; extraction can proceed without WXR.",
+    "No local WXR/SQL export found in common user folders.",
+    "Category and tag archives are large (1105 URLs total); decide SEO policy (index or redirect).",
+    "Some pages link to external Quran apps/services (quran.com, tilawatayat, tvquran etc.); keep as external links.",
+    "Next: download full media list and old URL inventory, then freeze URL contract."
+  ]
+}

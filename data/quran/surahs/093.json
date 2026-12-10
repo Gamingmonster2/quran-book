@@ -1,0 +1,66 @@
+{
+  "number": 93,
+  "name": "Ad-Dhuhaa",
+  "arabicName": "سُورَةُ الضُّحَىٰ",
+  "englishName": "Ad-Dhuhaa",
+  "englishNameTranslation": "The Morning Hours",
+  "revelationType": "Meccan",
+  "numberOfAyahs": 11,
+  "ayahs": [
+    {
+      "numberInSurah": 1,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ وَٱلضُّحَىٰ",
+      "en": "By the morning brightness"
+    },
+    {
+      "numberInSurah": 2,
+      "text": "وَٱلَّيْلِ إِذَا سَجَىٰ",
+      "en": "And [by] the night when it covers with darkness,"
+    },
+    {
+      "numberInSurah": 3,
+      "text": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+      "en": "Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you]."
+    },
+    {
+      "numberInSurah": 4,
+      "text": "وَلَلْءَاخِرَةُ خَيْرٌۭ لَّكَ مِنَ ٱلْأُولَىٰ",
+      "en": "And the Hereafter is better for you than the first [life]."
+    },
+    {
+      "numberInSurah": 5,
+      "text": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ",
+      "en": "And your Lord is going to give you, and you will be satisfied."
+    },
+    {
+      "numberInSurah": 6,
+      "text": "أَلَمْ يَجِدْكَ يَتِيمًۭا فَـَٔاوَىٰ",
+      "en": "Did He not find you an orphan and give [you] refuge?"
+    },
+    {
+      "numberInSurah": 7,
+      "text": "وَوَجَدَكَ ضَآلًّۭا فَهَدَىٰ",
+      "en": "And He found you lost and guided [you],"
+    },
+    {
+      "numberInSurah": 8,
+      "text": "وَوَجَدَكَ عَآئِلًۭا فَأَغْنَىٰ",
+      "en": "And He found you poor and made [you] self-sufficient."
+    },
+    {
+      "numberInSurah": 9,
+      "text": "فَأَمَّا ٱلْيَتِيمَ فَلَا تَقْهَرْ",
+      "en": "So as for the orphan, do not oppress [him]."
+    },
+    {
+      "numberInSurah": 10,
+      "text": "وَأَمَّا ٱلسَّآئِلَ فَلَا تَنْهَرْ",
+      "en": "And as for the petitioner, do not repel [him]."
+    },
+    {
+      "numberInSurah": 11,
+      "text": "وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ",
+      "en": "But as for the favor of your Lord, report [it]."
+    }
+  ]
+}

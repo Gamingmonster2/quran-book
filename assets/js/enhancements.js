@@ -131,3 +131,79 @@
       .replace(/'/g, '&#39;');
   }
 })();
+
+// Quran reader controls (mushaf pages)
+(() => {
+  const root = document.querySelector('[data-quran-reader]');
+  if (!root) return;
+  const toolbar = document.querySelector('[data-quran-toolbar]');
+  const ayahs = root.querySelector('#q-ayahs') || root.querySelector('.q-ayahs');
+  const audio = root.querySelector('[data-q-audio]');
+  const reciter = root.querySelector('[data-q-reciter]');
+  let fontScale = Number(localStorage.getItem('qb-q-font-scale') || '100');
+  let fontAlt = localStorage.getItem('qb-q-font') === 'alt';
+  let showTrans = localStorage.getItem('qb-q-trans') === '1';
+
+  function applyFont() {
+    fontScale = Math.max(85, Math.min(160, fontScale));
+    root.style.setProperty('--q-ar-size', (fontScale / 100 * 2.05) + 'rem');
+    localStorage.setItem('qb-q-font-scale', String(fontScale));
+  }
+  function applyFontFamily() {
+    root.classList.toggle('q-font-alt', fontAlt);
+    localStorage.setItem('qb-q-font', fontAlt ? 'alt' : 'default');
+  }
+  function applyTrans() {
+    root.querySelectorAll('.q-en').forEach(el => { el.hidden = !showTrans; });
+    const btn = toolbar && toolbar.querySelector('[data-q-action="toggle-trans"]');
+    if (btn) { btn.setAttribute('aria-pressed', showTrans ? 'true' : 'false'); btn.textContent = showTrans ? 'إخفاء الترجمة' : 'إظهار الترجمة'; }
+    localStorage.setItem('qb-q-trans', showTrans ? '1' : '0');
+  }
+  applyFont(); applyFontFamily(); applyTrans();
+
+  if (toolbar) {
+    toolbar.addEventListener('click', async (e) => {
+      const btn = e.target.closest('[data-q-action]');
+      if (!btn) return;
+      const action = btn.getAttribute('data-q-action');
+      if (action === 'font-inc') { fontScale += 8; applyFont(); }
+      else if (action === 'font-dec') { fontScale -= 8; applyFont(); }
+      else if (action === 'font-toggle') { fontAlt = !fontAlt; applyFontFamily(); }
+      else if (action === 'toggle-trans') { showTrans = !showTrans; applyTrans(); }
+      else if (action === 'copy') {
+        const parts = [];
+        root.querySelectorAll('.q-ayah').forEach(row => {
+          const ar = row.querySelector('.q-ar-text');
+          const num = row.querySelector('.q-ayah-num');
+          const en = row.querySelector('.q-en');
+          if (ar) parts.push(ar.textContent.trim() + ' ' + (num ? num.textContent.trim() : ''));
+          if (showTrans && en && en.textContent.trim()) parts.push(en.textContent.trim());
+        });
+        const text = parts.join('\n');
+        try {
+          await navigator.clipboard.writeText(text);
+          const old = btn.textContent; btn.textContent = 'تم النسخ'; setTimeout(()=>{ btn.textContent = old; }, 1400);
+        } catch (_) {
+          const ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); const old = btn.textContent; btn.textContent = 'تم النسخ'; setTimeout(()=>{ btn.textContent = old; }, 1400); } catch(e) {}
+          ta.remove();
+        }
+      }
+    });
+  }
+
+  if (reciter && audio) {
+    const surah = root.getAttribute('data-surah') || '1';
+    const stored = localStorage.getItem('qb-q-reciter');
+    if (stored && [...reciter.options].some(o => o.value === stored)) reciter.value = stored;
+    const setSrc = () => {
+      const wasPlaying = audio && !audio.paused;
+      audio.src = `https://cdn.islamic.network/quran/audio-surah/128/${encodeURIComponent(reciter.value)}/${encodeURIComponent(surah)}.mp3`;
+      localStorage.setItem('qb-q-reciter', reciter.value);
+      if (wasPlaying) audio.play().catch(()=>{});
+    };
+    // sync initial to selected option (in case stored)
+    audio.src = `https://cdn.islamic.network/quran/audio-surah/128/${encodeURIComponent(reciter.value)}/${encodeURIComponent(surah)}.mp3`;
+    reciter.addEventListener('change', setSrc);
+  }
+})();

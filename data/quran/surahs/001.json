@@ -1,0 +1,46 @@
+{
+  "number": 1,
+  "name": "Al-Faatiha",
+  "arabicName": "سُورَةُ ٱلْفَاتِحَةِ",
+  "englishName": "Al-Faatiha",
+  "englishNameTranslation": "The Opening",
+  "revelationType": "Meccan",
+  "numberOfAyahs": 7,
+  "ayahs": [
+    {
+      "numberInSurah": 1,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful."
+    },
+    {
+      "numberInSurah": 2,
+      "text": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+      "en": "[All] praise is [due] to Allah, Lord of the worlds -"
+    },
+    {
+      "numberInSurah": 3,
+      "text": "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+      "en": "The Entirely Merciful, the Especially Merciful,"
+    },
+    {
+      "numberInSurah": 4,
+      "text": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+      "en": "Sovereign of the Day of Recompense."
+    },
+    {
+      "numberInSurah": 5,
+      "text": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+      "en": "It is You we worship and You we ask for help."
+    },
+    {
+      "numberInSurah": 6,
+      "text": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+      "en": "Guide us to the straight path -"
+    },
+    {
+      "numberInSurah": 7,
+      "text": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+      "en": "The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray."
+    }
+  ]
+}

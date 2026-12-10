@@ -1,0 +1,66 @@
+{
+  "number": 101,
+  "name": "Al-Qaari'a",
+  "arabicName": "سُورَةُ القَارِعَةِ",
+  "englishName": "Al-Qaari'a",
+  "englishNameTranslation": "The Calamity",
+  "revelationType": "Meccan",
+  "numberOfAyahs": 11,
+  "ayahs": [
+    {
+      "numberInSurah": 1,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ٱلْقَارِعَةُ",
+      "en": "The Striking Calamity -"
+    },
+    {
+      "numberInSurah": 2,
+      "text": "مَا ٱلْقَارِعَةُ",
+      "en": "What is the Striking Calamity?"
+    },
+    {
+      "numberInSurah": 3,
+      "text": "وَمَآ أَدْرَىٰكَ مَا ٱلْقَارِعَةُ",
+      "en": "And what can make you know what is the Striking Calamity?"
+    },
+    {
+      "numberInSurah": 4,
+      "text": "يَوْمَ يَكُونُ ٱلنَّاسُ كَٱلْفَرَاشِ ٱلْمَبْثُوثِ",
+      "en": "It is the Day when people will be like moths, dispersed,"
+    },
+    {
+      "numberInSurah": 5,
+      "text": "وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ",
+      "en": "And the mountains will be like wool, fluffed up."
+    },
+    {
+      "numberInSurah": 6,
+      "text": "فَأَمَّا مَن ثَقُلَتْ مَوَٰزِينُهُۥ",
+      "en": "Then as for one whose scales are heavy [with good deeds],"
+    },
+    {
+      "numberInSurah": 7,
+      "text": "فَهُوَ فِى عِيشَةٍۢ رَّاضِيَةٍۢ",
+      "en": "He will be in a pleasant life."
+    },
+    {
+      "numberInSurah": 8,
+      "text": "وَأَمَّا مَنْ خَفَّتْ مَوَٰزِينُهُۥ",
+      "en": "But as for one whose scales are light,"
+    },
+    {
+      "numberInSurah": 9,
+      "text": "فَأُمُّهُۥ هَاوِيَةٌۭ",
+      "en": "His refuge will be an abyss."
+    },
+    {
+      "numberInSurah": 10,
+      "text": "وَمَآ أَدْرَىٰكَ مَا هِيَهْ",
+      "en": "And what can make you know what that is?"
+    },
+    {
+      "numberInSurah": 11,
+      "text": "نَارٌ حَامِيَةٌۢ",
+      "en": "It is a Fire, intensely hot."
+    }
+  ]
+}

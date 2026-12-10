@@ -1,0 +1,1822 @@
+[
+    {
+        "id":  90033,
+        "date":  "2026-09-10T03:00:00",
+        "date_gmt":  "2026-09-10T03:00:00",
+        "modified":  "2026-09-10T03:00:00",
+        "modified_gmt":  "2026-09-10T03:00:00",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%ad%d8%b2%d8%a7%d8%a8-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%ad%d8%b2%d8%a7%d8%a8-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الأحزاب مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  33
+    },
+    {
+        "id":  90034,
+        "date":  "2026-09-11T12:22:13",
+        "date_gmt":  "2026-09-11T12:22:13",
+        "modified":  "2026-09-11T12:22:13",
+        "modified_gmt":  "2026-09-11T12:22:13",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%b3%d8%a8%d8%a3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%b3%d8%a8%d8%a3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة سبأ مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  34
+    },
+    {
+        "id":  90035,
+        "date":  "2026-09-12T21:44:26",
+        "date_gmt":  "2026-09-12T21:44:26",
+        "modified":  "2026-09-12T21:44:26",
+        "modified_gmt":  "2026-09-12T21:44:26",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d9%81%d8%a7%d8%b7%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d9%81%d8%a7%d8%b7%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة فاطر مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  35
+    },
+    {
+        "id":  90037,
+        "date":  "2026-09-14T07:06:39",
+        "date_gmt":  "2026-09-14T07:06:39",
+        "modified":  "2026-09-14T07:06:39",
+        "modified_gmt":  "2026-09-14T07:06:39",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b5%d8%a7%d9%81%d8%a7%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b5%d8%a7%d9%81%d8%a7%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الصافات مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  37
+    },
+    {
+        "id":  90038,
+        "date":  "2026-09-15T16:28:52",
+        "date_gmt":  "2026-09-15T16:28:52",
+        "modified":  "2026-09-15T16:28:52",
+        "modified_gmt":  "2026-09-15T16:28:52",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%b5-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%b5-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة ص مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  38
+    },
+    {
+        "id":  90040,
+        "date":  "2026-09-17T01:50:05",
+        "date_gmt":  "2026-09-17T01:50:05",
+        "modified":  "2026-09-17T01:50:05",
+        "modified_gmt":  "2026-09-17T01:50:05",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%ba%d8%a7%d9%81%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%ba%d8%a7%d9%81%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة غافر مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  40
+    },
+    {
+        "id":  90041,
+        "date":  "2026-09-18T11:12:18",
+        "date_gmt":  "2026-09-18T11:12:18",
+        "modified":  "2026-09-18T11:12:18",
+        "modified_gmt":  "2026-09-18T11:12:18",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d9%81%d8%b5%d9%84%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d9%81%d8%b5%d9%84%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة فصلت مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  41
+    },
+    {
+        "id":  90042,
+        "date":  "2026-09-19T20:34:31",
+        "date_gmt":  "2026-09-19T20:34:31",
+        "modified":  "2026-09-19T20:34:31",
+        "modified_gmt":  "2026-09-19T20:34:31",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b4%d9%88%d8%b1%d9%89-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b4%d9%88%d8%b1%d9%89-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الشورى مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  42
+    },
+    {
+        "id":  90043,
+        "date":  "2026-09-21T05:56:44",
+        "date_gmt":  "2026-09-21T05:56:44",
+        "modified":  "2026-09-21T05:56:44",
+        "modified_gmt":  "2026-09-21T05:56:44",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b2%d8%ae%d8%b1%d9%81-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b2%d8%ae%d8%b1%d9%81-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الزخرف مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  43
+    },
+    {
+        "id":  90044,
+        "date":  "2026-09-22T14:18:57",
+        "date_gmt":  "2026-09-22T14:18:57",
+        "modified":  "2026-09-22T14:18:57",
+        "modified_gmt":  "2026-09-22T14:18:57",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%af%d8%ae%d8%a7%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%af%d8%ae%d8%a7%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الدخان مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  44
+    },
+    {
+        "id":  90045,
+        "date":  "2026-09-23T23:40:10",
+        "date_gmt":  "2026-09-23T23:40:10",
+        "modified":  "2026-09-23T23:40:10",
+        "modified_gmt":  "2026-09-23T23:40:10",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d8%ab%d9%8a%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d8%ab%d9%8a%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الجاثية مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  45
+    },
+    {
+        "id":  90047,
+        "date":  "2026-09-25T09:02:23",
+        "date_gmt":  "2026-09-25T09:02:23",
+        "modified":  "2026-09-25T09:02:23",
+        "modified_gmt":  "2026-09-25T09:02:23",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d9%85%d8%ad%d9%85%d8%af-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d9%85%d8%ad%d9%85%d8%af-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة محمد مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  47
+    },
+    {
+        "id":  90048,
+        "date":  "2026-09-26T06:24:36",
+        "date_gmt":  "2026-09-26T06:24:36",
+        "modified":  "2026-09-26T06:24:36",
+        "modified_gmt":  "2026-09-26T06:24:36",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d8%aa%d8%ad-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d8%aa%d8%ad-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الفتح مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  48
+    },
+    {
+        "id":  90049,
+        "date":  "2026-09-27T15:46:49",
+        "date_gmt":  "2026-09-27T15:46:49",
+        "modified":  "2026-09-27T15:46:49",
+        "modified_gmt":  "2026-09-27T15:46:49",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d8%ac%d8%b1%d8%a7%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d8%ac%d8%b1%d8%a7%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الحجرات مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  49
+    },
+    {
+        "id":  90051,
+        "date":  "2026-09-29T01:08:02",
+        "date_gmt":  "2026-09-29T01:08:02",
+        "modified":  "2026-09-29T01:08:02",
+        "modified_gmt":  "2026-09-29T01:08:02",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b0%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b0%d8%a7%d8%b1%d9%8a%d8%a7%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الذاريات مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  51
+    },
+    {
+        "id":  90052,
+        "date":  "2026-09-30T10:30:15",
+        "date_gmt":  "2026-09-30T10:30:15",
+        "modified":  "2026-09-30T10:30:15",
+        "modified_gmt":  "2026-09-30T10:30:15",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b7%d9%88%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b7%d9%88%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الطور مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  52
+    },
+    {
+        "id":  90053,
+        "date":  "2026-10-01T19:52:28",
+        "date_gmt":  "2026-10-01T19:52:28",
+        "modified":  "2026-10-01T19:52:28",
+        "modified_gmt":  "2026-10-01T19:52:28",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d8%ac%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d8%ac%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة النجم مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  53
+    },
+    {
+        "id":  90054,
+        "date":  "2026-10-03T05:14:41",
+        "date_gmt":  "2026-10-03T05:14:41",
+        "modified":  "2026-10-03T05:14:41",
+        "modified_gmt":  "2026-10-03T05:14:41",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d9%85%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d9%85%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة القمر مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  54
+    },
+    {
+        "id":  90058,
+        "date":  "2026-10-04T13:36:54",
+        "date_gmt":  "2026-10-04T13:36:54",
+        "modified":  "2026-10-04T13:36:54",
+        "modified_gmt":  "2026-10-04T13:36:54",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%ac%d8%a7%d8%af%d9%84%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%ac%d8%a7%d8%af%d9%84%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة المجادلة مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  58
+    },
+    {
+        "id":  90059,
+        "date":  "2026-10-05T22:58:07",
+        "date_gmt":  "2026-10-05T22:58:07",
+        "modified":  "2026-10-05T22:58:07",
+        "modified_gmt":  "2026-10-05T22:58:07",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d8%b4%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d8%b4%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الحشر مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  59
+    },
+    {
+        "id":  90060,
+        "date":  "2026-10-07T08:20:20",
+        "date_gmt":  "2026-10-07T08:20:20",
+        "modified":  "2026-10-07T08:20:20",
+        "modified_gmt":  "2026-10-07T08:20:20",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d9%85%d8%aa%d8%ad%d9%86%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d9%85%d8%aa%d8%ad%d9%86%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الممتحنة مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  60
+    },
+    {
+        "id":  90061,
+        "date":  "2026-10-08T17:42:33",
+        "date_gmt":  "2026-10-08T17:42:33",
+        "modified":  "2026-10-08T17:42:33",
+        "modified_gmt":  "2026-10-08T17:42:33",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b5%d9%81-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b5%d9%81-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الصف مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  61
+    },
+    {
+        "id":  90062,
+        "date":  "2026-10-10T03:04:46",
+        "date_gmt":  "2026-10-10T03:04:46",
+        "modified":  "2026-10-10T03:04:46",
+        "modified_gmt":  "2026-10-10T03:04:46",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ac%d9%85%d8%b9%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الجمعة مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  62
+    },
+    {
+        "id":  90063,
+        "date":  "2026-10-11T12:26:59",
+        "date_gmt":  "2026-10-11T12:26:59",
+        "modified":  "2026-10-11T12:26:59",
+        "modified_gmt":  "2026-10-11T12:26:59",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d9%86%d8%a7%d9%81%d9%82%d9%88%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d9%86%d8%a7%d9%81%d9%82%d9%88%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة المنافقون مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  63
+    },
+    {
+        "id":  90064,
+        "date":  "2026-10-12T09:48:12",
+        "date_gmt":  "2026-10-12T09:48:12",
+        "modified":  "2026-10-12T09:48:12",
+        "modified_gmt":  "2026-10-12T09:48:12",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%ba%d8%a7%d8%a8%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%ba%d8%a7%d8%a8%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة التغابن مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  64
+    },
+    {
+        "id":  90065,
+        "date":  "2026-10-13T19:10:25",
+        "date_gmt":  "2026-10-13T19:10:25",
+        "modified":  "2026-10-13T19:10:25",
+        "modified_gmt":  "2026-10-13T19:10:25",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الطلاق مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  65
+    },
+    {
+        "id":  90066,
+        "date":  "2026-10-15T03:32:38",
+        "date_gmt":  "2026-10-15T03:32:38",
+        "modified":  "2026-10-15T03:32:38",
+        "modified_gmt":  "2026-10-15T03:32:38",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%ad%d8%b1%d9%8a%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%ad%d8%b1%d9%8a%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة التحريم مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  66
+    },
+    {
+        "id":  90068,
+        "date":  "2026-10-16T12:54:51",
+        "date_gmt":  "2026-10-16T12:54:51",
+        "modified":  "2026-10-16T12:54:51",
+        "modified_gmt":  "2026-10-16T12:54:51",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d9%84%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d9%84%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة القلم مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  68
+    },
+    {
+        "id":  90069,
+        "date":  "2026-10-17T22:16:04",
+        "date_gmt":  "2026-10-17T22:16:04",
+        "modified":  "2026-10-17T22:16:04",
+        "modified_gmt":  "2026-10-17T22:16:04",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d8%a7%d9%82%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ad%d8%a7%d9%82%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الحاقة مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  69
+    },
+    {
+        "id":  90070,
+        "date":  "2026-10-19T07:38:17",
+        "date_gmt":  "2026-10-19T07:38:17",
+        "modified":  "2026-10-19T07:38:17",
+        "modified_gmt":  "2026-10-19T07:38:17",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%b1%d8%ac-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b9%d8%a7%d8%b1%d8%ac-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة المعارج مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  70
+    },
+    {
+        "id":  90071,
+        "date":  "2026-10-20T17:00:30",
+        "date_gmt":  "2026-10-20T17:00:30",
+        "modified":  "2026-10-20T17:00:30",
+        "modified_gmt":  "2026-10-20T17:00:30",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d9%86%d9%88%d8%ad-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d9%86%d9%88%d8%ad-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة نوح مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  71
+    },
+    {
+        "id":  90072,
+        "date":  "2026-10-22T02:22:43",
+        "date_gmt":  "2026-10-22T02:22:43",
+        "modified":  "2026-10-22T02:22:43",
+        "modified_gmt":  "2026-10-22T02:22:43",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ac%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ac%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الجن مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  72
+    },
+    {
+        "id":  90073,
+        "date":  "2026-10-23T11:44:56",
+        "date_gmt":  "2026-10-23T11:44:56",
+        "modified":  "2026-10-23T11:44:56",
+        "modified_gmt":  "2026-10-23T11:44:56",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b2%d9%85%d9%84-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b2%d9%85%d9%84-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة المزمل مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  73
+    },
+    {
+        "id":  90074,
+        "date":  "2026-10-24T21:06:09",
+        "date_gmt":  "2026-10-24T21:06:09",
+        "modified":  "2026-10-24T21:06:09",
+        "modified_gmt":  "2026-10-24T21:06:09",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%af%d8%ab%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%af%d8%ab%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة المدثر مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  74
+    },
+    {
+        "id":  90075,
+        "date":  "2026-10-26T06:28:22",
+        "date_gmt":  "2026-10-26T06:28:22",
+        "modified":  "2026-10-26T06:28:22",
+        "modified_gmt":  "2026-10-26T06:28:22",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d9%85%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d9%85%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة القيامة مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  75
+    },
+    {
+        "id":  90076,
+        "date":  "2026-10-27T14:50:35",
+        "date_gmt":  "2026-10-27T14:50:35",
+        "modified":  "2026-10-27T14:50:35",
+        "modified_gmt":  "2026-10-27T14:50:35",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a5%d9%86%d8%b3%d8%a7%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a5%d9%86%d8%b3%d8%a7%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الإنسان مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  76
+    },
+    {
+        "id":  90085,
+        "date":  "2026-10-28T12:12:48",
+        "date_gmt":  "2026-10-28T12:12:48",
+        "modified":  "2026-10-28T12:12:48",
+        "modified_gmt":  "2026-10-28T12:12:48",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%88%d8%ac-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%88%d8%ac-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة البروج مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  85
+    },
+    {
+        "id":  90086,
+        "date":  "2026-10-29T21:34:01",
+        "date_gmt":  "2026-10-29T21:34:01",
+        "modified":  "2026-10-29T21:34:01",
+        "modified_gmt":  "2026-10-29T21:34:01",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b7%d8%a7%d8%b1%d9%82-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b7%d8%a7%d8%b1%d9%82-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الطارق مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  86
+    },
+    {
+        "id":  90087,
+        "date":  "2026-10-31T06:56:14",
+        "date_gmt":  "2026-10-31T06:56:14",
+        "modified":  "2026-10-31T06:56:14",
+        "modified_gmt":  "2026-10-31T06:56:14",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%b9%d9%84%d9%89-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a3%d8%b9%d9%84%d9%89-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الأعلى مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  87
+    },
+    {
+        "id":  90088,
+        "date":  "2026-11-01T16:18:27",
+        "date_gmt":  "2026-11-01T16:18:27",
+        "modified":  "2026-11-01T16:18:27",
+        "modified_gmt":  "2026-11-01T16:18:27",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ba%d8%a7%d8%b4%d9%8a%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%ba%d8%a7%d8%b4%d9%8a%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الغاشية مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  88
+    },
+    {
+        "id":  90089,
+        "date":  "2026-11-03T01:40:40",
+        "date_gmt":  "2026-11-03T01:40:40",
+        "modified":  "2026-11-03T01:40:40",
+        "modified_gmt":  "2026-11-03T01:40:40",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d8%ac%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d8%ac%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الفجر مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  89
+    },
+    {
+        "id":  90090,
+        "date":  "2026-11-04T11:02:53",
+        "date_gmt":  "2026-11-04T11:02:53",
+        "modified":  "2026-11-04T11:02:53",
+        "modified_gmt":  "2026-11-04T11:02:53",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%84%d8%af-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%84%d8%af-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة البلد مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  90
+    },
+    {
+        "id":  90091,
+        "date":  "2026-11-05T20:24:06",
+        "date_gmt":  "2026-11-05T20:24:06",
+        "modified":  "2026-11-05T20:24:06",
+        "modified_gmt":  "2026-11-05T20:24:06",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b4%d9%85%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b4%d9%85%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الشمس مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  91
+    },
+    {
+        "id":  90092,
+        "date":  "2026-11-07T04:46:19",
+        "date_gmt":  "2026-11-07T04:46:19",
+        "modified":  "2026-11-07T04:46:19",
+        "modified_gmt":  "2026-11-07T04:46:19",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%84%d9%8a%d9%84-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%84%d9%8a%d9%84-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الليل مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  92
+    },
+    {
+        "id":  90093,
+        "date":  "2026-11-08T14:08:32",
+        "date_gmt":  "2026-11-08T14:08:32",
+        "modified":  "2026-11-08T14:08:32",
+        "modified_gmt":  "2026-11-08T14:08:32",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b6%d8%ad%d9%89-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b6%d8%ad%d9%89-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الضحى مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  93
+    },
+    {
+        "id":  90094,
+        "date":  "2026-11-09T23:30:45",
+        "date_gmt":  "2026-11-09T23:30:45",
+        "modified":  "2026-11-09T23:30:45",
+        "modified_gmt":  "2026-11-09T23:30:45",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b4%d8%b1%d8%ad-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b4%d8%b1%d8%ad-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الشرح مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  94
+    },
+    {
+        "id":  90095,
+        "date":  "2026-11-11T08:52:58",
+        "date_gmt":  "2026-11-11T08:52:58",
+        "modified":  "2026-11-11T08:52:58",
+        "modified_gmt":  "2026-11-11T08:52:58",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d9%8a%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d9%8a%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة التين مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  95
+    },
+    {
+        "id":  90096,
+        "date":  "2026-11-12T18:14:11",
+        "date_gmt":  "2026-11-12T18:14:11",
+        "modified":  "2026-11-12T18:14:11",
+        "modified_gmt":  "2026-11-12T18:14:11",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d9%84%d9%82-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d9%84%d9%82-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة العلق مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  96
+    },
+    {
+        "id":  90097,
+        "date":  "2026-11-13T15:36:24",
+        "date_gmt":  "2026-11-13T15:36:24",
+        "modified":  "2026-11-13T15:36:24",
+        "modified_gmt":  "2026-11-13T15:36:24",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة القدر مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  97
+    },
+    {
+        "id":  90098,
+        "date":  "2026-11-15T00:58:37",
+        "date_gmt":  "2026-11-15T00:58:37",
+        "modified":  "2026-11-15T00:58:37",
+        "modified_gmt":  "2026-11-15T00:58:37",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%8a%d9%86%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%a8%d9%8a%d9%86%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة البينة مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  98
+    },
+    {
+        "id":  90099,
+        "date":  "2026-11-16T10:20:50",
+        "date_gmt":  "2026-11-16T10:20:50",
+        "modified":  "2026-11-16T10:20:50",
+        "modified_gmt":  "2026-11-16T10:20:50",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b2%d9%84%d8%b2%d9%84%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b2%d9%84%d8%b2%d9%84%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الزلزلة مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  99
+    },
+    {
+        "id":  90100,
+        "date":  "2026-11-17T19:42:03",
+        "date_gmt":  "2026-11-17T19:42:03",
+        "modified":  "2026-11-17T19:42:03",
+        "modified_gmt":  "2026-11-17T19:42:03",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d8%af%d9%8a%d8%a7%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d8%af%d9%8a%d8%a7%d8%aa-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة العاديات مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  100
+    },
+    {
+        "id":  90101,
+        "date":  "2026-11-19T04:04:16",
+        "date_gmt":  "2026-11-19T04:04:16",
+        "modified":  "2026-11-19T04:04:16",
+        "modified_gmt":  "2026-11-19T04:04:16",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%b9%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%82%d8%a7%d8%b1%d8%b9%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة القارعة مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  101
+    },
+    {
+        "id":  90102,
+        "date":  "2026-11-20T13:26:29",
+        "date_gmt":  "2026-11-20T13:26:29",
+        "modified":  "2026-11-20T13:26:29",
+        "modified_gmt":  "2026-11-20T13:26:29",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d9%83%d8%a7%d8%ab%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d9%83%d8%a7%d8%ab%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة التكاثر مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  102
+    },
+    {
+        "id":  90103,
+        "date":  "2026-11-21T22:48:42",
+        "date_gmt":  "2026-11-21T22:48:42",
+        "modified":  "2026-11-21T22:48:42",
+        "modified_gmt":  "2026-11-21T22:48:42",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة العصر مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  103
+    },
+    {
+        "id":  90104,
+        "date":  "2026-11-23T08:10:55",
+        "date_gmt":  "2026-11-23T08:10:55",
+        "modified":  "2026-11-23T08:10:55",
+        "modified_gmt":  "2026-11-23T08:10:55",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%87%d9%85%d8%b2%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%87%d9%85%d8%b2%d8%a9-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الهمزة مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  104
+    },
+    {
+        "id":  90105,
+        "date":  "2026-11-24T17:32:08",
+        "date_gmt":  "2026-11-24T17:32:08",
+        "modified":  "2026-11-24T17:32:08",
+        "modified_gmt":  "2026-11-24T17:32:08",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d9%8a%d9%84-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d9%8a%d9%84-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الفيل مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  105
+    },
+    {
+        "id":  90106,
+        "date":  "2026-11-26T02:54:21",
+        "date_gmt":  "2026-11-26T02:54:21",
+        "modified":  "2026-11-26T02:54:21",
+        "modified_gmt":  "2026-11-26T02:54:21",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d9%82%d8%b1%d9%8a%d8%b4-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d9%82%d8%b1%d9%8a%d8%b4-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة قريش مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  106
+    },
+    {
+        "id":  90107,
+        "date":  "2026-11-27T12:16:34",
+        "date_gmt":  "2026-11-27T12:16:34",
+        "modified":  "2026-11-27T12:16:34",
+        "modified_gmt":  "2026-11-27T12:16:34",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d8%b9%d9%88%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d8%b9%d9%88%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الماعون مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  107
+    },
+    {
+        "id":  90108,
+        "date":  "2026-11-28T21:38:47",
+        "date_gmt":  "2026-11-28T21:38:47",
+        "modified":  "2026-11-28T21:38:47",
+        "modified_gmt":  "2026-11-28T21:38:47",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%83%d9%88%d8%ab%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%83%d9%88%d8%ab%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الكوثر مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  108
+    },
+    {
+        "id":  90109,
+        "date":  "2026-11-29T18:00:00",
+        "date_gmt":  "2026-11-29T18:00:00",
+        "modified":  "2026-11-29T18:00:00",
+        "modified_gmt":  "2026-11-29T18:00:00",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d9%81%d8%b1%d9%88%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%83%d8%a7%d9%81%d8%b1%d9%88%d9%86-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الكافرون مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  109
+    },
+    {
+        "id":  90110,
+        "date":  "2026-12-01T03:22:13",
+        "date_gmt":  "2026-12-01T03:22:13",
+        "modified":  "2026-12-01T03:22:13",
+        "modified_gmt":  "2026-12-01T03:22:13",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة النصر مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  110
+    },
+    {
+        "id":  90111,
+        "date":  "2026-12-02T12:44:26",
+        "date_gmt":  "2026-12-02T12:44:26",
+        "modified":  "2026-12-02T12:44:26",
+        "modified_gmt":  "2026-12-02T12:44:26",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%af-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d8%af-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة المسد مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  111
+    },
+    {
+        "id":  90113,
+        "date":  "2026-12-03T22:06:39",
+        "date_gmt":  "2026-12-03T22:06:39",
+        "modified":  "2026-12-03T22:06:39",
+        "modified_gmt":  "2026-12-03T22:06:39",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d9%84%d9%82-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%81%d9%84%d9%82-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الفلق مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  113
+    },
+    {
+        "id":  90114,
+        "date":  "2026-12-05T07:28:52",
+        "date_gmt":  "2026-12-05T07:28:52",
+        "modified":  "2026-12-05T07:28:52",
+        "modified_gmt":  "2026-12-05T07:28:52",
+        "slug":  "%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d8%a7%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9",
+        "status":  "publish",
+        "type":  "post",
+        "link":  "https://quranbook.org/%d8%b3%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d8%a7%d8%b3-%d9%85%d9%83%d8%aa%d9%88%d8%a8%d8%a9-%d9%83%d8%a7%d9%85%d9%84%d8%a9/",
+        "title":  {
+                      "rendered":  "سورة الناس مكتوبة كاملة بالتشكيل"
+                  },
+        "content":  {
+                        "rendered":  ""
+                    },
+        "excerpt":  {
+                        "rendered":  ""
+                    },
+        "categories":  [
+                           1041
+                       ],
+        "tags":  [
+
+                 ],
+        "generated":  true,
+        "surahNumber":  114
+    }
+]

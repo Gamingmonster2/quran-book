@@ -1,0 +1,491 @@
+{
+  "number": 56,
+  "name": "Al-Waaqia",
+  "arabicName": "سُورَةُ الوَاقِعَةِ",
+  "englishName": "Al-Waaqia",
+  "englishNameTranslation": "The Inevitable",
+  "revelationType": "Meccan",
+  "numberOfAyahs": 96,
+  "ayahs": [
+    {
+      "numberInSurah": 1,
+      "text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ إِذَا وَقَعَتِ ٱلْوَاقِعَةُ",
+      "en": "When the Occurrence occurs,"
+    },
+    {
+      "numberInSurah": 2,
+      "text": "لَيْسَ لِوَقْعَتِهَا كَاذِبَةٌ",
+      "en": "There is, at its occurrence, no denial."
+    },
+    {
+      "numberInSurah": 3,
+      "text": "خَافِضَةٌۭ رَّافِعَةٌ",
+      "en": "It will bring down [some] and raise up [others]."
+    },
+    {
+      "numberInSurah": 4,
+      "text": "إِذَا رُجَّتِ ٱلْأَرْضُ رَجًّۭا",
+      "en": "When the earth is shaken with convulsion"
+    },
+    {
+      "numberInSurah": 5,
+      "text": "وَبُسَّتِ ٱلْجِبَالُ بَسًّۭا",
+      "en": "And the mountains are broken down, crumbling"
+    },
+    {
+      "numberInSurah": 6,
+      "text": "فَكَانَتْ هَبَآءًۭ مُّنۢبَثًّۭا",
+      "en": "And become dust dispersing."
+    },
+    {
+      "numberInSurah": 7,
+      "text": "وَكُنتُمْ أَزْوَٰجًۭا ثَلَٰثَةًۭ",
+      "en": "And you become [of] three kinds:"
+    },
+    {
+      "numberInSurah": 8,
+      "text": "فَأَصْحَٰبُ ٱلْمَيْمَنَةِ مَآ أَصْحَٰبُ ٱلْمَيْمَنَةِ",
+      "en": "Then the companions of the right - what are the companions of the right?"
+    },
+    {
+      "numberInSurah": 9,
+      "text": "وَأَصْحَٰبُ ٱلْمَشْـَٔمَةِ مَآ أَصْحَٰبُ ٱلْمَشْـَٔمَةِ",
+      "en": "And the companions of the left - what are the companions of the left?"
+    },
+    {
+      "numberInSurah": 10,
+      "text": "وَٱلسَّٰبِقُونَ ٱلسَّٰبِقُونَ",
+      "en": "And the forerunners, the forerunners -"
+    },
+    {
+      "numberInSurah": 11,
+      "text": "أُو۟لَٰٓئِكَ ٱلْمُقَرَّبُونَ",
+      "en": "Those are the ones brought near [to Allah]"
+    },
+    {
+      "numberInSurah": 12,
+      "text": "فِى جَنَّٰتِ ٱلنَّعِيمِ",
+      "en": "In the Gardens of Pleasure,"
+    },
+    {
+      "numberInSurah": 13,
+      "text": "ثُلَّةٌۭ مِّنَ ٱلْأَوَّلِينَ",
+      "en": "A [large] company of the former peoples"
+    },
+    {
+      "numberInSurah": 14,
+      "text": "وَقَلِيلٌۭ مِّنَ ٱلْءَاخِرِينَ",
+      "en": "And a few of the later peoples,"
+    },
+    {
+      "numberInSurah": 15,
+      "text": "عَلَىٰ سُرُرٍۢ مَّوْضُونَةٍۢ",
+      "en": "On thrones woven [with ornament],"
+    },
+    {
+      "numberInSurah": 16,
+      "text": "مُّتَّكِـِٔينَ عَلَيْهَا مُتَقَٰبِلِينَ",
+      "en": "Reclining on them, facing each other."
+    },
+    {
+      "numberInSurah": 17,
+      "text": "يَطُوفُ عَلَيْهِمْ وِلْدَٰنٌۭ مُّخَلَّدُونَ",
+      "en": "There will circulate among them young boys made eternal"
+    },
+    {
+      "numberInSurah": 18,
+      "text": "بِأَكْوَابٍۢ وَأَبَارِيقَ وَكَأْسٍۢ مِّن مَّعِينٍۢ",
+      "en": "With vessels, pitchers and a cup [of wine] from a flowing spring -"
+    },
+    {
+      "numberInSurah": 19,
+      "text": "لَّا يُصَدَّعُونَ عَنْهَا وَلَا يُنزِفُونَ",
+      "en": "No headache will they have therefrom, nor will they be intoxicated -"
+    },
+    {
+      "numberInSurah": 20,
+      "text": "وَفَٰكِهَةٍۢ مِّمَّا يَتَخَيَّرُونَ",
+      "en": "And fruit of what they select"
+    },
+    {
+      "numberInSurah": 21,
+      "text": "وَلَحْمِ طَيْرٍۢ مِّمَّا يَشْتَهُونَ",
+      "en": "And the meat of fowl, from whatever they desire."
+    },
+    {
+      "numberInSurah": 22,
+      "text": "وَحُورٌ عِينٌۭ",
+      "en": "And [for them are] fair women with large, [beautiful] eyes,"
+    },
+    {
+      "numberInSurah": 23,
+      "text": "كَأَمْثَٰلِ ٱللُّؤْلُؤِ ٱلْمَكْنُونِ",
+      "en": "The likenesses of pearls well-protected,"
+    },
+    {
+      "numberInSurah": 24,
+      "text": "جَزَآءًۢ بِمَا كَانُوا۟ يَعْمَلُونَ",
+      "en": "As reward for what they used to do."
+    },
+    {
+      "numberInSurah": 25,
+      "text": "لَا يَسْمَعُونَ فِيهَا لَغْوًۭا وَلَا تَأْثِيمًا",
+      "en": "They will not hear therein ill speech or commission of sin -"
+    },
+    {
+      "numberInSurah": 26,
+      "text": "إِلَّا قِيلًۭا سَلَٰمًۭا سَلَٰمًۭا",
+      "en": "Only a saying: \"Peace, peace.\""
+    },
+    {
+      "numberInSurah": 27,
+      "text": "وَأَصْحَٰبُ ٱلْيَمِينِ مَآ أَصْحَٰبُ ٱلْيَمِينِ",
+      "en": "The companions of the right - what are the companions of the right?"
+    },
+    {
+      "numberInSurah": 28,
+      "text": "فِى سِدْرٍۢ مَّخْضُودٍۢ",
+      "en": "[They will be] among lote trees with thorns removed"
+    },
+    {
+      "numberInSurah": 29,
+      "text": "وَطَلْحٍۢ مَّنضُودٍۢ",
+      "en": "And [banana] trees layered [with fruit]"
+    },
+    {
+      "numberInSurah": 30,
+      "text": "وَظِلٍّۢ مَّمْدُودٍۢ",
+      "en": "And shade extended"
+    },
+    {
+      "numberInSurah": 31,
+      "text": "وَمَآءٍۢ مَّسْكُوبٍۢ",
+      "en": "And water poured out"
+    },
+    {
+      "numberInSurah": 32,
+      "text": "وَفَٰكِهَةٍۢ كَثِيرَةٍۢ",
+      "en": "And fruit, abundant [and varied],"
+    },
+    {
+      "numberInSurah": 33,
+      "text": "لَّا مَقْطُوعَةٍۢ وَلَا مَمْنُوعَةٍۢ",
+      "en": "Neither limited [to season] nor forbidden,"
+    },
+    {
+      "numberInSurah": 34,
+      "text": "وَفُرُشٍۢ مَّرْفُوعَةٍ",
+      "en": "And [upon] beds raised high."
+    },
+    {
+      "numberInSurah": 35,
+      "text": "إِنَّآ أَنشَأْنَٰهُنَّ إِنشَآءًۭ",
+      "en": "Indeed, We have produced the women of Paradise in a [new] creation"
+    },
+    {
+      "numberInSurah": 36,
+      "text": "فَجَعَلْنَٰهُنَّ أَبْكَارًا",
+      "en": "And made them virgins,"
+    },
+    {
+      "numberInSurah": 37,
+      "text": "عُرُبًا أَتْرَابًۭا",
+      "en": "Devoted [to their husbands] and of equal age,"
+    },
+    {
+      "numberInSurah": 38,
+      "text": "لِّأَصْحَٰبِ ٱلْيَمِينِ",
+      "en": "For the companions of the right [who are]"
+    },
+    {
+      "numberInSurah": 39,
+      "text": "ثُلَّةٌۭ مِّنَ ٱلْأَوَّلِينَ",
+      "en": "A company of the former peoples"
+    },
+    {
+      "numberInSurah": 40,
+      "text": "وَثُلَّةٌۭ مِّنَ ٱلْءَاخِرِينَ",
+      "en": "And a company of the later peoples."
+    },
+    {
+      "numberInSurah": 41,
+      "text": "وَأَصْحَٰبُ ٱلشِّمَالِ مَآ أَصْحَٰبُ ٱلشِّمَالِ",
+      "en": "And the companions of the left - what are the companions of the left?"
+    },
+    {
+      "numberInSurah": 42,
+      "text": "فِى سَمُومٍۢ وَحَمِيمٍۢ",
+      "en": "[They will be] in scorching fire and scalding water"
+    },
+    {
+      "numberInSurah": 43,
+      "text": "وَظِلٍّۢ مِّن يَحْمُومٍۢ",
+      "en": "And a shade of black smoke,"
+    },
+    {
+      "numberInSurah": 44,
+      "text": "لَّا بَارِدٍۢ وَلَا كَرِيمٍ",
+      "en": "Neither cool nor beneficial."
+    },
+    {
+      "numberInSurah": 45,
+      "text": "إِنَّهُمْ كَانُوا۟ قَبْلَ ذَٰلِكَ مُتْرَفِينَ",
+      "en": "Indeed they were, before that, indulging in affluence,"
+    },
+    {
+      "numberInSurah": 46,
+      "text": "وَكَانُوا۟ يُصِرُّونَ عَلَى ٱلْحِنثِ ٱلْعَظِيمِ",
+      "en": "And they used to persist in the great violation,"
+    },
+    {
+      "numberInSurah": 47,
+      "text": "وَكَانُوا۟ يَقُولُونَ أَئِذَا مِتْنَا وَكُنَّا تُرَابًۭا وَعِظَٰمًا أَءِنَّا لَمَبْعُوثُونَ",
+      "en": "And they used to say, \"When we die and become dust and bones, are we indeed to be resurrected?"
+    },
+    {
+      "numberInSurah": 48,
+      "text": "أَوَءَابَآؤُنَا ٱلْأَوَّلُونَ",
+      "en": "And our forefathers [as well]?\""
+    },
+    {
+      "numberInSurah": 49,
+      "text": "قُلْ إِنَّ ٱلْأَوَّلِينَ وَٱلْءَاخِرِينَ",
+      "en": "Say, [O Muhammad], \"Indeed, the former and the later peoples"
+    },
+    {
+      "numberInSurah": 50,
+      "text": "لَمَجْمُوعُونَ إِلَىٰ مِيقَٰتِ يَوْمٍۢ مَّعْلُومٍۢ",
+      "en": "Are to be gathered together for the appointment of a known Day.\""
+    },
+    {
+      "numberInSurah": 51,
+      "text": "ثُمَّ إِنَّكُمْ أَيُّهَا ٱلضَّآلُّونَ ٱلْمُكَذِّبُونَ",
+      "en": "Then indeed you, O those astray [who are] deniers,"
+    },
+    {
+      "numberInSurah": 52,
+      "text": "لَءَاكِلُونَ مِن شَجَرٍۢ مِّن زَقُّومٍۢ",
+      "en": "Will be eating from trees of zaqqum"
+    },
+    {
+      "numberInSurah": 53,
+      "text": "فَمَالِـُٔونَ مِنْهَا ٱلْبُطُونَ",
+      "en": "And filling with it your bellies"
+    },
+    {
+      "numberInSurah": 54,
+      "text": "فَشَٰرِبُونَ عَلَيْهِ مِنَ ٱلْحَمِيمِ",
+      "en": "And drinking on top of it from scalding water"
+    },
+    {
+      "numberInSurah": 55,
+      "text": "فَشَٰرِبُونَ شُرْبَ ٱلْهِيمِ",
+      "en": "And will drink as the drinking of thirsty camels."
+    },
+    {
+      "numberInSurah": 56,
+      "text": "هَٰذَا نُزُلُهُمْ يَوْمَ ٱلدِّينِ",
+      "en": "That is their accommodation on the Day of Recompense."
+    },
+    {
+      "numberInSurah": 57,
+      "text": "نَحْنُ خَلَقْنَٰكُمْ فَلَوْلَا تُصَدِّقُونَ",
+      "en": "We have created you, so why do you not believe?"
+    },
+    {
+      "numberInSurah": 58,
+      "text": "أَفَرَءَيْتُم مَّا تُمْنُونَ",
+      "en": "Have you seen that which you emit?"
+    },
+    {
+      "numberInSurah": 59,
+      "text": "ءَأَنتُمْ تَخْلُقُونَهُۥٓ أَمْ نَحْنُ ٱلْخَٰلِقُونَ",
+      "en": "Is it you who creates it, or are We the Creator?"
+    },
+    {
+      "numberInSurah": 60,
+      "text": "نَحْنُ قَدَّرْنَا بَيْنَكُمُ ٱلْمَوْتَ وَمَا نَحْنُ بِمَسْبُوقِينَ",
+      "en": "We have decreed death among you, and We are not to be outdone"
+    },
+    {
+      "numberInSurah": 61,
+      "text": "عَلَىٰٓ أَن نُّبَدِّلَ أَمْثَٰلَكُمْ وَنُنشِئَكُمْ فِى مَا لَا تَعْلَمُونَ",
+      "en": "In that We will change your likenesses and produce you in that [form] which you do not know."
+    },
+    {
+      "numberInSurah": 62,
+      "text": "وَلَقَدْ عَلِمْتُمُ ٱلنَّشْأَةَ ٱلْأُولَىٰ فَلَوْلَا تَذَكَّرُونَ",
+      "en": "And you have already known the first creation, so will you not remember?"
+    },
+    {
+      "numberInSurah": 63,
+      "text": "أَفَرَءَيْتُم مَّا تَحْرُثُونَ",
+      "en": "And have you seen that [seed] which you sow?"
+    },
+    {
+      "numberInSurah": 64,
+      "text": "ءَأَنتُمْ تَزْرَعُونَهُۥٓ أَمْ نَحْنُ ٱلزَّٰرِعُونَ",
+      "en": "Is it you who makes it grow, or are We the grower?"
+    },
+    {
+      "numberInSurah": 65,
+      "text": "لَوْ نَشَآءُ لَجَعَلْنَٰهُ حُطَٰمًۭا فَظَلْتُمْ تَفَكَّهُونَ",
+      "en": "If We willed, We could make it [dry] debris, and you would remain in wonder,"
+    },
+    {
+      "numberInSurah": 66,
+      "text": "إِنَّا لَمُغْرَمُونَ",
+      "en": "[Saying], \"Indeed, we are [now] in debt;"
+    },
+    {
+      "numberInSurah": 67,
+      "text": "بَلْ نَحْنُ مَحْرُومُونَ",
+      "en": "Rather, we have been deprived.\""
+    },
+    {
+      "numberInSurah": 68,
+      "text": "أَفَرَءَيْتُمُ ٱلْمَآءَ ٱلَّذِى تَشْرَبُونَ",
+      "en": "And have you seen the water that you drink?"
+    },
+    {
+      "numberInSurah": 69,
+      "text": "ءَأَنتُمْ أَنزَلْتُمُوهُ مِنَ ٱلْمُزْنِ أَمْ نَحْنُ ٱلْمُنزِلُونَ",
+      "en": "Is it you who brought it down from the clouds, or is it We who bring it down?"
+    },
+    {
+      "numberInSurah": 70,
+      "text": "لَوْ نَشَآءُ جَعَلْنَٰهُ أُجَاجًۭا فَلَوْلَا تَشْكُرُونَ",
+      "en": "If We willed, We could make it bitter, so why are you not grateful?"
+    },
+    {
+      "numberInSurah": 71,
+      "text": "أَفَرَءَيْتُمُ ٱلنَّارَ ٱلَّتِى تُورُونَ",
+      "en": "And have you seen the fire that you ignite?"
+    },
+    {
+      "numberInSurah": 72,
+      "text": "ءَأَنتُمْ أَنشَأْتُمْ شَجَرَتَهَآ أَمْ نَحْنُ ٱلْمُنشِـُٔونَ",
+      "en": "Is it you who produced its tree, or are We the producer?"
+    },
+    {
+      "numberInSurah": 73,
+      "text": "نَحْنُ جَعَلْنَٰهَا تَذْكِرَةًۭ وَمَتَٰعًۭا لِّلْمُقْوِينَ",
+      "en": "We have made it a reminder and provision for the travelers,"
+    },
+    {
+      "numberInSurah": 74,
+      "text": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
+      "en": "So exalt the name of your Lord, the Most Great."
+    },
+    {
+      "numberInSurah": 75,
+      "text": "۞ فَلَآ أُقْسِمُ بِمَوَٰقِعِ ٱلنُّجُومِ",
+      "en": "Then I swear by the setting of the stars,"
+    },
+    {
+      "numberInSurah": 76,
+      "text": "وَإِنَّهُۥ لَقَسَمٌۭ لَّوْ تَعْلَمُونَ عَظِيمٌ",
+      "en": "And indeed, it is an oath - if you could know - [most] great."
+    },
+    {
+      "numberInSurah": 77,
+      "text": "إِنَّهُۥ لَقُرْءَانٌۭ كَرِيمٌۭ",
+      "en": "Indeed, it is a noble Qur'an"
+    },
+    {
+      "numberInSurah": 78,
+      "text": "فِى كِتَٰبٍۢ مَّكْنُونٍۢ",
+      "en": "In a Register well-protected;"
+    },
+    {
+      "numberInSurah": 79,
+      "text": "لَّا يَمَسُّهُۥٓ إِلَّا ٱلْمُطَهَّرُونَ",
+      "en": "None touch it except the purified."
+    },
+    {
+      "numberInSurah": 80,
+      "text": "تَنزِيلٌۭ مِّن رَّبِّ ٱلْعَٰلَمِينَ",
+      "en": "[It is] a revelation from the Lord of the worlds."
+    },
+    {
+      "numberInSurah": 81,
+      "text": "أَفَبِهَٰذَا ٱلْحَدِيثِ أَنتُم مُّدْهِنُونَ",
+      "en": "Then is it to this statement that you are indifferent"
+    },
+    {
+      "numberInSurah": 82,
+      "text": "وَتَجْعَلُونَ رِزْقَكُمْ أَنَّكُمْ تُكَذِّبُونَ",
+      "en": "And make [the thanks for] your provision that you deny [the Provider]?"
+    },
+    {
+      "numberInSurah": 83,
+      "text": "فَلَوْلَآ إِذَا بَلَغَتِ ٱلْحُلْقُومَ",
+      "en": "Then why, when the soul at death reaches the throat"
+    },
+    {
+      "numberInSurah": 84,
+      "text": "وَأَنتُمْ حِينَئِذٍۢ تَنظُرُونَ",
+      "en": "And you are at that time looking on -"
+    },
+    {
+      "numberInSurah": 85,
+      "text": "وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنكُمْ وَلَٰكِن لَّا تُبْصِرُونَ",
+      "en": "And Our angels are nearer to him than you, but you do not see -"
+    },
+    {
+      "numberInSurah": 86,
+      "text": "فَلَوْلَآ إِن كُنتُمْ غَيْرَ مَدِينِينَ",
+      "en": "Then why do you not, if you are not to be recompensed,"
+    },
+    {
+      "numberInSurah": 87,
+      "text": "تَرْجِعُونَهَآ إِن كُنتُمْ صَٰدِقِينَ",
+      "en": "Bring it back, if you should be truthful?"
+    },
+    {
+      "numberInSurah": 88,
+      "text": "فَأَمَّآ إِن كَانَ مِنَ ٱلْمُقَرَّبِينَ",
+      "en": "And if the deceased was of those brought near to Allah,"
+    },
+    {
+      "numberInSurah": 89,
+      "text": "فَرَوْحٌۭ وَرَيْحَانٌۭ وَجَنَّتُ نَعِيمٍۢ",
+      "en": "Then [for him is] rest and bounty and a garden of pleasure."
+    },
+    {
+      "numberInSurah": 90,
+      "text": "وَأَمَّآ إِن كَانَ مِنْ أَصْحَٰبِ ٱلْيَمِينِ",
+      "en": "And if he was of the companions of the right,"
+    },
+    {
+      "numberInSurah": 91,
+      "text": "فَسَلَٰمٌۭ لَّكَ مِنْ أَصْحَٰبِ ٱلْيَمِينِ",
+      "en": "Then [the angels will say], \"Peace for you; [you are] from the companions of the right.\""
+    },
+    {
+      "numberInSurah": 92,
+      "text": "وَأَمَّآ إِن كَانَ مِنَ ٱلْمُكَذِّبِينَ ٱلضَّآلِّينَ",
+      "en": "But if he was of the deniers [who were] astray,"
+    },
+    {
+      "numberInSurah": 93,
+      "text": "فَنُزُلٌۭ مِّنْ حَمِيمٍۢ",
+      "en": "Then [for him is] accommodation of scalding water"
+    },
+    {
+      "numberInSurah": 94,
+      "text": "وَتَصْلِيَةُ جَحِيمٍ",
+      "en": "And burning in Hellfire"
+    },
+    {
+      "numberInSurah": 95,
+      "text": "إِنَّ هَٰذَا لَهُوَ حَقُّ ٱلْيَقِينِ",
+      "en": "Indeed, this is the true certainty,"
+    },
+    {
+      "numberInSurah": 96,
+      "text": "فَسَبِّحْ بِٱسْمِ رَبِّكَ ٱلْعَظِيمِ",
+      "en": "So exalt the name of your Lord, the Most Great."
+    }
+  ]
+}
