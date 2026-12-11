@@ -1,0 +1,690 @@
+{
+  "surahs": {
+    "1": {
+      "file": "/assets/img/surahs/surah-001-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الفاتحة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "2": {
+      "file": "/assets/img/surahs/surah-002-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة البقرة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "3": {
+      "file": "/assets/img/surahs/surah-003-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة آل عمران مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "4": {
+      "file": "/assets/img/surahs/surah-004-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة النساء مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "5": {
+      "file": "/assets/img/surahs/surah-005-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة المائدة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "6": {
+      "file": "/assets/img/surahs/surah-006-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الأنعام مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "7": {
+      "file": "/assets/img/surahs/surah-007-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الأعراف مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "8": {
+      "file": "/assets/img/surahs/surah-008-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الأنفال مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "9": {
+      "file": "/assets/img/surahs/surah-009-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة التوبة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "10": {
+      "file": "/assets/img/surahs/surah-010-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة يونس مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "11": {
+      "file": "/assets/img/surahs/surah-011-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة هود مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "12": {
+      "file": "/assets/img/surahs/surah-012-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة يوسف مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "13": {
+      "file": "/assets/img/surahs/surah-013-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الرعد مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "14": {
+      "file": "/assets/img/surahs/surah-014-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة إبراهيم مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "15": {
+      "file": "/assets/img/surahs/surah-015-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الحجر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "16": {
+      "file": "/assets/img/surahs/surah-016-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة النحل مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "17": {
+      "file": "/assets/img/surahs/surah-017-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الإسراء مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "18": {
+      "file": "/assets/img/surahs/surah-018-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الكهف مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "19": {
+      "file": "/assets/img/surahs/surah-019-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة مريم مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "20": {
+      "file": "/assets/img/surahs/surah-020-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة طه مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "21": {
+      "file": "/assets/img/surahs/surah-021-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الأنبياء مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "22": {
+      "file": "/assets/img/surahs/surah-022-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الحج مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "23": {
+      "file": "/assets/img/surahs/surah-023-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة المؤمنون مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "24": {
+      "file": "/assets/img/surahs/surah-024-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة النور مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "25": {
+      "file": "/assets/img/surahs/surah-025-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الفرقان مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "26": {
+      "file": "/assets/img/surahs/surah-026-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الشعراء مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "27": {
+      "file": "/assets/img/surahs/surah-027-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة النمل مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "28": {
+      "file": "/assets/img/surahs/surah-028-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة القصص مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "29": {
+      "file": "/assets/img/surahs/surah-029-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة العنكبوت مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "30": {
+      "file": "/assets/img/surahs/surah-030-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الروم مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "31": {
+      "file": "/assets/img/surahs/surah-031-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة لقمان مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "32": {
+      "file": "/assets/img/surahs/surah-032-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة السجدة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "33": {
+      "file": "/assets/img/surahs/surah-033-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الأحزاب مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "34": {
+      "file": "/assets/img/surahs/surah-034-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة سبأ مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "35": {
+      "file": "/assets/img/surahs/surah-035-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة فاطر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "36": {
+      "file": "/assets/img/surahs/surah-036-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة يس مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "37": {
+      "file": "/assets/img/surahs/surah-037-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الصافات مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "38": {
+      "file": "/assets/img/surahs/surah-038-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة ص مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "39": {
+      "file": "/assets/img/surahs/surah-039-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الزمر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "40": {
+      "file": "/assets/img/surahs/surah-040-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة غافر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "41": {
+      "file": "/assets/img/surahs/surah-041-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة فصلت مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "42": {
+      "file": "/assets/img/surahs/surah-042-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الشورى مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "43": {
+      "file": "/assets/img/surahs/surah-043-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الزخرف مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "44": {
+      "file": "/assets/img/surahs/surah-044-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الدخان مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "45": {
+      "file": "/assets/img/surahs/surah-045-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الجاثية مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "46": {
+      "file": "/assets/img/surahs/surah-046-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الأحقاف مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "47": {
+      "file": "/assets/img/surahs/surah-047-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة محمد مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "48": {
+      "file": "/assets/img/surahs/surah-048-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الفتح مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "49": {
+      "file": "/assets/img/surahs/surah-049-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الحجرات مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "50": {
+      "file": "/assets/img/surahs/surah-050-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة ق مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "51": {
+      "file": "/assets/img/surahs/surah-051-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الذاريات مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "52": {
+      "file": "/assets/img/surahs/surah-052-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الطور مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "53": {
+      "file": "/assets/img/surahs/surah-053-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة النجم مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "54": {
+      "file": "/assets/img/surahs/surah-054-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة القمر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "55": {
+      "file": "/assets/img/surahs/surah-055-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الرحمن مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "56": {
+      "file": "/assets/img/surahs/surah-056-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الواقعة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "57": {
+      "file": "/assets/img/surahs/surah-057-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الحديد مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "58": {
+      "file": "/assets/img/surahs/surah-058-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة المجادلة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "59": {
+      "file": "/assets/img/surahs/surah-059-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الحشر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "60": {
+      "file": "/assets/img/surahs/surah-060-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الممتحنة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "61": {
+      "file": "/assets/img/surahs/surah-061-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الصف مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "62": {
+      "file": "/assets/img/surahs/surah-062-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الجمعة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "63": {
+      "file": "/assets/img/surahs/surah-063-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة المنافقون مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "64": {
+      "file": "/assets/img/surahs/surah-064-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة التغابن مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "65": {
+      "file": "/assets/img/surahs/surah-065-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الطلاق مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "66": {
+      "file": "/assets/img/surahs/surah-066-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة التحريم مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "67": {
+      "file": "/assets/img/surahs/surah-067-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الملك مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "68": {
+      "file": "/assets/img/surahs/surah-068-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة القلم مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "69": {
+      "file": "/assets/img/surahs/surah-069-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الحاقة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "70": {
+      "file": "/assets/img/surahs/surah-070-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة المعارج مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "71": {
+      "file": "/assets/img/surahs/surah-071-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة نوح مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "72": {
+      "file": "/assets/img/surahs/surah-072-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الجن مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "73": {
+      "file": "/assets/img/surahs/surah-073-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة المزمل مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "74": {
+      "file": "/assets/img/surahs/surah-074-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة المدثر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "75": {
+      "file": "/assets/img/surahs/surah-075-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة القيامة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "76": {
+      "file": "/assets/img/surahs/surah-076-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الإنسان مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "77": {
+      "file": "/assets/img/surahs/surah-077-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة المرسلات مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "78": {
+      "file": "/assets/img/surahs/surah-078-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة النبأ مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "79": {
+      "file": "/assets/img/surahs/surah-079-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة النازعات مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "80": {
+      "file": "/assets/img/surahs/surah-080-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة عبس مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "81": {
+      "file": "/assets/img/surahs/surah-081-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة التكوير مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "82": {
+      "file": "/assets/img/surahs/surah-082-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الانفطار مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "83": {
+      "file": "/assets/img/surahs/surah-083-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة المطففين مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "84": {
+      "file": "/assets/img/surahs/surah-084-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الانشقاق مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "85": {
+      "file": "/assets/img/surahs/surah-085-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة البروج مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "86": {
+      "file": "/assets/img/surahs/surah-086-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الطارق مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "87": {
+      "file": "/assets/img/surahs/surah-087-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الأعلى مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "88": {
+      "file": "/assets/img/surahs/surah-088-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الغاشية مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "89": {
+      "file": "/assets/img/surahs/surah-089-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الفجر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "90": {
+      "file": "/assets/img/surahs/surah-090-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة البلد مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "91": {
+      "file": "/assets/img/surahs/surah-091-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الشمس مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "92": {
+      "file": "/assets/img/surahs/surah-092-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الليل مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "93": {
+      "file": "/assets/img/surahs/surah-093-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الضحى مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "94": {
+      "file": "/assets/img/surahs/surah-094-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الشرح مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "95": {
+      "file": "/assets/img/surahs/surah-095-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة التين مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "96": {
+      "file": "/assets/img/surahs/surah-096-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة العلق مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "97": {
+      "file": "/assets/img/surahs/surah-097-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة القدر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "98": {
+      "file": "/assets/img/surahs/surah-098-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة البينة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "99": {
+      "file": "/assets/img/surahs/surah-099-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الزلزلة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "100": {
+      "file": "/assets/img/surahs/surah-100-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة العاديات مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "101": {
+      "file": "/assets/img/surahs/surah-101-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة القارعة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "102": {
+      "file": "/assets/img/surahs/surah-102-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة التكاثر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "103": {
+      "file": "/assets/img/surahs/surah-103-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة العصر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "104": {
+      "file": "/assets/img/surahs/surah-104-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الهمزة مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "105": {
+      "file": "/assets/img/surahs/surah-105-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الفيل مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "106": {
+      "file": "/assets/img/surahs/surah-106-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة قريش مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "107": {
+      "file": "/assets/img/surahs/surah-107-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الماعون مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "108": {
+      "file": "/assets/img/surahs/surah-108-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الكوثر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "109": {
+      "file": "/assets/img/surahs/surah-109-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الكافرون مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "110": {
+      "file": "/assets/img/surahs/surah-110-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة النصر مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "111": {
+      "file": "/assets/img/surahs/surah-111-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة المسد مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "112": {
+      "file": "/assets/img/surahs/surah-112-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الإخلاص مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "113": {
+      "file": "/assets/img/surahs/surah-113-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الفلق مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    },
+    "114": {
+      "file": "/assets/img/surahs/surah-114-featured.webp",
+      "width": 930,
+      "height": 620,
+      "alt": "سورة الناس مكتوبة كاملة بالتشكيل من المصحف الشريف"
+    }
+  },
+  "generatedAt": "2026-12-11T12:38:36.295Z",
+  "source": "quran-articles-audio-generator.ai.studio canvas (watermark quranbook.org)"
+}

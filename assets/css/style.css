@@ -269,3 +269,6 @@ html[data-theme="dark"] .form-submit{color:#11201b}
   .q-audio{min-width:0;width:100%}
   .q-sheet{padding:16px 14px}
 }
+
+.q-featured{margin:0 0 18px;border-radius:16px;overflow:hidden;border:1px solid rgba(36,87,72,.12);background:#f3f5f8}
+.q-featured img{display:block;width:100%;height:auto}

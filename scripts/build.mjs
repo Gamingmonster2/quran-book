@@ -60,6 +60,7 @@ const imageLookup = new Map(Object.entries(imageMap));
 const imagePathLookup = new Map([...imageLookup.values()].filter((x) => x?.path && x?.width && x?.height).map((x) => [x.path, x]));
 
 const surahIndex = readJsonOptional('quran/index.json');
+const imageManifest = readJsonOptional('quranbook/image-manifest.json') || { surahs: {} };
 const surahCache = new Map();
 function getSurah(n){
   const k = String(n).padStart(3,'0');
@@ -135,6 +136,10 @@ function renderSurahArticle(item){
       <div class="q-info__row"><span class="q-info__k">عدد الآيات</span><span class="q-info__v">${ayahCount}</span></div>
       <div class="q-info__row"><span class="q-info__k">النوع</span><span class="q-info__v">${esc(typeLabel)}</span></div>
     </div>`;
+  const featuredIm = imageManifest.surahs ? imageManifest.surahs[String(surahNum)] : null;
+  const featured = featuredIm
+    ? `<figure class="q-featured"><img src="${esc(featuredIm.file)}" alt="${esc(featuredIm.alt)}" width="${featuredIm.width}" height="${featuredIm.height}" loading="eager" decoding="async"></figure>`
+    : '';
   const toolbar = `
     <div class="q-toolbar" data-quran-toolbar>
       <div class="q-toolbar__row">
@@ -174,6 +179,7 @@ function renderSurahArticle(item){
     <section class="quran-reader" data-quran-reader data-surah="${surahNum}">
       ${intro}
       ${infoTable}
+      ${featured}
       ${toolbar}
       <div class="q-sheet">
         <div class="q-sheet__head">
@@ -186,7 +192,7 @@ function renderSurahArticle(item){
       <p class="q-note">النص القرآني: المصحف العثماني. الترجمة الإنجليزية: Sahih International. مصدر الصوت: Islamic Network CDN (قابل للتبديل بالقارئ).</p>
     </section>`;
   const desc = `سورة ${name} مكتوبة كاملة بالتشكيل من المصحف الشريف مع ترجمة إنجليزية (Sahih International) والاستماع للتلاوة.`;
-  return { displayTitle, contentHtml, desc, surahNum, surahName:name, isMushaf:true };
+  return { displayTitle, contentHtml, desc, surahNum, surahName:name, isMushaf:true, image: featuredIm ? featuredIm.file : '' };
 }
 const reciters = Array.isArray(readJsonOptional('quranbook/inventory/reciters.json')) ? readJsonOptional('quranbook/inventory/reciters.json') : [];
 const tvquranCache = readJsonOptional('quranbook/inventory/tvquran.json') || {};
@@ -451,9 +457,11 @@ function generateContentPage(item, kind) {
     isPartOf:{'@type':'WebSite', name:siteName, url:siteUrl}
   };
   const fullTitle = (item.path === '/' || displayTitle === siteName) ? siteName : `${title} | ${siteName}`;
-  const html = render({ title: fullTitle, description: desc, canonical, ogType, content: article, jsonLd: ld });
+  const ogImage = (typeof mushaf !== 'undefined' && mushaf && mushaf.image) ? siteUrl + mushaf.image : '';
+  if (ogImage) ld.image = ogImage;
+  const html = render({ title: fullTitle, description: desc, canonical, ogType, content: article, jsonLd: ld, ogImage });
   writePage(item.path, html);
-  allPages.push({ loc: canonical, lastmod: (modifiedDate || '').slice(0,10) });
+  allPages.push({ loc: canonical, lastmod: (modifiedDate || '').slice(0,10), image: ogImage || '' });
 }
 
 function commentForm(title, pageUrl) {
@@ -640,8 +648,11 @@ function generateRobots() {
 }
 
 function generateSitemap() {
-  const urls = allPages.map(p => `  <url><loc>${esc(p.loc)}</loc>${p.lastmod?`<lastmod>${p.lastmod}</lastmod>`:''}</url>`).join('\n');
-  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+  const urls = allPages.map(p => {
+    const img = p.image ? `<image:image><image:loc>${esc(p.image)}</image:loc></image:image>` : '';
+    return `  <url><loc>${esc(p.loc)}</loc>${p.lastmod?`<lastmod>${p.lastmod}</lastmod>`:''}${img}</url>`;
+  }).join('\n');
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`;
   fs.writeFileSync(path.join(dist, 'sitemap.xml'), xml, 'utf8');
 }
 
@@ -657,6 +668,9 @@ function card(p) {
 }
 
 function thumbFor(item) {
+  const surahNum = detectSurahNumber(item);
+  const mushafImg = surahNum && imageManifest.surahs ? imageManifest.surahs[String(surahNum)] : null;
+  if (mushafImg) return { path: mushafImg.file, width: mushafImg.width, height: mushafImg.height };
   const enh = enhancements[String(item.id)] || null;
   let source = enh?.content || item.content || '';
   if (source && typeof source === 'object') source = source.rendered || source.content?.rendered || source.excerpt?.rendered || '';
@@ -688,15 +702,15 @@ function paginate(current, total, href) {
   return out;
 }
 
-function render({ title, description, canonical, ogType, content, jsonLd, extraHead = '' }) {
+function render({ title, description, canonical, ogType, content, jsonLd, extraHead = '', ogImage = '' }) {
   return template
     .replaceAll('{{TITLE}}', esc(title))
     .replaceAll('{{DESCRIPTION}}', esc(description))
     .replaceAll('{{CANONICAL}}', esc(canonical))
     .replaceAll('{{OG_TYPE}}', esc(ogType))
     .replaceAll('{{SITE_NAME}}', esc(siteName))
-    .replaceAll('{{OG_IMAGE}}', '')
-    .replaceAll('{{TW_IMAGE}}', '')
+    .replaceAll('{{OG_IMAGE}}', ogImage ? `<meta property="og:image" content="${esc(ogImage)}">\n  <meta property="og:image:width" content="930">\n  <meta property="og:image:height" content="620">\n  <meta property="og:image:alt" content="${esc(title)}">` : '')
+    .replaceAll('{{TW_IMAGE}}', ogImage ? `<meta name="twitter:image" content="${esc(ogImage)}">` : '')
     .replaceAll('{{EXTRA_HEAD}}', extraHead)
     .replaceAll('{{JSON_LD}}', JSON.stringify(jsonLd).replace(/</g,'\\u003c'))
     .replaceAll('{{CONTENT}}', content)
