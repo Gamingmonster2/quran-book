@@ -193,17 +193,67 @@
   }
 
   if (reciter && audio) {
-    const surah = root.getAttribute('data-surah') || '1';
+    const playBtn = root.querySelector('[data-q-audio-action="play"]');
+    const repeatBtn = root.querySelector('[data-q-audio-action="repeat"]');
+    const seek = root.querySelector('[data-q-seek]');
+    const time = root.querySelector('[data-q-time]');
+    const speed = root.querySelector('[data-q-speed]');
+    const vol = root.querySelector('[data-q-vol]');
+    const download = root.querySelector('[data-q-download]');
+
     const stored = localStorage.getItem('qb-q-reciter');
     if (stored && [...reciter.options].some(o => o.value === stored)) reciter.value = stored;
-    const setSrc = () => {
-      const wasPlaying = audio && !audio.paused;
-      audio.src = `https://cdn.islamic.network/quran/audio-surah/128/${encodeURIComponent(reciter.value)}/${encodeURIComponent(surah)}.mp3`;
+    const storedSpeed = localStorage.getItem('qb-q-speed');
+    if (speed && storedSpeed && [...speed.options].some(o => o.value === storedSpeed)) speed.value = storedSpeed;
+    const storedVol = localStorage.getItem('qb-q-vol');
+    if (vol && storedVol !== null && !Number.isNaN(Number(storedVol))) { vol.value = storedVol; audio.volume = Number(storedVol); }
+    const storedRepeat = localStorage.getItem('qb-q-repeat') === '1';
+    audio.loop = storedRepeat;
+    if (repeatBtn) { repeatBtn.classList.toggle('is-active', storedRepeat); repeatBtn.setAttribute('aria-pressed', String(storedRepeat)); }
+
+    const srcFor = () => `https://cdn.islamic.network/quran/audio-surah/128/${encodeURIComponent(reciter.value)}/${encodeURIComponent(surah)}.mp3`;
+    const fmt = (sec) => {
+      if (!Number.isFinite(sec) || sec < 0) return '0:00';
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${m}:${String(s).padStart(2,'0')}`;
+    };
+    const syncTime = () => {
+      const dur = Number.isFinite(audio.duration) ? audio.duration : 0;
+      const cur = Number.isFinite(audio.currentTime) ? audio.currentTime : 0;
+      if (time) time.textContent = `${fmt(cur)} / ${fmt(dur)}`;
+      if (seek) seek.value = dur > 0 ? String(Math.round((cur / dur) * 1000)) : '0';
+    };
+    const syncPlay = () => { if (playBtn) { playBtn.textContent = audio.paused ? '▶' : '⏸'; playBtn.setAttribute('aria-label', audio.paused ? 'تشغيل' : 'إيقاف مؤقت'); playBtn.title = audio.paused ? 'تشغيل' : 'إيقاف مؤقت'; } };
+    const applySpeed = () => { const r = speed ? Number(speed.value) : 1; audio.playbackRate = Number.isFinite(r) && r > 0 ? r : 1; };
+
+    const setSrc = (autoplay) => {
+      const wasPlaying = autoplay || !audio.paused;
+      audio.src = srcFor();
+      audio.load();
+      applySpeed();
       localStorage.setItem('qb-q-reciter', reciter.value);
+      if (download) { download.href = audio.src; download.setAttribute('download', `surah-${surah}.mp3`); }
+      syncTime();
       if (wasPlaying) audio.play().catch(()=>{});
     };
-    // sync initial to selected option (in case stored)
-    audio.src = `https://cdn.islamic.network/quran/audio-surah/128/${encodeURIComponent(reciter.value)}/${encodeURIComponent(surah)}.mp3`;
-    reciter.addEventListener('change', setSrc);
+
+    // Initial state
+    audio.src = srcFor();
+    applySpeed();
+    if (download) { download.href = audio.src; download.setAttribute('download', `surah-${surah}.mp3`); }
+    syncTime(); syncPlay();
+
+    reciter.addEventListener('change', () => setSrc(false));
+    if (playBtn) playBtn.addEventListener('click', () => { if (audio.paused) audio.play().catch(()=>{}); else audio.pause(); });
+    if (repeatBtn) repeatBtn.addEventListener('click', () => { audio.loop = !audio.loop; repeatBtn.classList.toggle('is-active', audio.loop); repeatBtn.setAttribute('aria-pressed', String(audio.loop)); localStorage.setItem('qb-q-repeat', audio.loop ? '1' : '0'); });
+    if (seek) seek.addEventListener('input', () => { const dur = Number.isFinite(audio.duration) ? audio.duration : 0; if (dur > 0) audio.currentTime = (Number(seek.value) / 1000) * dur; syncTime(); });
+    if (speed) speed.addEventListener('change', () => { applySpeed(); localStorage.setItem('qb-q-speed', speed.value); });
+    if (vol) vol.addEventListener('input', () => { audio.volume = Number(vol.value); localStorage.setItem('qb-q-vol', String(audio.volume)); });
+    audio.addEventListener('timeupdate', syncTime);
+    audio.addEventListener('loadedmetadata', () => { syncTime(); applySpeed(); });
+    audio.addEventListener('play', syncPlay);
+    audio.addEventListener('pause', syncPlay);
+    audio.addEventListener('ended', syncPlay);
   }
 })();
