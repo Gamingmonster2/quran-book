@@ -170,23 +170,7 @@ function renderSurahArticle(item){
         </select>
       </div>
       <div class="q-player" data-q-player>
-        <audio class="q-audio" data-q-audio preload="none" src="https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/${surahNum}.mp3"></audio>
-        <button type="button" class="q-btn q-btn--icon" data-q-audio-action="play" aria-label="تشغيل" title="تشغيل/إيقاف">▶</button>
-        <button type="button" class="q-btn q-btn--icon" data-q-audio-action="repeat" aria-label="تكرار" title="تكرار" aria-pressed="false">↻</button>
-        <span class="q-time" data-q-time>0:00 / 0:00</span>
-        <input class="q-seek" data-q-seek type="range" min="0" max="1000" value="0" step="1" aria-label="موضع التلاوة">
-        <label class="q-speed-wrap" title="سرعة التشغيل"><span class="q-speed-label">السرعة</span>
-          <select class="q-select q-select--sm" data-q-speed aria-label="السرعة">
-            <option value="0.75">0.75x</option>
-            <option value="1" selected>1x</option>
-            <option value="1.25">1.25x</option>
-            <option value="1.5">1.5x</option>
-          </select>
-        </label>
-        <label class="q-vol-wrap" title="مستوى الصوت"><span class="q-speed-label">الصوت</span>
-          <input class="q-vol" data-q-vol type="range" min="0" max="1" step="0.05" value="1" aria-label="مستوى الصوت">
-        </label>
-        <a class="q-btn q-btn--icon q-download" data-q-download href="https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/${surahNum}.mp3" download="surah-${surahNum}.mp3" target="_blank" rel="noopener" aria-label="تنزيل" title="تنزيل التلاوة">⬇</a>
+        <audio class="q-audio-native" data-q-audio controls preload="none" src="https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/${surahNum}.mp3"></audio>
       </div>
     </div>`;
   const bism = (surahNum !== 1 && surahNum !== 9) ? '<div class="q-bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>' : '';
