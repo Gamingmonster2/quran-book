@@ -43,7 +43,8 @@ img,iframe,video{max-width:100%;height:auto}iframe{border:0;border-radius:var(--
 .nav{display:flex;align-items:center;justify-content:space-between;gap:var(--gap-md);padding:14px 0;position:relative}
 .brand{display:inline-flex;align-items:center;gap:12px;color:var(--palette2);text-decoration:none}
 .brand:hover{text-decoration:none}
-.brand__logo{width:54px;height:54px;flex:none;border-radius:14px;object-fit:contain;background:var(--bg-elev);border:1px solid var(--line);padding:4px;box-shadow:var(--shadow)}
+.brand__logo{width:66px;height:66px;flex:none;border-radius:16px;object-fit:contain;background:var(--bg-elev);border:1px solid var(--line);padding:3px;box-shadow:var(--shadow)}
+@media (max-width:640px){.brand__logo{width:50px;height:50px;border-radius:13px}}
 .brand__text{display:flex;flex-direction:column;line-height:1.2}
 .brand__name{font-family:var(--font-head);font-size:1.65rem;font-weight:700;color:var(--palette2)}
 .brand__tag{font-size:.78rem;color:var(--muted);font-weight:600;letter-spacing:.01em}
