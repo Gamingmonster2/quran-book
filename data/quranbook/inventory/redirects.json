@@ -6208,5 +6208,23 @@
     "to": "/blog/",
     "status": 301,
     "type": "path"
+  },
+  {
+    "from": "/about-us/",
+    "to": "/",
+    "status": 301,
+    "type": "legacy"
+  },
+  {
+    "from": "/contact-us/",
+    "to": "/",
+    "status": 301,
+    "type": "legacy"
+  },
+  {
+    "from": "/404/",
+    "to": "/",
+    "status": 301,
+    "type": "legacy"
   }
 ]

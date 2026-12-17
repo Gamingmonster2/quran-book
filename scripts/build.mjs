@@ -424,7 +424,7 @@ function generateContentPage(item, kind) {
             <h2>نبني منصة قرآنية أوضح وأنفع</h2>
             <p>Quran Book منصة تجمع المقالات والمكتبة والموارد القرآنية في مكان واحد منظم. هذه نسخة قيد التطوير (v2) مع الحفاظ على الروابط الأصلية.</p>
           </div>
-          <a class="btn btn--ghost" href="/about-us/">عن المنصة ←</a>
+          <a class="btn btn--ghost" href="/about/">عن المنصة ←</a>
         </div>
       </section>`;
     const html = render({ title: siteName, description: desc || 'منصة قرآنية تجمع المقالات والمكتبة — Quran Book', canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'WebSite',name:siteName,url:siteUrl} });
@@ -627,13 +627,13 @@ function generate404() {
     <div class="not-found__actions">
       <a class="btn btn--primary" href="/">الصفحة الرئيسية</a>
       <a class="btn btn--ghost" href="/blog/">المقالات</a>
-      <a class="btn btn--ghost" href="/contact-us/">تواصل معنا</a>
+      <a class="btn btn--ghost" href="/contact/">تواصل معنا</a>
     </div>
   ${latest ? `<section class="not-found__latest"><div class="section-head"><div><h2>مقالات مقترحة</h2><p>قد تجد ما تبحث عنه هنا.</p></div><a class="section-link" href="/blog/">كل المقالات ←</a></div><div class="grid">${latest}</div></section>` : ''}`;
   const html = render({
     title: `404 | ${siteName}`,
     description: 'الصفحة غير موجودة - Quran Book',
-    canonical: siteUrl + '/404/',
+    canonical: siteUrl + '/404.html',
     ogType: 'website',
     content,
     extraHead: '<meta name="robots" content="noindex,follow">',
