@@ -739,6 +739,105 @@ function cleanContent(html, opts = {}) {
   return s.trim();
 }
 
+function balancedDivEnd(s, start) {
+  const re = /<\/?div\b[^>]*>/gi;
+  re.lastIndex = start;
+  let depth = 0;
+  let m;
+  while ((m = re.exec(s))) {
+    if (m[0].charAt(1) === '/') depth -= 1; else depth += 1;
+    if (depth === 0) return re.lastIndex;
+  }
+  return -1;
+}
+
+function decodeEntitiesLite(v) {
+  return String(v || '')
+    .replace(/&#8211;/g, '\u2013').replace(/&#8217;/g, '\u2019').replace(/&#8216;/g, '\u2018')
+    .replace(/&#8220;/g, '\u201c').replace(/&#8221;/g, '\u201d').replace(/&#8230;/g, '\u2026')
+    .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#039;|&apos;/g, "'")
+    .replace(/&laquo;/g, '\u00ab').replace(/&raquo;/g, '\u00bb').replace(/&nbsp;/g, ' ')
+    .replace(/&hellip;/g, '\u2026').replace(/&mdash;/g, '\u2014').replace(/&ndash;/g, '\u2013');
+}
+
+function ytGalleryItem(item, open) {
+  const title = esc(item.title || 'فيديو من يوتيوب');
+  return `<details class="yt-item"${open ? ' open' : ''}>
+  <summary class="yt-item__summary">
+    <img class="yt-item__thumb" src="https://i.ytimg.com/vi/${esc(item.id)}/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+    <span class="yt-item__title">${title}</span>
+    <span class="yt-item__play" aria-hidden="true">\u25b6</span>
+  </summary>
+  <div class="yt-item__frame">
+    <iframe src="https://www.youtube-nocookie.com/embed/${esc(item.id)}" title="${title}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen data-yt-gallery="1" data-emb="1"></iframe>
+  </div>
+</details>`;
+}
+
+// YouTube Embed Plus galleries were JS-driven and no longer work. Replace
+// them with a native <details> gallery that needs no JavaScript.
+function convertEpytGalleries(html) {
+  let s = String(html || '');
+  const firstRe = /<div\b[^>]*class="[^"]*epyt-[^"]*"[^>]*>/i;
+  let guard = 0;
+  while (guard++ < 60) {
+    const m = firstRe.exec(s);
+    if (!m) break;
+    const start = m.index;
+    const lastThumb = s.lastIndexOf('data-videoid="');
+    if (lastThumb === -1 || lastThumb < start) { s = s.slice(0, start) + s.slice(balancedDivEnd(s, start)); continue; }
+    const thumbDiv = s.lastIndexOf('<div', lastThumb);
+    let regionEnd = thumbDiv !== -1 ? balancedDivEnd(s, thumbDiv) : -1;
+    if (regionEnd === -1) {
+      const close = s.indexOf('</div>', lastThumb);
+      regionEnd = close === -1 ? s.length : close + 6;
+    }
+    const region = s.slice(start, regionEnd);
+    const thumbs = [];
+    for (const t of region.matchAll(/data-videoid="([\w-]{11})"/g)) thumbs.push({ id: t[1], index: t.index });
+    const seen = new Set();
+    const items = [];
+    thumbs.forEach((t, k) => {
+      if (seen.has(t.id)) return;
+      seen.add(t.id);
+      const seg = region.slice(t.index, k + 1 < thumbs.length ? thumbs[k + 1].index : region.length);
+      const tm = seg.match(/class="epyt-gallery-title"[^>]*>([\s\S]*?)<\/div>/i);
+      const title = tm ? decodeEntitiesLite(tm[1].replace(/<[^>]*>/g, '')).trim() : '';
+      items.push({ id: t.id, title });
+    });
+    let replacement = '';
+    if (items.length) {
+      const cards = items.map((it, i) => ytGalleryItem(it, i === 0)).join('\n');
+      replacement = `<section class="yt-gallery" aria-label="مكتبة فيديوهات">
+  <div class="yt-gallery__head"><span class="yt-gallery__eyebrow">فيديوهات</span><span class="yt-gallery__count">${items.length} مقطع</span></div>
+  <div class="yt-gallery__grid">${cards}</div>
+</section>`;
+    }
+    s = s.slice(0, start) + replacement + s.slice(regionEnd);
+  }
+  return s;
+}
+
+// Drop any leftover plugin wrappers, keeping converted figures/players.
+function cleanupEpytMarkup(html) {
+  let s = String(html || '');
+  const re = /<div\b[^>]*class="[^"]*epyt-[^"]*"[^>]*>/i;
+  let guard = 0;
+  while (guard++ < 300) {
+    const m = re.exec(s);
+    if (!m) break;
+    const end = balancedDivEnd(s, m.index);
+    if (end === -1) break;
+    const block = s.slice(m.index, end);
+    const kept = [];
+    for (const fig of block.matchAll(/<figure\b[^>]*class="[^"]*video-embed[^"]*"[\s\S]*?<\/figure>/gi)) kept.push(fig[0]);
+    for (const sec of block.matchAll(/<section\b[^>]*class="[^"]*tvq-player[^"]*"[\s\S]*?<\/section>/gi)) kept.push(sec[0]);
+    s = s.slice(0, m.index) + kept.join('\n') + s.slice(end);
+  }
+  s = s.replace(/<img\b[^>]*epyt[^>]*>/gi, '');
+  return s;
+}
+
 function renderMediaEmbeds(html, opts = {}) {
   const pageTitle = String(opts.title || '');
   const chunks = String(html || '').split(/(<figure\b[^>]*class="[^"]*video-embed[^"]*"[\s\S]*?<\/figure>)/i);
@@ -746,7 +845,7 @@ function renderMediaEmbeds(html, opts = {}) {
   return chunks.map(chunk => {
     // Enhanced posts already contain a finished, responsive video figure.
     if (/^<figure\b[^>]*video-embed/i.test(chunk)) return chunk;
-    let out = chunk;
+    let out = convertEpytGalleries(chunk);
 
     out = out.replace(/<iframe\b[^>]*\bsrc\s*=\s*["']([^"']*tvquran\.com[^"']*)["'][^>]*>[\s\S]*?<\/iframe>|<iframe\b[^>]*\bsrc\s*=\s*["']([^"']*tvquran\.com[^"']*)["'][^>]*\/>/gi,
       (tag, srcA, srcB) => {
@@ -756,6 +855,7 @@ function renderMediaEmbeds(html, opts = {}) {
 
     out = out.replace(/<iframe\b[^>]*\bsrc\s*=\s*["']([^"']*(?:youtube\.com|youtu\.be)[^"']*)["'][^>]*>[\s\S]*?<\/iframe>|<iframe\b[^>]*\bsrc\s*=\s*["']([^"']*(?:youtube\.com|youtu\.be)[^"']*)["'][^>]*\/>/gi,
       (tag, srcA, srcB) => {
+        if (/data-yt-gallery/i.test(tag)) return tag;
         seq += 1;
         return renderYoutubeEmbed(srcA || srcB, pageTitle, seq);
       });
@@ -786,6 +886,10 @@ function renderMediaEmbeds(html, opts = {}) {
         return renderYoutubeEmbed(`https://www.youtube.com/embed/${id}`, pageTitle, seq);
       });
 
+    out = cleanupEpytMarkup(out);
+    // Any remaining third-party iframe (archive.org, SoundCloud, Google Docs...)
+    // gets a responsive 16:9 wrapper so it never overflows on mobile.
+    out = out.replace(/<iframe\b(?![^>]*data-emb)[^>]*>[\s\S]*?<\/iframe>/gi, (tag) => `<div class="embed-responsive">${tag}</div>`);
     return out;
   }).join('');
 }
@@ -903,16 +1007,18 @@ function findTvquranSubstitute(entry, key, pageTitle) {
 }
 
 function videoFigure({ type, shape, src, title, summary, controlId }) {
-  return `<figure class="video-embed video-embed--${esc(type)}">
-  <figcaption class="video-caption"><strong>${esc(title)}</strong>${summary ? `<span>${esc(summary)}</span>` : ''}</figcaption>
+  const isVideo = type !== 'tv';
+  const controls = isVideo ? `
   <input class="video-size-input" type="radio" name="${esc(controlId)}" id="${esc(controlId)}-large" value="large" checked>
   <label class="video-size-label" for="${esc(controlId)}-large">كبير</label>
   <input class="video-size-input" type="radio" name="${esc(controlId)}" id="${esc(controlId)}-medium" value="medium">
   <label class="video-size-label" for="${esc(controlId)}-medium">متوسط</label>
   <input class="video-size-input" type="radio" name="${esc(controlId)}" id="${esc(controlId)}-full" value="full">
-  <label class="video-size-label" for="${esc(controlId)}-full">كامل الشاشة</label>
+  <label class="video-size-label" for="${esc(controlId)}-full">كامل الشاشة</label>` : '';
+  return `<figure class="video-embed video-embed--${esc(type)}">
+  <figcaption class="video-caption"><strong>${esc(title)}</strong>${summary ? `<span>${esc(summary)}</span>` : ''}</figcaption>${controls}
   <div class="video-frame video-frame--${esc(type)}" data-shape="${esc(shape)}">
-    <iframe src="${esc(src)}" title="${esc(title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe src="${esc(src)}" title="${esc(title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen data-emb="1"></iframe>
   </div>
 </figure>`;
 }
