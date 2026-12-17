@@ -6213,18 +6213,18 @@
     "from": "/about-us/",
     "to": "/",
     "status": 301,
-    "type": "legacy"
+    "type": "path"
   },
   {
     "from": "/contact-us/",
     "to": "/",
     "status": 301,
-    "type": "legacy"
+    "type": "path"
   },
   {
     "from": "/404/",
     "to": "/",
     "status": 301,
-    "type": "legacy"
+    "type": "path"
   }
 ]
