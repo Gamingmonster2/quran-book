@@ -194,20 +194,33 @@
 
     const surah = root.getAttribute('data-surah') || '1';
   if (reciter && audio) {
-    const stored = localStorage.getItem('qb-q-reciter');
-    if (stored && [...reciter.options].some(o => o.value === stored)) reciter.value = stored;
+    const optionFor = (val) => [...reciter.options].find(o => o.value === val);
+    const srcForOption = (opt) => {
+      if (!opt) return '';
+      const ds = opt.getAttribute('data-src');
+      if (ds) return ds;
+      return `https://cdn.islamic.network/quran/audio-surah/128/${encodeURIComponent(opt.value)}/${encodeURIComponent(surah)}.mp3`;
+    };
+    const ensureValid = () => {
+      if (!optionFor(reciter.value) && reciter.options.length) reciter.value = reciter.options[0].value;
+    };
 
-    const srcFor = () => `https://cdn.islamic.network/quran/audio-surah/128/${encodeURIComponent(reciter.value)}/${encodeURIComponent(surah)}.mp3`;
+    const stored = localStorage.getItem('qb-q-reciter');
+    if (stored && optionFor(stored)) reciter.value = stored;
+    ensureValid();
+
     const setSrc = (autoplay) => {
       const wasPlaying = autoplay || !audio.paused;
+      const src = srcForOption(optionFor(reciter.value));
+      if (!src) return;
       audio.pause();
-      audio.src = srcFor();
+      audio.src = src;
       audio.load();
       localStorage.setItem('qb-q-reciter', reciter.value);
       if (wasPlaying) audio.play().catch(()=>{});
     };
 
-    audio.src = srcFor();
+    setSrc(false);
     reciter.addEventListener('change', () => setSrc(false));
   }
 })();

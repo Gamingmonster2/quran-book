@@ -1,0 +1,90 @@
+{
+  "base": [
+    {
+      "id": "ar.alafasy",
+      "name": "مشاري راشد العفاسي",
+      "src": "https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/{n}.mp3"
+    },
+    {
+      "id": "ar.abdulbasitmurattal",
+      "name": "عبدالباسط عبدالصمد (مرتل)",
+      "src": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulbasitmurattal/{n}.mp3"
+    },
+    {
+      "id": "ar.abdulbasitmujawwad",
+      "name": "عبدالباسط عبدالصمد (مجوّد)",
+      "src": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdulbasitmujawwad/{n}.mp3"
+    },
+    {
+      "id": "ar.abdullahbasfar",
+      "name": "عبدالله بصفر",
+      "src": "https://cdn.islamic.network/quran/audio-surah/128/ar.abdullahbasfar/{n}.mp3"
+    }
+  ],
+  "groups": [
+    {
+      "key": "g1",
+      "label": "مجموعة 1",
+      "titleSuffix": "بصوت أشهر القراء (المجموعة الأولى)",
+      "reciters": [
+        {
+          "id": "mp3quran.afs",
+          "name": "مشاري راشد العفاسي",
+          "src": "https://server8.mp3quran.net/afs/{nnn}.mp3"
+        },
+        {
+          "id": "mp3quran.basit",
+          "name": "عبدالباسط عبدالصمد",
+          "src": "https://server7.mp3quran.net/basit/{nnn}.mp3"
+        },
+        {
+          "id": "mp3quran.husr",
+          "name": "محمود خليل الحصري",
+          "src": "https://server13.mp3quran.net/husr/{nnn}.mp3"
+        },
+        {
+          "id": "mp3quran.minsh",
+          "name": "محمد صديق المنشاوي",
+          "src": "https://server10.mp3quran.net/minsh/{nnn}.mp3"
+        },
+        {
+          "id": "mp3quran.maher",
+          "name": "ماهر المعيقلي",
+          "src": "https://server12.mp3quran.net/maher/{nnn}.mp3"
+        }
+      ]
+    },
+    {
+      "key": "g2",
+      "label": "مجموعة 2",
+      "titleSuffix": "بصوت أشهر القراء (المجموعة الثانية)",
+      "reciters": [
+        {
+          "id": "mp3quran.sds",
+          "name": "عبدالرحمن السديس",
+          "src": "https://server11.mp3quran.net/sds/{nnn}.mp3"
+        },
+        {
+          "id": "mp3quran.shatri",
+          "name": "أبو بكر الشاطري",
+          "src": "https://server11.mp3quran.net/shatri/{nnn}.mp3"
+        },
+        {
+          "id": "mp3quran.ajm",
+          "name": "أحمد بن علي العجمي",
+          "src": "https://server10.mp3quran.net/ajm/{nnn}.mp3"
+        },
+        {
+          "id": "mp3quran.yasser",
+          "name": "ياسر الدوسري",
+          "src": "https://server11.mp3quran.net/yasser/{nnn}.mp3"
+        },
+        {
+          "id": "mp3quran.s_gmd",
+          "name": "سعد الغامدي",
+          "src": "https://server7.mp3quran.net/s_gmd/{nnn}.mp3"
+        }
+      ]
+    }
+  ]
+}

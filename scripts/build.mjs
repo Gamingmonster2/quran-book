@@ -61,6 +61,7 @@ const imagePathLookup = new Map([...imageLookup.values()].filter((x) => x?.path 
 
 const surahIndex = readJsonOptional('quran/index.json');
 const imageManifest = readJsonOptional('quranbook/image-manifest.json') || { surahs: {} };
+const reciterGroups = readJsonOptional('quranbook/reciter-groups.json') || { base: [], groups: [] };
 const surahCache = new Map();
 function getSurah(n){
   const k = String(n).padStart(3,'0');
@@ -153,20 +154,10 @@ function renderSurahArticle(item){
       <div class="q-toolbar__row q-toolbar__row--audio">
         <label class="q-toolbar__label" for="q-reciter-${surahNum}">القارئ</label>
         <select id="q-reciter-${surahNum}" class="q-select" data-q-reciter>
-          <option value="ar.alafasy">مشاري راشد العفاسي</option>
-          <option value="ar.abdulsamad">عبدالباسط عبدالصمد (مرتل)</option>
-          <option value="ar.abdulbasitmujawwad">عبدالباسط عبدالصمد (مجوّد)</option>
-          <option value="ar.husary">محمود خليل الحصري</option>
-          <option value="ar.minshawi">محمد صديق المنشاوي</option>
-          <option value="ar.hudhaify">علي الحذيفي</option>
-          <option value="ar.mahermuaiqly">ماهر المعيقلي</option>
-          <option value="ar.abdurrahmaansudais">عبدالرحمن السديس</option>
-          <option value="ar.shaatree">أبو بكر الشاطري</option>
-          <option value="ar.ahmedajamy">أحمد بن علي العجمي</option>
-          <option value="ar.saoodshuraym">سعود الشريم</option>
-          <option value="ar.hanirifai">هاني الرفاعي</option>
-          <option value="ar.abdullahbasfar">عبدالله بصفر</option>
-          <option value="ar.ibrahimakhbar">إبراهيم الأخضر</option>
+          <option value="ar.alafasy" data-src="https://cdn.islamic.network/quran/audio-surah/128/ar.alafasy/${surahNum}.mp3">مشاري راشد العفاسي</option>
+          <option value="ar.abdulbasitmurattal" data-src="https://cdn.islamic.network/quran/audio-surah/128/ar.abdulbasitmurattal/${surahNum}.mp3">عبدالباسط عبدالصمد (مرتل)</option>
+          <option value="ar.abdulbasitmujawwad" data-src="https://cdn.islamic.network/quran/audio-surah/128/ar.abdulbasitmujawwad/${surahNum}.mp3">عبدالباسط عبدالصمد (مجوّد)</option>
+          <option value="ar.abdullahbasfar" data-src="https://cdn.islamic.network/quran/audio-surah/128/ar.abdullahbasfar/${surahNum}.mp3">عبدالله بصفر</option>
         </select>
       </div>
       <div class="q-player" data-q-player>
