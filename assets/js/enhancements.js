@@ -224,3 +224,33 @@
     reciter.addEventListener('change', () => setSrc(false));
   }
 })();
+
+// TVQuran native audio player (playlist, prev/next, download)
+(() => {
+  const players = document.querySelectorAll('[data-tvq-player]');
+  players.forEach((player) => {
+    const audio = player.querySelector('[data-tvq-audio]');
+    const select = player.querySelector('[data-tvq-select]');
+    const now = player.querySelector('[data-tvq-now]');
+    const dl = player.querySelector('[data-tvq-download]');
+    const prev = player.querySelector('[data-tvq-prev]');
+    const next = player.querySelector('[data-tvq-next]');
+    if (!audio || !select) return;
+    const options = [...select.options];
+    const setIndex = (i, autoplay) => {
+      if (i < 0 || i >= options.length) return;
+      const opt = options[i];
+      select.value = opt.value;
+      audio.src = opt.getAttribute('data-src') || '';
+      if (now) now.textContent = opt.getAttribute('data-title') || opt.textContent.trim();
+      if (dl && opt.getAttribute('data-src')) dl.href = opt.getAttribute('data-src');
+      if (autoplay) audio.play().catch(() => {});
+    };
+    select.addEventListener('change', () => setIndex(select.selectedIndex, true));
+    if (prev) prev.addEventListener('click', () => setIndex(Math.max(0, select.selectedIndex - 1), true));
+    if (next) next.addEventListener('click', () => setIndex(Math.min(options.length - 1, select.selectedIndex + 1), true));
+    audio.addEventListener('ended', () => {
+      if (select.selectedIndex + 1 < options.length) setIndex(select.selectedIndex + 1, true);
+    });
+  });
+})();
