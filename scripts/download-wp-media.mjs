@@ -24,12 +24,20 @@ function walk(dir, out = []) {
 const refs = new Set();
 for (const file of walk(path.join(process.cwd(), 'dist'))) {
   const s = fs.readFileSync(file, 'utf8');
-  for (const m of s.matchAll(/(?:src|href)="([^"]*wp-content\/uploads[^"]*)"/g)) {
-    let u = m[1];
+  const addRef = (raw) => {
+    let u = raw;
     if (u.startsWith('https://quranbook.org')) u = u.slice('https://quranbook.org'.length);
-    if (u.startsWith('http')) continue; // external site
-    if (!u.startsWith('/wp-content/')) continue;
+    if (u.startsWith('http')) return; // external site
+    if (!u.startsWith('/wp-content/')) return;
     refs.add(u.split('?')[0].split('#')[0]);
+  };
+  for (const m of s.matchAll(/(?:src|href)="([^"]*wp-content\/uploads[^"]*)"/g)) addRef(m[1]);
+  // responsive image candidates
+  for (const m of s.matchAll(/srcset="([^"]+)"/g)) {
+    for (const part of m[1].split(',')) {
+      const u = part.trim().split(/\s+/)[0];
+      if (u) addRef(u);
+    }
   }
 }
 
