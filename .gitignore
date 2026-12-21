@@ -25,3 +25,6 @@ scripts/make_clean.*
 scripts/patch_build.mjs
 scripts/verify_mushaf.mjs
 
+
+# local verification artifacts
+qb-check/

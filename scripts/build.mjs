@@ -325,7 +325,8 @@ function generateContentPage(item, kind) {
     : (enh?.description || makeDesc(item));
   const canonical = siteUrl + item.path;
   const ogType = kind === 'post' ? 'article' : 'website';
-  const mushaf = (!isBuilder && !isReciterHub && kind === 'post' && isQuranSurahPost(item)) ? renderSurahArticle(item) : null;
+  const recoveredMedia = !!(enh?.content && /<(iframe|audio)\b/i.test(enh.content));
+  const mushaf = (!isBuilder && !isReciterHub && !recoveredMedia && kind === 'post' && isQuranSurahPost(item)) ? renderSurahArticle(item) : null;
   const contentHtml = isBuilder ? renderAsmaBuilder() : isReciterHub ? renderReciterHub() : (mushaf ? mushaf.contentHtml : cleanContent(enh?.content || item.content || '', { title: (mushaf ? mushaf.displayTitle : displayTitle) }));
   const dateStr = fmtDate(item.date);
   const modifiedDate = enh?.dateModified || item.modified || item.date;
@@ -532,6 +533,7 @@ function commentBody(raw) {
 function articleStrip(enh, publishedDate) {
   return `<div class="article-strip" aria-label="معلومات المقالة">
       <span class="article-strip__brand">✦ ${siteName}</span>
+      ${enh.author ? `<span class="article-strip__author">✍ ${esc(enh.author)}</span><span class="article-strip__sep" aria-hidden="true">•</span>` : ''}
       <span>⏱ وقت القراءة ${esc(enh.readingMinutes || 1)} دقيقة</span>
       <span class="article-strip__sep" aria-hidden="true">•</span>
       <span>نُشر: ${esc(publishedDate)}</span>

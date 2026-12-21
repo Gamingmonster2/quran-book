@@ -23,14 +23,25 @@ function walk(dir, out = []) {
   return out;
 }
 
+function addUrl(set, raw) {
+  let u = String(raw || '').trim();
+  if (!u) return;
+  if (u.startsWith('//')) u = 'https:' + u;
+  try { set.add(new URL(u).pathname.replace(/\/$/, '')); } catch { /* ignore */ }
+}
+
 function collectPaths() {
   const set = new Set();
   for (const file of walk(path.join(process.cwd(), 'dist'))) {
     const s = fs.readFileSync(file, 'utf8');
-    for (const m of s.matchAll(/<iframe[^>]*src="([^"]*tvquran\.com[^"]*)"/g)) {
-      let u = m[1].trim();
-      if (u.startsWith('//')) u = 'https:' + u;
-      try { set.add(new URL(u).pathname.replace(/\/$/, '')); } catch { /* ignore */ }
+    for (const m of s.matchAll(/<iframe[^>]*src="([^"]*tvquran\.com[^"]*)"/g)) addUrl(set, m[1]);
+  }
+  // Also include TVQuran players recovered from the old WordPress site.
+  const recoveredPath = path.join(process.cwd(), 'data', 'quranbook', 'inventory', 'old-post-media.json');
+  if (fs.existsSync(recoveredPath)) {
+    const recovered = JSON.parse(fs.readFileSync(recoveredPath, 'utf8'));
+    for (const post of Object.values(recovered)) {
+      for (const src of post.iframes || []) if (/tvquran\.com/.test(src)) addUrl(set, src);
     }
   }
   return [...set].sort();
