@@ -253,3 +253,11 @@ audio { max-width: 100%; }
 .cform input, .cform textarea { padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(36, 87, 72, .2); background-color: var(--bg-card, #fff); color: var(--ink, #1f2a24); font: inherit; }
 :root[data-theme="dark"] .cform input, :root[data-theme="dark"] .cform textarea { background-color: #1a2e29; border-color: rgba(163, 196, 180, .25); color: #e6efe9; }
 .cform__hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+/* External reader replacement (non-embeddable sources) */
+.ext-reader { margin: 18px 0; padding: 16px 18px; border-radius: 16px; border: 1px dashed rgba(36, 87, 72, .3); background: rgba(246, 243, 234, .55); }
+:root[data-theme="dark"] .ext-reader { background: rgba(30, 48, 42, .5); border-color: rgba(163, 196, 180, .25); }
+.ext-reader__title { margin: 0 0 4px; font-weight: 800; font-size: 1.05rem; }
+.ext-reader__note { margin: 0 0 10px; font-size: 13px; color: var(--muted, #6b7a72); line-height: 1.8; }
+:root[data-theme="dark"] .ext-reader__note { color: #9fb3a9; }
+.ext-reader__actions { display: flex; flex-wrap: wrap; gap: 8px; }

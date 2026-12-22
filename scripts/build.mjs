@@ -986,6 +986,17 @@ function renderMediaEmbeds(html, opts = {}) {
       });
 
     out = cleanupEpytMarkup(out);
+    // qurancomplex.gov.sa forbids embedding (X-Frame-Options: DENY + CSP
+    // frame-ancestors none), so its iframes can never render. Offer direct links.
+    out = out.replace(/<iframe\b[^>]*\bsrc\s*=\s*["']?[^"'\s>]*qurancomplex\.gov\.sa[^"'\s>]*["']?[^>]*>[\s\S]*?<\/iframe>/gi, () => `<div class="ext-reader">
+      <p class="ext-reader__title">قراءة المصحف أون لاين</p>
+      <p class="ext-reader__note">الموقع الخارجي لا يسمح بعرضه داخل صفحات أخرى، لذلك نضع لك روابط مباشرة بدلًا من المشغل المعطّل.</p>
+      <div class="ext-reader__actions">
+        <a class="btn" href="/quran-karim/">اقرأ السور في الموقع</a>
+        <a class="btn btn--ghost" href="https://archive.org/download/quran_hafs_with_bookmark/quran_with_bookmark.pdf" target="_blank" rel="noopener nofollow">تنزيل PDF (حفص)</a>
+        <a class="btn btn--ghost" href="https://qurancomplex.gov.sa/" target="_blank" rel="noopener nofollow">موقع مجمع الملك فهد</a>
+      </div>
+    </div>`);
     // Any remaining third-party iframe (archive.org, SoundCloud, Google Docs...)
     // gets a responsive 16:9 wrapper so it never overflows on mobile.
     out = out.replace(/<iframe\b(?![^>]*data-emb)[^>]*>[\s\S]*?<\/iframe>/gi, (tag) => `<div class="embed-responsive">${tag}</div>`);
