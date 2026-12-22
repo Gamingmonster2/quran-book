@@ -44,15 +44,26 @@ const usedSlugs = new Set();
 const posts = [];
 let id = 94000;
 
-outer:
-for (const num of SHORT) {
+// Spread the target across Juz Amma: every short surah gets one article, and
+// nine evenly spaced surahs get a second one, so no single surah dominates.
+const extras = new Set([0, 4, 8, 12, 16, 20, 24, 28, 32]);
+const reciterUse = new Map();
+const plan = SHORT.map((num, i) => ({ num, count: extras.has(i) ? 2 : 1 }));
+
+for (const { num, count } of plan) {
   const name = names[num - 1];
-  for (const reciter of PREFERRED) {
+  const withTrack = [...reciters.keys()].filter((r) => reciters.get(r).has(name));
+  const ordered = [
+    ...PREFERRED.filter((r) => withTrack.includes(r)),
+    ...withTrack.filter((r) => !PREFERRED.includes(r)),
+  ].sort((a, b) => (reciterUse.get(a) || 0) - (reciterUse.get(b) || 0));
+  for (const reciter of ordered.slice(0, count)) {
     const map = reciters.get(reciter);
     if (!map || !map.has(name)) continue;
     const slug = `/سورة-${slugify(name)}-بصوت-${slugify(reciter)}/`;
     if (usedSlugs.has(slug)) continue;
     usedSlugs.add(slug);
+    reciterUse.set(reciter, (reciterUse.get(reciter) || 0) + 1);
     id += 1;
 
     const surah = getSurah(num);
@@ -81,7 +92,6 @@ for (const num of SHORT) {
       categories: [1041],
       tags: [],
     });
-    if (posts.length >= TARGET) break outer;
   }
 }
 
