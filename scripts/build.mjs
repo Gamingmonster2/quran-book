@@ -20,11 +20,22 @@ const itemPath = (item) => {
 };
 
 const meta = readJson('quranbook/meta.json');
-const generatedSurahPosts = readJsonOptional('quranbook/generated-surah-posts.json') || [];
+const generatedPosts = [
+  ...(readJsonOptional('quranbook/generated-surah-posts.json') || []),
+  ...(readJsonOptional('quranbook/generated-reciters-posts.json') || []),
+  ...(readJsonOptional('quranbook/generated-edition-posts.json') || []),
+];
 const rawPosts = readJson('quranbook/raw/wp/posts.json');
 const postBySlug = new Set(rawPosts.map((p) => String(p.slug || '')));
-const extraSurahPosts = generatedSurahPosts.filter((p) => p && p.status === 'publish' && p.type === 'post' && !postBySlug.has(String(p.slug || '')));
-const posts = [...rawPosts, ...extraSurahPosts]
+const extraPosts = [];
+for (const p of generatedPosts) {
+  if (!p || p.status !== 'publish' || p.type !== 'post') continue;
+  const slug = String(p.slug || '');
+  if (!slug || postBySlug.has(slug)) continue;
+  postBySlug.add(slug);
+  extraPosts.push(p);
+}
+const posts = [...rawPosts, ...extraPosts]
   .filter((p) => p.status === 'publish' && p.type === 'post')
   .map((p) => ({
     ...p,
@@ -588,8 +599,23 @@ function generateBlogIndex() {
     const slice = posts.slice((i-1)*perPage, i*perPage);
     const cards = slice.map(card).join('\n');
     const pagination = paginate(i, total, p => p === 1 ? '/blog/' : `/blog/page/${p}/`);
+    const tools = `
+      <div class="blog-tools" data-blog-tools>
+        <label class="blog-tools__field">ترتيب
+          <select data-blog-sort>
+            <option value="newest">الأحدث أولًا</option>
+            <option value="oldest">الأقدم أولًا</option>
+            <option value="az">الاسم أ → ي</option>
+            <option value="za">الاسم ي → أ</option>
+          </select>
+        </label>
+        <label class="blog-tools__field">تصفية
+          <input type="search" placeholder="اكتب جزءًا من العنوان…" data-blog-filter>
+        </label>
+      </div>`;
     const content = `
       <section class="hero"><h1>المدونة</h1><p>أرشيف المقالات والتلاوات والمحتوى القرآني (${posts.length} مادة).</p></section>
+      ${tools}
       <section class="grid">${cards || '<div class="empty">لا توجد مقالات.</div>'}</section>
       ${pagination}`;
     const pth = i === 1 ? '/blog/' : `/blog/page/${i}/`;
@@ -762,7 +788,7 @@ function card(p) {
   const media = thumb
     ? `<a class="card__thumb" href="${p.path}" tabindex="-1" aria-hidden="true"><img src="${esc(thumb.path)}" alt="" width="${thumb.width || 640}" height="${thumb.height || 360}" loading="lazy" decoding="async"></a>`
     : `<span class="card__thumb card__thumb--fallback" aria-hidden="true"><span>📖</span></span>`;
-  return `<article class="card card--media">${media}<div class="card__body"><h3><a href="${p.path}">${esc(cardTitle)}</a></h3><div class="meta"><span>${fmtDate(p.date)}</span></div><p>${esc(desc)}</p></div></article>`;
+  return `<article class="card card--media" data-date="${esc(String(p.date || '').slice(0, 10))}" data-title="${esc(cardTitle)}">${media}<div class="card__body"><h3><a href="${p.path}">${esc(cardTitle)}</a></h3><div class="meta"><span>${fmtDate(p.date)}</span></div><p>${esc(desc)}</p></div></article>`;
 }
 
 function thumbFor(item) {
@@ -791,11 +817,26 @@ function imageInfoFor(imagePath) {
 
 function paginate(current, total, href) {
   if (total <= 1) return '';
-  let out = '<nav class="pagination" aria-label="ترقيم الصفحات">';
-  for (let i=1;i<=total;i++) {
-    if (i===current) out += `<span class="current">${i}</span>`;
-    else out += `<a href="${href(i)}">${i}</a>`;
+  const items = [];
+  for (let i = 1; i <= total; i++) {
+    if (i === 1 || i === total || (i >= current - 2 && i <= current + 2)) items.push(String(i));
+    else if (items[items.length - 1] !== '…') items.push('…');
   }
+  let out = '<nav class="pagination" aria-label="ترقيم الصفحات">';
+  out += current > 1
+    ? `<a class="pagination__nav" href="${href(current - 1)}" rel="prev">‹ السابق</a>`
+    : '<span class="pagination__nav is-disabled">‹ السابق</span>';
+  out += '<span class="pagination__nums">';
+  for (const item of items) {
+    if (item === '…') out += '<span class="pagination__dots">…</span>';
+    else if (Number(item) === current) out += `<span class="current" aria-current="page">${item}</span>`;
+    else out += `<a href="${href(Number(item))}">${item}</a>`;
+  }
+  out += '</span>';
+  out += current < total
+    ? `<a class="pagination__nav" href="${href(current + 1)}" rel="next">التالي ›</a>`
+    : '<span class="pagination__nav is-disabled">التالي ›</span>';
+  out += `<span class="pagination__info">الصفحة ${current} من ${total}</span>`;
   out += '</nav>';
   return out;
 }

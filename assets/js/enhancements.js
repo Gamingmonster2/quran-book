@@ -340,3 +340,32 @@
   buttons.forEach((b) => b.addEventListener('click', () => apply(b.getAttribute('data-page-lang-btn'))));
   apply(initial);
 })();
+
+// Blog index tools: sort and filter the cards on this page
+(() => {
+  const tools = document.querySelector('[data-blog-tools]');
+  if (!tools) return;
+  const grid = document.querySelector('.grid');
+  const sort = tools.querySelector('[data-blog-sort]');
+  const filter = tools.querySelector('[data-blog-filter]');
+  if (!grid || !sort || !filter) return;
+  const original = [...grid.querySelectorAll('.card')];
+  const apply = () => {
+    const q = String(filter.value || '').trim().toLowerCase();
+    const mode = sort.value;
+    const list = [...original];
+    list.sort((a, b) => {
+      if (mode === 'newest') return String(b.dataset.date || '').localeCompare(String(a.dataset.date || ''));
+      if (mode === 'oldest') return String(a.dataset.date || '').localeCompare(String(b.dataset.date || ''));
+      const at = a.dataset.title || '';
+      const bt = b.dataset.title || '';
+      return mode === 'az' ? at.localeCompare(bt, 'ar') : bt.localeCompare(at, 'ar');
+    });
+    for (const el of list) grid.appendChild(el);
+    for (const el of list) {
+      el.hidden = q ? !(el.dataset.title || '').toLowerCase().includes(q) : false;
+    }
+  };
+  sort.addEventListener('change', apply);
+  filter.addEventListener('input', apply);
+})();

@@ -261,3 +261,11 @@ audio { max-width: 100%; }
 .ext-reader__note { margin: 0 0 10px; font-size: 13px; color: var(--muted, #6b7a72); line-height: 1.8; }
 :root[data-theme="dark"] .ext-reader__note { color: #9fb3a9; }
 .ext-reader__actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Blog index tools */
+.blog-tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin: 0 0 16px; }
+.blog-tools__field { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted, #6b7a72); }
+.blog-tools select, .blog-tools input { padding: 8px 12px; border-radius: 10px; border: 1px solid rgba(36, 87, 72, .2); background-color: var(--bg-card, #fff); color: var(--ink, #1f2a24); font: inherit; font-size: 13px; }
+.blog-tools input { min-width: 220px; }
+:root[data-theme="dark"] .blog-tools select, :root[data-theme="dark"] .blog-tools input { background-color: #1a2e29; border-color: rgba(163, 196, 180, .25); color: #e6efe9; }
+:root[data-theme="dark"] .blog-tools__field { color: #9fb3a9; }
