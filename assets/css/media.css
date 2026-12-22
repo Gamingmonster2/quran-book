@@ -146,3 +146,14 @@ audio { max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   .yt-item__play, .video-size-label { transition: none; }
 }
+
+/* ---------- FAQ block (AEO) ---------- */
+.q-faq { margin: 26px 0 10px; padding: 16px 18px; border-radius: 16px; border: 1px solid rgba(36, 87, 72, .14); background: rgba(246, 243, 234, .5); }
+:root[data-theme="dark"] .q-faq { background: rgba(30, 48, 42, .55); border-color: rgba(163, 196, 180, .16); }
+.q-faq__title { font-size: 1.1rem; margin: 0 0 10px; }
+.q-faq__item { padding: 10px 0; border-top: 1px dashed rgba(36, 87, 72, .15); }
+.q-faq__item:first-of-type { border-top: 0; }
+.q-faq__item h3 { margin: 0 0 4px; font-size: 1rem; }
+.q-faq__item p { margin: 0; color: var(--muted, #6b7a72); }
+:root[data-theme="dark"] .q-faq__item { border-color: rgba(163, 196, 180, .12); }
+:root[data-theme="dark"] .q-faq__item p { color: #9fb3a9; }

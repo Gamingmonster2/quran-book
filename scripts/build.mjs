@@ -191,7 +191,23 @@ function renderSurahArticle(item){
       <p class="q-note">النص القرآني: المصحف العثماني. الترجمة الإنجليزية: Sahih International. مصدر الصوت: Islamic Network CDN (قابل للتبديل بالقارئ).</p>
     </section>`;
   const desc = `سورة ${name} مكتوبة كاملة بالتشكيل من المصحف الشريف مع ترجمة إنجليزية (Sahih International) والاستماع للتلاوة.`;
-  return { displayTitle, contentHtml, desc, surahNum, surahName:name, isMushaf:true, image: featuredIm ? featuredIm.file : '' };
+  const enName = surah.englishNameTranslation || '';
+  const faqItems = [
+    [`كم عدد آيات سورة ${name}؟`, `تحتوي سورة ${name} على ${ayahCount} آية.`],
+    [`هل سورة ${name} مكية أم مدنية؟`, `سورة ${name} ${typeLabel}.`],
+  ];
+  if (enName) faqItems.push([`ما معنى اسم سورة ${name} بالإنجليزية؟`, `يُترجم اسمها إلى الإنجليزية بـ «${enName}».`]);
+  faqItems.push([`كيف أقرأ سورة ${name} كاملة وأستمع إليها؟`, `تجد في هذه الصفحة النص الكامل بالتشكيل، ويمكنك الاستماع للتلاوة من المشغل أعلاه بعد اختيار القارئ، كما يمكنك إظهار الترجمة الإنجليزية أو نسخ النص.`]);
+  const faqHtml = `
+      <section class="q-faq" aria-labelledby="q-faq-title">
+        <h2 id="q-faq-title" class="q-faq__title">أسئلة شائعة عن سورة ${esc(name)}</h2>
+        ${faqItems.map(([q, a]) => `<div class="q-faq__item"><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).join('\n        ')}
+      </section>`;
+  const faqLd = {
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: faqItems.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+  };
+  return { displayTitle, contentHtml: contentHtml + faqHtml, desc, surahNum, surahName:name, isMushaf:true, faqLd, image: featuredIm ? featuredIm.file : '' };
 }
 const reciters = Array.isArray(readJsonOptional('quranbook/inventory/reciters.json')) ? readJsonOptional('quranbook/inventory/reciters.json') : [];
 const tvquranCache = readJsonOptional('quranbook/inventory/tvquran.json') || {};
@@ -291,6 +307,7 @@ generateTagPages();
 generate404();
 generateRobots();
 generateSitemap();
+generateLlmsTxt();
 
 console.log(`Built ${allPages.length} URLs, posts=${posts.length}, pages=${pages.length}`);
 
@@ -459,7 +476,23 @@ function generateContentPage(item, kind) {
   const fullTitle = (item.path === '/' || displayTitle === siteName) ? siteName : `${title} | ${siteName}`;
   const ogImage = (typeof mushaf !== 'undefined' && mushaf && mushaf.image) ? siteUrl + mushaf.image : '';
   if (ogImage) ld.image = ogImage;
-  const html = render({ title: fullTitle, description: desc, canonical, ogType, content: article, jsonLd: ld, ogImage });
+  const structured = [];
+  if (kind === 'post') {
+    structured.push({
+      '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: siteUrl + '/' },
+        { '@type': 'ListItem', position: 2, name: 'المقالات', item: siteUrl + '/blog/' },
+        { '@type': 'ListItem', position: 3, name: displayTitle, item: canonical },
+      ],
+    });
+  }
+  if (typeof mushaf !== 'undefined' && mushaf && mushaf.faqLd) structured.push(mushaf.faqLd);
+  const articleMeta = kind === 'post'
+    ? `<meta property="article:published_time" content="${esc(item.date || '')}">\n  <meta property="article:modified_time" content="${esc(modifiedDate || '')}">\n  <meta property="article:author" content="${esc(siteName)}">`
+    : '';
+  const extraHead = [articleMeta, ...structured.map((o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`)].filter(Boolean).join('\n  ');
+  const html = render({ title: fullTitle, description: desc, canonical, ogType, content: article, jsonLd: ld, ogImage, extraHead });
   writePage(item.path, html);
   allPages.push({ loc: canonical, lastmod: (modifiedDate || '').slice(0,10), image: ogImage || '' });
 }
@@ -646,6 +679,39 @@ function generate404() {
 
 function generateRobots() {
   fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`, 'utf8');
+}
+
+function generateLlmsTxt() {
+  const surahPath = new Map();
+  const surahScore = new Map();
+  for (const p of posts) {
+    const n = detectSurahNumber(p);
+    if (!n) continue;
+    const t = String(p.title || '');
+    const score = (t.includes('مكتوبة') && t.includes('كاملة')) ? 3 : t.includes('مكتوبة') ? 2 : 1;
+    if (score > (surahScore.get(n) || 0)) { surahScore.set(n, score); surahPath.set(n, p.path); }
+  }
+  const surahLines = SURAH_NAMES.map((n, i) => `- [سورة ${n}](${siteUrl}${surahPath.get(i + 1) || '/quran-karim/'})`).join('\n');
+  const txt = `# ${siteName}
+
+> منصة قرآنية متكاملة للقراءة والاستماع إلى القرآن الكريم: المصحف الشريف مكتوبًا بالخط العثماني، مع ترجمة إنجليزية (Sahih International)، وتلاوات صوتية لعدد من القراء، ومقالات منوعة في علوم القرآن.
+
+## الصفحات الأساسية
+- [الرئيسية](${siteUrl}/)
+- [المصحف الشريف](${siteUrl}/quran-karim/)
+- [المدونة](${siteUrl}/blog/)
+- [من نحن](${siteUrl}/about/)
+- [تواصل معنا](${siteUrl}/contact/)
+
+## السور
+${surahLines}
+
+## ملاحظات
+- النص القرآني من المصحف العثماني، والترجمة الإنجليزية Sahih International.
+- لكل سورة صفحة مستقلة فيها النص الكامل وعدد الآيات ونوع السورة (مكية/مدنية) وأسئلة شائعة مجابة.
+- المحتوى باللغة العربية أساسًا مع ترجمة إنجليزية للنص القرآني.
+`;
+  fs.writeFileSync(path.join(dist, 'llms.txt'), txt, 'utf8');
 }
 
 function generateSitemap() {
