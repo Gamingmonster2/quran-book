@@ -7,16 +7,26 @@ const dist = path.join(root, 'dist');
 const template = fs.readFileSync(path.join(root, 'src', 'template.html'), 'utf8');
 
 const itemPath = (item) => {
-  try {
-    const u = new URL(item.link || '');
-    let p = u.pathname || '/';
-    try { p = decodeURI(p); } catch {}
-    p = p.replace(/\/+$/, '') || '/';
-    if (p !== '/' && !p.endsWith('/')) return p + '/';
-    return p;
-  } catch {
-    return '/' + (item.slug || '') + '/';
+  const link = String(item.link || '').trim();
+  if (link) {
+    try {
+      const u = new URL(link);
+      let p = u.pathname || '/';
+      try { p = decodeURI(p); } catch {}
+      p = p.replace(/\/+$/, '') || '/';
+      if (p !== '/' && !p.endsWith('/')) return p + '/';
+      return p;
+    } catch {}
   }
+  // Fallback: slug may already be a path ("/foo/") or a bare slug ("foo").
+  let p = String(item.slug || '').trim();
+  try { p = decodeURI(p); } catch {}
+  if (!p) return '/';
+  if (!p.startsWith('/')) p = '/' + p;
+  p = p.replace(/\/+/g, '/');
+  p = p.replace(/\/+$/, '') || '/';
+  if (p !== '/' && !p.endsWith('/')) p += '/';
+  return p;
 };
 
 const meta = readJson('quranbook/meta.json');

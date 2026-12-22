@@ -1,7 +1,6 @@
 // Generate short listening articles: a Juz-Amna surah recited by a selected
 // reciter, using TVQuran track data. Output:
 //   data/quranbook/generated-reciter-surah-posts.json
-//
 // Usage: node scripts/generate-reciter-surah-posts.mjs [count]
 
 import fs from 'node:fs';
@@ -50,6 +49,7 @@ const extras = new Set([0, 4, 8, 12, 16, 20, 24, 28, 32]);
 const reciterUse = new Map();
 const plan = SHORT.map((num, i) => ({ num, count: extras.has(i) ? 2 : 1 }));
 
+outer:
 for (const { num, count } of plan) {
   const name = names[num - 1];
   const withTrack = [...reciters.keys()].filter((r) => reciters.get(r).has(name));
@@ -92,6 +92,7 @@ for (const { num, count } of plan) {
       categories: [1041],
       tags: [],
     });
+    if (posts.length >= TARGET) break outer;
   }
 }
 
