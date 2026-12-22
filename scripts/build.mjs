@@ -988,13 +988,13 @@ function renderMediaEmbeds(html, opts = {}) {
     out = cleanupEpytMarkup(out);
     // qurancomplex.gov.sa forbids embedding (X-Frame-Options: DENY + CSP
     // frame-ancestors none), so its iframes can never render. Offer direct links.
-    out = out.replace(/<iframe\b[^>]*\bsrc\s*=\s*["']?[^"'\s>]*qurancomplex\.gov\.sa[^"'\s>]*["']?[^>]*>[\s\S]*?<\/iframe>/gi, () => `<div class="ext-reader">
+    out = out.replace(/<iframe\b[^>]*\bsrc\s*=\s*["']?[^"'\s>]*qurancomplex\.(?:gov\.sa|ly)[^"'\s>]*["']?[^>]*>[\s\S]*?<\/iframe>/gi, () => `<div class="ext-reader">
       <p class="ext-reader__title">قراءة المصحف أون لاين</p>
       <p class="ext-reader__note">الموقع الخارجي لا يسمح بعرضه داخل صفحات أخرى، لذلك نضع لك روابط مباشرة بدلًا من المشغل المعطّل.</p>
       <div class="ext-reader__actions">
         <a class="btn" href="/quran-karim/">اقرأ السور في الموقع</a>
         <a class="btn btn--ghost" href="https://archive.org/download/quran_hafs_with_bookmark/quran_with_bookmark.pdf" target="_blank" rel="noopener nofollow">تنزيل PDF (حفص)</a>
-        <a class="btn btn--ghost" href="https://qurancomplex.gov.sa/" target="_blank" rel="noopener nofollow">موقع مجمع الملك فهد</a>
+        <a class="btn btn--ghost" href="https://www.qurancomplex.ly/" target="_blank" rel="noopener nofollow">موقع مجمع القرآن</a>
       </div>
     </div>`);
     // Any remaining third-party iframe (archive.org, SoundCloud, Google Docs...)
@@ -1146,8 +1146,21 @@ function normalizeEmbedUrl(raw) {
   try { return new URL(value).href; } catch { return ''; }
 }
 
+function quranComplexTarget(raw) {
+  const u = String(raw || '').toLowerCase();
+  if (/warsh/.test(u)) return 'https://warsh.qurancomplex.ly/';
+  if (/qaloon/.test(u)) return 'https://qaloon.qurancomplex.ly/';
+  if (/shouba|shubah/.test(u)) return 'https://shubah.qurancomplex.ly/';
+  if (/sousi|susi/.test(u)) return 'https://susi.qurancomplex.ly/';
+  if (/douri/.test(u)) return 'https://douri.qurancomplex.ly/';
+  if (/isdarat|\.pdf|archive|braille/.test(u)) return 'https://archive.qurancomplex.ly/mushaf-pdf/';
+  if (/audio|huthify|muaiqly|ayyoub|muhanna|akhdar|quran-hafs/.test(u)) return 'https://hafs.qurancomplex.ly/';
+  return 'https://www.qurancomplex.ly/';
+}
+
 function renderEmbeddedWidgets(html) {
   let s = String(html || '');
+  s = s.replace(/https?:\/\/(?:www\.)?qurancomplex\.gov\.sa[^"'\s)<]*/gi, (u) => quranComplexTarget(u));
   s = replaceAsmaWidgets(s);
   s = renderQuranShortcodes(s);
   s = renderReciterWidgets(s);
