@@ -308,6 +308,7 @@ generate404();
 generateRobots();
 generateSitemap();
 generateLlmsTxt();
+generateLibraryIndex();
 
 console.log(`Built ${allPages.length} URLs, posts=${posts.length}, pages=${pages.length}`);
 
@@ -335,16 +336,21 @@ function generateContentPage(item, kind) {
   const enh = kind === 'post' ? (enhancements[String(item.id)] || null) : null;
   const isBuilder = kind === 'page' && (String(item.id) === '7416' || item.path === '/أسماء-الله-الحسنى-api/');
   const isReciterHub = kind === 'page' && (String(item.id) === '7342' || item.path === '/الأصوات-القرآنية/');
-  const displayTitle = isBuilder ? 'منشئ ودجت أسماء الله الحسنى' : (enh?.title || item.title || siteName);
+  const isLibrary = kind === 'page' && (String(item.id) === '7539' || item.path === '/the-quranic-library/');
+  const customPage = kind === 'page' ? customPagesFor(item.path) : null;
+  const displayTitle = isBuilder ? 'منشئ ودجت أسماء الله الحسنى' : isLibrary ? 'المكتبة القرآنية' : customPage ? customPage.title : (enh?.title || item.title || siteName);
   const title = esc(displayTitle);
   const desc = isBuilder
     ? 'أنشئ ودجت أسماء الله الحسنى وخصص اللون والخط وطريقة العرض، مع معاينة حية وكود تضمين جاهز.'
+    : isLibrary
+    ? 'المكتبة القرآنية في Quran Book: ابحث فورًا في السور والمقالات والتفسير والترجمات وملفات PDF مع تصفية حسب النوع واللغة.'
+    : customPage ? customPage.desc
     : (enh?.description || makeDesc(item));
   const canonical = siteUrl + item.path;
   const ogType = kind === 'post' ? 'article' : 'website';
   const recoveredMedia = !!(enh?.content && /<(iframe|audio)\b/i.test(enh.content));
   const mushaf = (!isBuilder && !isReciterHub && !recoveredMedia && kind === 'post' && isQuranSurahPost(item)) ? renderSurahArticle(item) : null;
-  const contentHtml = isBuilder ? renderAsmaBuilder() : isReciterHub ? renderReciterHub() : (mushaf ? mushaf.contentHtml : cleanContent(enh?.content || item.content || '', { title: (mushaf ? mushaf.displayTitle : displayTitle) }));
+  const contentHtml = isBuilder ? renderAsmaBuilder() : isReciterHub ? renderReciterHub() : isLibrary ? renderQuranicLibrary() : customPage ? customPage.html : (mushaf ? mushaf.contentHtml : cleanContent(enh?.content || item.content || '', { title: (mushaf ? mushaf.displayTitle : displayTitle) }));
   const dateStr = fmtDate(item.date);
   const modifiedDate = enh?.dateModified || item.modified || item.date;
   const cats = (item.categories || []).map(c => { const rc = resolveCategory(c); return `<a href="/category/${catSlug(rc)}/">${esc(rc.name)}</a>`; }).join('، ');
@@ -488,6 +494,7 @@ function generateContentPage(item, kind) {
     });
   }
   if (typeof mushaf !== 'undefined' && mushaf && mushaf.faqLd) structured.push(mushaf.faqLd);
+  if (customPage && customPage.faqLd) structured.push(customPage.faqLd);
   const articleMeta = kind === 'post'
     ? `<meta property="article:published_time" content="${esc(item.date || '')}">\n  <meta property="article:modified_time" content="${esc(modifiedDate || '')}">\n  <meta property="article:author" content="${esc(siteName)}">`
     : '';
@@ -679,6 +686,30 @@ function generate404() {
 
 function generateRobots() {
   fs.writeFileSync(path.join(dist, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`, 'utf8');
+}
+
+function generateLibraryIndex() {
+  const items = [];
+  const langOf = (t) => /[\u0600-\u06FF]/.test(String(t || '')) ? 'ar' : 'en';
+  const excerptOf = (p) => String(makeDesc(p) || '').replace(/\s+/g, ' ').slice(0, 130);
+  for (const p of posts) {
+    const title = p.title || '';
+    const surahNum = detectSurahNumber(p);
+    let type = 'article';
+    if (surahNum) type = 'surah';
+    else if (/pdf|بي دي اف/i.test(title) || /\.pdf/i.test(String(p.content || ''))) type = 'pdf';
+    else if (/تفسير/.test(title)) type = 'tafsir';
+    else if (/ترجم|translation|english|urdu|french|indonesian/i.test(title)) type = 'translation';
+    items.push({ title, url: p.path, type, lang: langOf(title), date: String(p.date || '').slice(0, 10), excerpt: excerptOf(p) });
+  }
+  for (const p of pages) {
+    if (p.path === '/the-quranic-library/') continue;
+    items.push({ title: p.title || '', url: p.path, type: 'page', lang: langOf(p.title), date: String(p.date || '').slice(0, 10), excerpt: excerptOf(p) });
+  }
+  items.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  const out = path.join(dist, 'assets', 'data');
+  fs.mkdirSync(out, { recursive: true });
+  fs.writeFileSync(path.join(out, 'library-index.json'), JSON.stringify(items), 'utf8');
 }
 
 function generateLlmsTxt() {
@@ -1337,6 +1368,35 @@ function renderAsmaBuilder() {
   </section>`;
 }
 
+function renderQuranicLibrary() {
+  return `<section class="lib" data-library>
+  <p class="lib__intro">ابحث في مكتبتنا القرآنية: السور الكاملة، المقالات والتفسير، الترجمات، وملفات PDF. كل النتائج من محتوى الموقع نفسه، والبحث يعمل فورًا في متصفحك.</p>
+  <div class="lib__controls">
+    <input class="lib__search" type="search" placeholder="ابحث عن سورة، تفسير، ترجمة، PDF…" aria-label="بحث في المكتبة" data-lib-search>
+    <div class="lib__chips" role="group" aria-label="تصفية حسب النوع">
+      <button type="button" class="lib-chip is-active" data-lib-type="all">الكل</button>
+      <button type="button" class="lib-chip" data-lib-type="surah">السور</button>
+      <button type="button" class="lib-chip" data-lib-type="article">المقالات</button>
+      <button type="button" class="lib-chip" data-lib-type="tafsir">التفسير</button>
+      <button type="button" class="lib-chip" data-lib-type="translation">الترجمات</button>
+      <button type="button" class="lib-chip" data-lib-type="pdf">ملفات PDF</button>
+      <button type="button" class="lib-chip" data-lib-type="page">الصفحات</button>
+    </div>
+    <label class="lib__lang">اللغة
+      <select data-lib-lang>
+        <option value="all">الكل</option>
+        <option value="ar">العربية</option>
+        <option value="en">English</option>
+      </select>
+    </label>
+  </div>
+  <p class="lib__count" data-lib-count aria-live="polite">جارٍ تحميل الفهرس…</p>
+  <div class="lib__grid" data-lib-results></div>
+  <button type="button" class="btn btn--ghost lib__more" data-lib-more hidden>عرض المزيد</button>
+  <noscript><p>البحث يحتاج JavaScript. يمكنك تصفح <a href="/blog/">المقالات</a> أو <a href="/quran-karim/">صفحات السور</a> مباشرة.</p></noscript>
+</section>`;
+}
+
 function renderReciterHub() {
   if (!reciters.length) return '<p class="empty">قائمة القراء غير متاحة حالياً.</p>';
   const cards = reciters.map(r => {
@@ -1539,6 +1599,33 @@ function copyDir(src, dest) {
   }
 }
 function readJson(name) { return JSON.parse(fs.readFileSync(path.join(dataDir, name), 'utf8')); }
+function readTextOptional(name) {
+  try { return fs.readFileSync(path.join(dataDir, name), 'utf8'); } catch { return ''; }
+}
+function customPagesFor(pathname) {
+  const customPages = {
+  '/about/': {
+    title: 'من نحن',
+    desc: 'تعرف على فريق موقع Quran Book ورؤيتنا ورسالتنا وقيمنا في تيسير الوصول إلى القرآن الكريم.',
+    html: readTextOptional('quranbook/pages/about.html'),
+  },
+  '/contact/': {
+    title: 'تواصل معنا',
+    desc: 'بيانات التواصل مع فريق Quran Book: البريد الإلكتروني والهاتف والعنوان، مع أسئلة شائعة ونموذج مراسلة.',
+    html: readTextOptional('quranbook/pages/contact.html'),
+    faqLd: {
+      '@context': 'https://schema.org', '@type': 'FAQPage',
+      mainEntity: [
+        { '@type': 'Question', name: 'ما رسالة موقع quranbook.org؟', acceptedAnswer: { '@type': 'Answer', text: 'يهدف موقع quranbook.org إلى تيسير الوصول إلى القرآن الكريم للمسلمين عبر صيغ تعليمية ومصادر متنوعة، بما يعزز التعلم والفهم.' } },
+        { '@type': 'Question', name: 'كيف يجعل quranbook.org القرآن الكريم متاحًا؟', acceptedAnswer: { '@type': 'Answer', text: 'ننشر القرآن الكريم بصيغ رقمية ونسخ PDF، ونقدم مقالات تعليمية وأدوات للقراءة والاستماع تسهّل الوصول للمسلمين.' } },
+        { '@type': 'Question', name: 'لماذا القرآن الكريم مهم للبشرية؟', acceptedAnswer: { '@type': 'Answer', text: 'يهدي القرآن الناس إلى عبادة الله وحده، ويدعوهم إلى الإيمان به وبكتابه، ويرشدهم إلى طريق النجاة والفوز بالجنة.' } },
+      ],
+    },
+  },
+};
+  return customPages[pathname] || null;
+}
+
 function readJsonOptional(name) {
   const file = path.join(dataDir, name);
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};

@@ -254,3 +254,89 @@
     });
   });
 })();
+
+// Quranic Library: instant client-side search over the static index
+(() => {
+  const rootEl = document.querySelector('[data-library]');
+  if (!rootEl) return;
+  const search = rootEl.querySelector('[data-lib-search]');
+  const results = rootEl.querySelector('[data-lib-results]');
+  const count = rootEl.querySelector('[data-lib-count]');
+  const more = rootEl.querySelector('[data-lib-more]');
+  const lang = rootEl.querySelector('[data-lib-lang]');
+  const chips = [...rootEl.querySelectorAll('[data-lib-type]')];
+  const PAGE = 30;
+  const TYPE_LABELS = { surah: 'سورة', article: 'مقالة', tafsir: 'تفسير', translation: 'ترجمة', pdf: 'PDF', page: 'صفحة' };
+  let all = [];
+  let filtered = [];
+  let shown = PAGE;
+  let type = 'all';
+
+  const norm = (v) => String(v || '').toLowerCase()
+    .replace(/[\u064B-\u0652]/g, '')
+    .replace(/[أإآٱ]/g, 'ا')
+    .replace(/ة/g, 'ه')
+    .replace(/ى/g, 'ي');
+  const esc = (v) => String(v || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+  function render() {
+    const slice = filtered.slice(0, shown);
+    results.innerHTML = slice.map((it) => `<a class="lib-card" href="${esc(it.url)}">
+      <span class="lib-card__badge lib-card__badge--${esc(it.type)}">${esc(TYPE_LABELS[it.type] || it.type)}</span>
+      <span class="lib-card__title">${esc(it.title)}</span>
+      ${it.excerpt ? `<span class="lib-card__desc">${esc(it.excerpt)}</span>` : ''}
+      <span class="lib-card__meta"><span>${esc(it.date)}</span><span>${it.lang === 'ar' ? 'العربية' : 'English'}</span></span>
+    </a>`).join('');
+    count.textContent = filtered.length ? `${filtered.length} نتيجة` : 'لا توجد نتائج مطابقة.';
+    more.hidden = shown >= filtered.length;
+  }
+
+  function apply() {
+    const q = norm(search.value).trim();
+    filtered = all.filter((it) =>
+      (type === 'all' || it.type === type) &&
+      (lang.value === 'all' || it.lang === lang.value) &&
+      (!q || norm(it.title + ' ' + it.excerpt).includes(q)));
+    shown = PAGE;
+    render();
+  }
+
+  chips.forEach((chip) => chip.addEventListener('click', () => {
+    type = chip.getAttribute('data-lib-type');
+    chips.forEach((c) => c.classList.toggle('is-active', c === chip));
+    apply();
+  }));
+  search.addEventListener('input', apply);
+  lang.addEventListener('change', apply);
+  more.addEventListener('click', () => { shown += PAGE; render(); });
+
+  fetch('/assets/data/library-index.json')
+    .then((r) => r.json())
+    .then((items) => { all = Array.isArray(items) ? items : []; apply(); })
+    .catch(() => { count.textContent = 'تعذر تحميل فهرس المكتبة.'; });
+})();
+
+// Bilingual switch for about/contact pages
+(() => {
+  const switcher = document.querySelector('[data-page-lang]');
+  if (!switcher) return;
+  const blocks = [...document.querySelectorAll('[data-page-lang-block]')];
+  const buttons = [...switcher.querySelectorAll('[data-page-lang-btn]')];
+  const KEY = 'qb-page-lang';
+  const apply = (lang) => {
+    blocks.forEach((b) => { b.hidden = b.getAttribute('data-page-lang-block') !== lang; });
+    buttons.forEach((b) => {
+      const on = b.getAttribute('data-page-lang-btn') === lang;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', String(on));
+    });
+    try { localStorage.setItem(KEY, lang); } catch (err) {}
+  };
+  let initial = 'ar';
+  try {
+    const saved = localStorage.getItem(KEY);
+    if (saved === 'ar' || saved === 'en') initial = saved;
+  } catch (err) {}
+  buttons.forEach((b) => b.addEventListener('click', () => apply(b.getAttribute('data-page-lang-btn'))));
+  apply(initial);
+})();
