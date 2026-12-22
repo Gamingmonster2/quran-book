@@ -269,3 +269,12 @@ audio { max-width: 100%; }
 .blog-tools input { min-width: 220px; }
 :root[data-theme="dark"] .blog-tools select, :root[data-theme="dark"] .blog-tools input { background-color: #1a2e29; border-color: rgba(163, 196, 180, .25); color: #e6efe9; }
 :root[data-theme="dark"] .blog-tools__field { color: #9fb3a9; }
+
+/* Reciter listening articles */
+.reciter-line { display: flex; align-items: center; gap: 10px; margin: 14px 0 8px; line-height: 1.9; }
+.reciter-avatar { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; flex: none; background: linear-gradient(145deg, #3f8a71, #2d6a57); color: #fff; font-weight: 800; font-size: 18px; box-shadow: 0 4px 12px rgba(45, 106, 87, .25); }
+.reciter-audio { margin: 10px 0 16px; padding: 10px 12px; border-radius: 14px; border: 1px solid rgba(36, 87, 72, .14); background: linear-gradient(180deg, rgba(246, 243, 234, .85), rgba(255, 255, 255, .95)); }
+.reciter-audio audio { width: 100%; }
+:root[data-theme="dark"] .reciter-audio { background: linear-gradient(180deg, rgba(30, 48, 42, .9), rgba(20, 34, 30, .95)); border-color: rgba(163, 196, 180, .16); }
+:root[data-theme="dark"] .reciter-audio audio { color-scheme: dark; }
+:root[data-theme="dark"] .reciter-avatar { background: linear-gradient(145deg, #5da88c, #3f8a71); box-shadow: 0 4px 12px rgba(0, 0, 0, .3); }

@@ -24,6 +24,7 @@ const generatedPosts = [
   ...(readJsonOptional('quranbook/generated-surah-posts.json') || []),
   ...(readJsonOptional('quranbook/generated-reciters-posts.json') || []),
   ...(readJsonOptional('quranbook/generated-edition-posts.json') || []),
+  ...(readJsonOptional('quranbook/generated-reciter-surah-posts.json') || []),
 ];
 const rawPosts = readJson('quranbook/raw/wp/posts.json');
 const postBySlug = new Set(rawPosts.map((p) => String(p.slug || '')));
@@ -359,7 +360,7 @@ function generateContentPage(item, kind) {
     : (enh?.description || makeDesc(item));
   const canonical = siteUrl + item.path;
   const ogType = kind === 'post' ? 'article' : 'website';
-  const recoveredMedia = !!(enh?.content && /<(iframe|audio)\b/i.test(enh.content));
+  const recoveredMedia = !!((enh?.content && /<(iframe|audio)\b/i.test(enh.content)) || /<audio\b[^>]*\bsrc=/i.test(String(item.content || '')));
   const mushaf = (!isBuilder && !isReciterHub && !recoveredMedia && kind === 'post' && isQuranSurahPost(item)) ? renderSurahArticle(item) : null;
   const contentHtml = isBuilder ? renderAsmaBuilder() : isReciterHub ? renderReciterHub() : isLibrary ? renderQuranicLibrary() : customPage ? customPage.html : (mushaf ? mushaf.contentHtml : cleanContent(enh?.content || item.content || '', { title: (mushaf ? mushaf.displayTitle : displayTitle) }));
   const dateStr = fmtDate(item.date);
