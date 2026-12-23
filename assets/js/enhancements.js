@@ -265,6 +265,8 @@
   const more = rootEl.querySelector('[data-lib-more]');
   const lang = rootEl.querySelector('[data-lib-lang]');
   const chips = [...rootEl.querySelectorAll('[data-lib-type]')];
+  const mushafPanel = rootEl.querySelector('[data-lib-mushaf]');
+  const browse = rootEl.querySelector('[data-lib-browse]');
   const PAGE = 30;
   const TYPE_LABELS = { surah: 'سورة', article: 'مقالة', tafsir: 'تفسير', translation: 'ترجمة', pdf: 'PDF', page: 'صفحة' };
   let all = [];
@@ -292,6 +294,13 @@
   }
 
   function apply() {
+    if (type === 'mushaf' && mushafPanel) {
+      mushafPanel.hidden = false;
+      if (browse) browse.hidden = true;
+      return;
+    }
+    if (mushafPanel) mushafPanel.hidden = true;
+    if (browse) browse.hidden = false;
     const q = norm(search.value).trim();
     filtered = all.filter((it) =>
       (type === 'all' || it.type === type) &&
