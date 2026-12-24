@@ -11,7 +11,7 @@
     });
   }
   function applyAccent(accent) {
-    const a = accent || 'green';
+    const a = ['graphite', 'steel', 'charcoal'].includes(accent) ? accent : 'graphite';
     root.setAttribute('data-accent', a);
     document.querySelectorAll('[data-accent]').forEach(btn => {
       btn.setAttribute('aria-pressed', String(btn.getAttribute('data-accent') === a));
@@ -20,8 +20,8 @@
 
   try {
     applyTheme(localStorage.getItem(THEME_KEY) || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
-    applyAccent(localStorage.getItem(ACCENT_KEY) || 'green');
-  } catch (e) { applyTheme('light'); applyAccent('green'); }
+    applyAccent(localStorage.getItem(ACCENT_KEY) || 'graphite');
+  } catch (e) { applyTheme('light'); applyAccent('graphite'); }
 
   document.addEventListener('click', (e) => {
     const themeBtn = e.target.closest('[data-set-theme]');

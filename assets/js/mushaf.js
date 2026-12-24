@@ -45,12 +45,27 @@
 
   function injectTajweedCss(rules) {
     if (document.getElementById('qb-tajweed-css')) return;
+    // Night mode stays strictly black & white: Tajweed rules use a neutral gray lightness ramp
+    // (plus subtle underline for madd) instead of green/blue/orange/red hues.
+    const darkByGroup = {
+      madd: '#f0f0ee',
+      qalqalah: '#dededb',
+      ghunnah: '#d0d0cd',
+      idgham: '#bdbdba',
+      ikhfa: '#b0b0ad',
+      iqlab: '#a4a4a1',
+      silent: '#8e8e8b'
+    };
     const style = document.createElement('style');
     style.id = 'qb-tajweed-css';
-    style.textContent = rules.map(r =>
-      `.tj-${r.id}{color:${r.color}}` +
-      `:root[data-theme="dark"] .tj-${r.id}{color:${r.darkColor}}`
-    ).join('\n');
+    style.textContent = rules.map(r => {
+      const dc = darkByGroup[r.group] || '#c8c8c5';
+      const deco = r.group === 'madd' || r.group === 'qalqalah'
+        ? ';text-decoration:underline;text-decoration-color:rgba(229,229,227,.32);text-underline-offset:.18em'
+        : '';
+      return `.tj-${r.id}{color:${r.color}}` +
+        `:root[data-theme="dark"] .tj-${r.id}{color:${dc}${deco}}`;
+    }).join('\n');
     document.head.appendChild(style);
   }
 
