@@ -5,6 +5,7 @@ const root = process.cwd();
 const dataDir = path.join(root, 'data');
 const dist = path.join(root, 'dist');
 const template = fs.readFileSync(path.join(root, 'src', 'template.html'), 'utf8');
+const mushafTemplate = fs.readFileSync(path.join(root, 'src', 'mushaf.html'), 'utf8');
 
 const itemPath = (item) => {
   const link = String(item.link || '').trim();
@@ -329,9 +330,12 @@ generateCategoryPages();
 generateTagPages();
 generate404();
 generateRobots();
+generateMushafPage();
 generateSitemap();
+generateRss();
 generateLlmsTxt();
 generateLibraryIndex();
+generateQuranSearchIndex();
 
 console.log(`Built ${allPages.length} URLs, posts=${posts.length}, pages=${pages.length}`);
 
@@ -410,10 +414,11 @@ function generateContentPage(item, kind) {
           <div class="home-hero__main">
             <p class="home-hero__eyebrow">✦ منصة قرآنية متكاملة</p>
             <h1>${esc(siteName)}</h1>
-            <p class="home-hero__lead">مكتبة قرآنية ومقالات منتقاة تجمع القراءة والمعرفة في مكان واحد. نبني النسخة الجديدة بهدوء، مع الحفاظ على كل الروابط والمحتوى الأصلي.</p>
+            <p class="home-hero__lead">اقرأ القرآن الكريم مباشرة في متصفحك: مصحف كامل برواية حفص عن عاصم، تجويد ملوّن، تفسير ميسّر، وعشر ترجمات — ثم تصفح المقالات والمكتبة في مكان واحد.</p>
             <div class="home-hero__actions">
-              <a class="btn btn--primary" href="/blog/">تصفح المقالات</a>
+              <a class="btn btn--primary" href="/mushaf/">اقرأ المصحف الآن</a>
               <a class="btn btn--ghost" href="/the-quranic-library/">المكتبة القرآنية</a>
+              <a class="btn btn--ghost" href="/blog/">تصفح المقالات</a>
             </div>
           </div>
           <aside class="home-hero__aside" aria-label="آية">
@@ -422,14 +427,23 @@ function generateContentPage(item, kind) {
         </div>
       </section>
 
+      <section class="home-reader home-reader--promo" aria-labelledby="home-reader-title">
+        <p class="section-kicker">المصحف الشريف</p>
+        <h2 id="home-reader-title" class="home-reader__verse">﴿ ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ ﴾</h2>
+        <p class="home-reader__lead">مصحف كامل برواية حفص عن عاصم في 604 صفحات، بتجويد ملوّن وتفسير وعشر ترجمات وعشرين قارئًا — مع أدوات حفظ هادئة داخل تجربة قراءة مستقلة.</p>
+        <div class="home-reader__actions">
+          <a class="btn btn--primary" href="/mushaf/">افتح المصحف</a>
+        </div>
+        <p class="home-reader__hint">صفحة قراءة مستقلة — تفتح المصحف مباشرة دون عناصر زائدة.</p>
+      </section>
+
       <section class="stats-strip" aria-label="إحصاءات">
         <div class="stat-card"><span class="stat-card__num">${posts.length}</span><span class="stat-card__label">مقال ومنشور</span></div>
         <div class="stat-card"><span class="stat-card__num">${categories.length || ''}</span><span class="stat-card__label">تصنيف</span></div>
         <div class="stat-card"><span class="stat-card__num">${(tags||[]).length || ''}</span><span class="stat-card__label">وسم</span></div>
-        <div class="stat-card"><span class="stat-card__num">v2</span><span class="stat-card__label">نسخة قيد التطوير</span></div>
+        <div class="stat-card"><span class="stat-card__num">114</span><span class="stat-card__label">سورة</span></div>
       </section>
 
-      <div class="section-head">
       <div class="section-head">
         <div>
           <p class="section-kicker">محتوى مختار</p>
@@ -440,7 +454,6 @@ function generateContentPage(item, kind) {
       </div>
       <section class="grid">${latest || '<div class="empty">لا يوجد محتوى حالياً.</div>'}</section>
 
-      <div class="section-head">
       <div class="section-head">
         <div>
           <p class="section-kicker">التصنيفات</p>
@@ -469,7 +482,7 @@ function generateContentPage(item, kind) {
           <div>
             <p class="hero__eyebrow">عن المنصة</p>
             <h2>نبني منصة قرآنية أوضح وأنفع</h2>
-            <p>Quran Book منصة تجمع المقالات والمكتبة والموارد القرآنية في مكان واحد منظم. هذه نسخة قيد التطوير (v2) مع الحفاظ على الروابط الأصلية.</p>
+            <p>Quran Book منصة تجمع المقالات والمكتبة والموارد القرآنية في مكان واحد منظم، مع الحفاظ على الروابط الأصلية.</p>
           </div>
           <a class="btn btn--ghost" href="/about/">عن المنصة ←</a>
         </div>
@@ -749,6 +762,26 @@ function generateLibraryIndex() {
   fs.writeFileSync(path.join(out, 'library-index.json'), JSON.stringify(items), 'utf8');
 }
 
+// Full-text Quran search index: one row per ayah → [globalAyah, surah, ayah, uthmani, en.sahih]
+// Served from /assets/data/mushaf/search.json and loaded lazily by the reader's search box.
+function generateQuranSearchIndex() {
+  const rows = [];
+  for (let n = 1; n <= 114; n++) {
+    const u = JSON.parse(fs.readFileSync(path.join(dataDir, 'upstream-quran', 'uthmani', `${n}.json`), 'utf8'));
+    const s = JSON.parse(fs.readFileSync(path.join(dataDir, 'upstream-quran', 'surahs', `${n}.json`), 'utf8'));
+    for (let i = 0; i < u.ayahs.length; i++) {
+      const ar = String(u.ayahs[i] || '').replace(/^\uFEFF/, '');
+      const en = String(s.ayahs[i]?.[7] || '').replace(/^\uFEFF/, '');
+      rows.push([s.ayahs[i]?.[0] ?? 0, n, i + 1, ar, en]);
+    }
+  }
+  const out = path.join(dist, 'assets', 'data', 'mushaf');
+  fs.mkdirSync(out, { recursive: true });
+  const file = path.join(out, 'search.json');
+  fs.writeFileSync(file, JSON.stringify(rows), 'utf8');
+  console.log(`Search index: ${rows.length} ayahs -> ${path.relative(root, file)} (${(fs.statSync(file).size / 1048576).toFixed(2)} MB)`);
+}
+
 function generateLlmsTxt() {
   const surahPath = new Map();
   const surahScore = new Map();
@@ -766,7 +799,8 @@ function generateLlmsTxt() {
 
 ## الصفحات الأساسية
 - [الرئيسية](${siteUrl}/)
-- [المصحف الشريف](${siteUrl}/quran-karim/)
+- [المصحف الشريف — قارئ الويب](${siteUrl}/mushaf/)
+- [المصحف الشريف — صفحات السور](${siteUrl}/quran-karim/)
 - [المدونة](${siteUrl}/blog/)
 - [من نحن](${siteUrl}/about/)
 - [تواصل معنا](${siteUrl}/contact/)
@@ -789,6 +823,22 @@ function generateSitemap() {
   }).join('\n');
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls}\n</urlset>\n`;
   fs.writeFileSync(path.join(dist, 'sitemap.xml'), xml, 'utf8');
+}
+
+// RSS 2.0 feed for the blog (50 newest posts)
+function generateRss() {
+  const desc = (s) => esc(String(s || '').replace(/\s+/g, ' ').trim());
+  const items = posts.slice(0, 50).map(p => {
+    const link = siteUrl + encodeURI(p.path || '/');
+    let pub = '';
+    if (p.date) {
+      const d = new Date(String(p.date).slice(0, 10));
+      if (!Number.isNaN(d.getTime())) pub = `\n      <pubDate>${d.toUTCString()}</pubDate>`;
+    }
+    return `    <item>\n      <title>${desc(p.title)}</title>\n      <link>${esc(link)}</link>\n      <guid isPermaLink="true">${esc(link)}</guid>${pub}\n      <description>${desc(makeDesc(p))}</description>\n    </item>`;
+  }).join('\n');
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n  <channel>\n    <title>${desc(siteName)}</title>\n    <link>${siteUrl}/</link>\n    <description>منصة قرآنية: المصحف الشريف، التلاوات الصوتية، التفسير والترجمات، ومقالات علوم القرآن.</description>\n    <language>ar</language>\n    <atom:link href="${siteUrl}/rss.xml" rel="self" type="application/rss+xml"/>\n${items}\n  </channel>\n</rss>\n`;
+  fs.writeFileSync(path.join(dist, 'rss.xml'), xml, 'utf8');
 }
 
 function card(p) {
@@ -1444,70 +1494,294 @@ function renderAsmaBuilder() {
   </section>`;
 }
 
-function renderQuranicLibrary() {
-  // Mushaf reader: simple, mobile-friendly UX for ordinary readers (local preview draft)
-  let hajjSummary = '';
-  try {
-    const m = JSON.parse(fs.readFileSync(path.join(dataDir, 'upstream-quran', 'meta.json'), 'utf8'));
-    hajjSummary = `
-  <section class="lib-hajj mushaf-app" data-mushaf aria-label="المصحف الشريف">
-    <div class="m-topbar">
-      <button type="button" class="m-icon-btn" data-m-drawer-open aria-label="فهرس السور" title="فهرس السور">☰</button>
-      <div class="m-topbar__title" data-m-title>سُورَةُ ٱلْفَاتِحَةِ</div>
-      <div class="m-topbar__actions">
-        <button type="button" class="m-icon-btn" data-m-play-surah aria-label="استماع للسورة" title="استماع للسورة">▶</button>
-        <button type="button" class="m-icon-btn" data-m-settings-toggle aria-label="الإعدادات" title="الإعدادات" aria-expanded="false">⚙</button>
-      </div>
-    </div>
-    <div class="m-settings" data-m-settings hidden>
-      <label class="m-toggle"><input type="checkbox" data-m-tajweed checked><span>التجويد الملوّن</span></label>
-      <label class="m-toggle"><input type="checkbox" data-m-tafsir><span>إظهار التفسير</span></label>
-      <label class="m-toggle"><input type="checkbox" data-m-translation><span>إظهار الترجمة</span></label>
-      <select class="m-settings__select" data-m-translation-lang hidden aria-label="لغة الترجمة"></select>
-      <label class="m-settings__reciter">القارئ <select data-m-reciter></select></label>
-    </div>
-    <div class="m-quick">
-      <button type="button" class="m-quick__btn" data-m-prev>← السابقة</button>
-      <button type="button" class="m-quick__btn" data-m-next>التالية →</button>
-    </div>
-    <div class="m-reader" data-m-body>
-      <div class="m-ayahs" data-m-ayahs></div>
-    </div>
-    <div class="m-backdrop" data-m-backdrop hidden></div>
-    <aside class="m-drawer" data-m-drawer hidden aria-label="فهرس السور">
-      <div class="m-drawer__head">
-        <strong>فهرس السور</strong>
-        <button type="button" class="m-icon-btn" data-m-drawer-close aria-label="إغلاق الفهرس">✕</button>
-      </div>
-      <div class="m-drawer__font">
-        <span>حجم الخط</span>
-        <button type="button" class="m-font-btn" data-m-font-minus aria-label="تصغير الخط">أ−</button>
-        <button type="button" class="m-font-btn" data-m-font-plus aria-label="تكبير الخط">أ+</button>
-      </div>
-      <input type="search" class="m-drawer__search" data-m-search placeholder="ابحث عن سورة…" aria-label="ابحث عن سورة">
-      <div class="m-drawer__jump">
-        <label>صفحة المصحف <input type="number" min="1" max="604" data-m-page-input placeholder="1–604" aria-label="رقم الصفحة"></label>
-        <button type="button" class="m-quick__btn" data-m-page-go>ذهاب</button>
-      </div>
-      <div class="m-drawer__list" data-m-list></div>
-    </aside>
-    <details class="m-tech">
-      <summary>معلومات المصادر والتراخيص</summary>
-      <div class="m-tech__body" data-m-sources></div>
-      <div class="m-tech__body" data-m-tajweed-guide></div>
-    </details>
-    <audio data-m-audio preload="none"></audio>
-  </section>
-  <script src="/assets/js/mushaf.js" defer></script>`;
-  } catch (e) { /* local preview only */ }
+function buildJuzData() {
+  if (buildJuzData._cache) return buildJuzData._cache;
+  const pagesDir = path.join(dataDir, 'upstream-quran', 'pages');
+  const map = new Map();
+  for (let p = 1; p <= 604; p++) {
+    let data;
+    try { data = JSON.parse(fs.readFileSync(path.join(pagesDir, `${p}.json`), 'utf8')); } catch { continue; }
+    for (const row of (data.ayahs || [])) {
+      const j = Number(row[4]);
+      if (!j || map.has(j)) continue;
+      map.set(j, {
+        j, page: p, surah: Number(row[2]), ayah: Number(row[3]),
+        text: String(row[1] || '').replace(/^\uFEFF/, '').slice(0, 64)
+      });
+    }
+  }
+  buildJuzData._cache = [...map.values()].sort((a, b) => a.j - b.j);
+  return buildJuzData._cache;
+}
 
+// Ayah global number -> mushaf page (1..604). Index = global ayah number.
+function buildAyahPageMap() {
+  if (buildAyahPageMap._cache) return buildAyahPageMap._cache;
+  const pagesDir = path.join(dataDir, 'upstream-quran', 'pages');
+  const map = new Array(6237).fill(0);
+  for (let p = 1; p <= 604; p++) {
+    let data;
+    try { data = JSON.parse(fs.readFileSync(path.join(pagesDir, `${p}.json`), 'utf8')); } catch { continue; }
+    for (const row of (data.ayahs || [])) {
+      const g = Number(row[0]);
+      if (g >= 1 && g <= 6236) map[g] = p;
+    }
+  }
+  buildAyahPageMap._cache = map;
+  return map;
+}
+
+// Mushaf reader — standalone Qaloon-style web app at /mushaf/:
+// printed 604-page mushaf layout, slim top bar, index drawer, tap-ayah floating
+// toolbar + bottom sheet, audio player with memorization tools (repeat, range,
+// speed, auto-next, reciter).
+function renderMushafReader() {
+  let readerHtml = '';
+  try {
+    fs.accessSync(path.join(dataDir, 'upstream-quran', 'meta.json'));
+    const juzJson = JSON.stringify(buildJuzData()).replace(/</g, '\\u003c');
+    const pageMapJson = JSON.stringify(buildAyahPageMap()).replace(/</g, '\\u003c');
+    readerHtml = `
+  <div class="m-app" data-mushaf id="mushaf" aria-label="المصحف الشريف">
+    <header class="m-topbar">
+      <button type="button" class="m-icon-btn" data-m-drawer-open aria-label="الفهرس" title="الفهرس" aria-expanded="false">☰</button>
+      <div class="m-topbar__title" data-m-title>المصحف الشريف</div>
+      <div class="m-topbar__actions">
+        <button type="button" class="m-icon-btn" data-m-play-surah aria-label="استماع من بداية الصفحة" title="استماع من بداية الصفحة">▶</button>
+        <button type="button" class="m-icon-btn" data-m-settings-toggle aria-label="المزيد والإعدادات" title="المزيد والإعدادات" aria-expanded="false">⋮</button>
+      </div>
+    </header>
+
+    <div class="m-panel" data-m-settings hidden role="dialog" aria-label="الإعدادات">
+      <div class="m-panel__head">
+        <strong>الإعدادات</strong>
+        <button type="button" class="m-icon-btn m-icon-btn--plain" data-m-settings-close aria-label="إغلاق">✕</button>
+      </div>
+      <div class="m-panel__body">
+        <div class="m-set-row">
+          <span class="m-set-label">المظهر</span>
+          <div class="m-seg" role="group" aria-label="المظهر">
+            <button type="button" class="m-seg__btn" data-m-theme-set="light">نهاري</button>
+            <button type="button" class="m-seg__btn" data-m-theme-set="dark">ليلي</button>
+          </div>
+        </div>
+        <div class="m-set-row">
+          <span class="m-set-label">الخط</span>
+          <select class="m-select" data-m-font-family aria-label="نوع الخط">
+            <option value="amiriquran">Amiri Quran (تجويد ملوّن)</option>
+            <option value="scheherazade">Scheherazade New (عثماني واضح)</option>
+            <option value="naskh">Noto Naskh Arabic (نسخ حديث)</option>
+          </select>
+        </div>
+        <div class="m-set-row">
+          <span class="m-set-label">حجم الخط</span>
+          <div class="m-fontctrl">
+            <button type="button" class="m-font-btn" data-m-font-minus aria-label="تصغير الخط">أ−</button>
+            <span class="m-fontctrl__val" data-m-font-val>28</span>
+            <button type="button" class="m-font-btn" data-m-font-plus aria-label="تكبير الخط">أ+</button>
+          </div>
+        </div>
+        <label class="m-toggle"><input type="checkbox" data-m-tajweed checked><span>التجويد الملوّن</span></label>
+        <label class="m-toggle"><input type="checkbox" data-m-translation><span>إظهار الترجمة تحت الآيات</span></label>
+        <select class="m-select" data-m-translation-lang hidden aria-label="لغة الترجمة"></select>
+        <label class="m-toggle"><input type="checkbox" data-m-tafsir><span>إظهار التفسير تحت الآيات</span></label>
+        <div class="m-set-row m-set-row--buttons">
+          <button type="button" class="m-quick__btn" data-m-bookmark-page aria-pressed="false">⚑ حفظ علامة لهذه الصفحة</button>
+          <button type="button" class="m-quick__btn" data-m-export>⬇ تنزيل نص الصفحة</button>
+        </div>
+        <details class="m-tech">
+          <summary>معلومات المصادر والتراخيص</summary>
+          <div class="m-tech__body" data-m-sources></div>
+          <div class="m-tech__body" data-m-tajweed-guide></div>
+        </details>
+        <p class="m-set-note">الرواية: <strong>حفص عن عاصم</strong> · النص العثماني (Tanzil)</p>
+      </div>
+    </div>
+
+    <main class="m-reader" data-m-body>
+      <article class="m-page" data-m-page aria-label="صفحة المصحف">
+        <div class="m-page__head" data-m-page-head></div>
+        <div class="m-ayahs is-mushaf" data-m-ayahs></div>
+        <div class="m-page__foot" data-m-page-foot></div>
+      </article>
+    </main>
+
+    <footer class="m-pager" data-m-pager>
+      <button type="button" class="m-pager__btn" data-m-prev aria-label="الصفحة السابقة" title="الصفحة السابقة">›</button>
+      <span class="m-pager__pos" data-m-nav-pos>1 / 604</span>
+      <button type="button" class="m-pager__btn" data-m-next aria-label="الصفحة التالية" title="الصفحة التالية">‹</button>
+    </footer>
+
+    <section class="m-player" data-m-player hidden aria-label="مشغل التلاوة">
+      <div class="m-player__main">
+        <button type="button" class="m-player__btn" data-m-audio-prev aria-label="الآية السابقة" title="الآية السابقة">⏮</button>
+        <button type="button" class="m-player__btn m-player__btn--play" data-m-audio-toggle aria-label="تشغيل/إيقاف" title="تشغيل/إيقاف">▶</button>
+        <button type="button" class="m-player__btn" data-m-audio-next aria-label="الآية التالية" title="الآية التالية">⏭</button>
+        <div class="m-player__info">
+          <strong data-m-player-ref>—</strong>
+          <small data-m-player-reciter>—</small>
+        </div>
+        <button type="button" class="m-player__more" data-m-player-options aria-label="خيارات الاستماع والحفظ" aria-expanded="false">خيارات الحفظ ▾</button>
+        <button type="button" class="m-player__btn m-player__close" data-m-player-close aria-label="إغلاق المشغل" title="إغلاق المشغل">✕</button>
+      </div>
+      <div class="m-player__opts" data-m-player-opts hidden>
+        <label class="m-opt">القارئ <select data-m-reciter aria-label="اختيار القارئ"></select></label>
+        <label class="m-opt">تكرار الآية
+          <select data-m-repeat aria-label="تكرار الآية">
+            <option value="0">بدون تكرار</option>
+            <option value="1">مرتان</option>
+            <option value="2">3 مرات</option>
+            <option value="4">5 مرات</option>
+            <option value="9">10 مرات</option>
+            <option value="-1">تكرار مستمر</option>
+          </select>
+        </label>
+        <label class="m-opt">سرعة القراءة
+          <select data-m-speed aria-label="سرعة القراءة">
+            <option value="0.75">0.75×</option>
+            <option value="1">1×</option>
+            <option value="1.25">1.25×</option>
+            <option value="1.5">1.5×</option>
+            <option value="1.75">1.75×</option>
+            <option value="2">2×</option>
+          </select>
+        </label>
+        <div class="m-opt m-opt--range">
+          <span data-m-range-label>نطاق الحفظ (من آية إلى آية)</span>
+          <div class="m-range">
+            <input type="number" min="1" data-m-range-from placeholder="من" aria-label="من آية">
+            <span>–</span>
+            <input type="number" min="1" data-m-range-to placeholder="إلى" aria-label="إلى آية">
+            <button type="button" class="m-quick__btn m-quick__btn--sm" data-m-range-apply>تشغيل النطاق</button>
+            <button type="button" class="m-quick__btn m-quick__btn--sm" data-m-range-clear>إلغاء</button>
+          </div>
+        </div>
+        <label class="m-toggle"><input type="checkbox" data-m-auto-next checked><span>الانتقال التلقائي للآية التالية</span></label>
+        <label class="m-toggle"><input type="checkbox" data-m-repeat-range><span>تكرار النطاق المحدد</span></label>
+      </div>
+    </section>
+
+    <div class="m-aybar" data-m-aybar hidden role="toolbar" aria-label="أدوات الآية">
+      <span class="m-aybar__ref" data-m-aybar-ref></span>
+      <button type="button" class="m-aybar__btn" data-m-aybar-play aria-label="استماع للآية" title="استماع للآية">▶</button>
+      <button type="button" class="m-aybar__btn" data-m-aybar-trans aria-label="الترجمة والتفسير" title="الترجمة والتفسير">◎</button>
+      <button type="button" class="m-aybar__btn" data-m-aybar-mark aria-label="حفظ علامة" title="حفظ علامة">⚑</button>
+      <button type="button" class="m-aybar__btn" data-m-aybar-more aria-label="المزيد" title="المزيد">⋯</button>
+    </div>
+
+    <div class="m-backdrop" data-m-backdrop hidden></div>
+    <aside class="m-drawer" data-m-drawer hidden aria-label="الفهرس">
+      <div class="m-drawer__head">
+        <strong>الفهرس</strong>
+        <button type="button" class="m-icon-btn m-icon-btn--plain" data-m-drawer-close aria-label="إغلاق الفهرس">✕</button>
+      </div>
+      <div class="m-drawer__tabs" role="tablist" aria-label="أقسام الفهرس">
+        <button type="button" class="m-drawer__tab is-active" data-m-index-tab="surahs" role="tab" aria-selected="true">السور</button>
+        <button type="button" class="m-drawer__tab" data-m-index-tab="juz" role="tab" aria-selected="false">الأجزاء</button>
+        <button type="button" class="m-drawer__tab" data-m-index-tab="marks" role="tab" aria-selected="false">العلامات</button>
+      </div>
+      <div class="m-drawer__panel" data-m-index-panel="surahs">
+        <input type="search" class="m-drawer__search" data-m-search placeholder="ابحث عن سورة…" aria-label="ابحث عن سورة">
+        <details class="m-drawer__adv">
+          <summary>بحث في آيات القرآن</summary>
+          <input type="search" class="m-drawer__search" data-m-qsearch placeholder="اكتب كلمة أو جزء آية…" aria-label="بحث في نص القرآن">
+        </details>
+        <p class="m-drawer__qhead" data-m-qhead hidden aria-live="polite"></p>
+        <div class="m-drawer__qresults" data-m-qresults hidden></div>
+        <div class="m-drawer__list" data-m-list></div>
+      </div>
+      <div class="m-drawer__panel" data-m-index-panel="juz" hidden>
+        <div class="m-drawer__jump">
+          <label>صفحة <input type="number" min="1" max="604" data-m-page-input placeholder="1–604" aria-label="رقم الصفحة"></label>
+          <button type="button" class="m-quick__btn m-quick__btn--sm" data-m-page-go>ذهاب</button>
+        </div>
+        <div class="m-drawer__list" data-m-juz-list></div>
+      </div>
+      <div class="m-drawer__panel" data-m-index-panel="marks" hidden>
+        <div class="m-drawer__list" data-m-marks-list></div>
+      </div>
+      <a class="m-drawer__home" href="/">الموقع الرئيسي ←</a>
+    </aside>
+
+    <div class="m-sheet-backdrop" data-m-sheet-backdrop hidden></div>
+    <section class="m-sheet" data-m-sheet hidden role="dialog" aria-modal="true" aria-label="تفاصيل الآية">
+      <div class="m-sheet__grab" data-m-sheet-grab aria-hidden="true"><span></span></div>
+      <div class="m-sheet__head">
+        <div class="m-sheet__ref" data-m-sheet-ref>—</div>
+        <button type="button" class="m-icon-btn m-icon-btn--plain" data-m-sheet-close aria-label="إغلاق">✕</button>
+      </div>
+      <div class="m-sheet__tabs" role="tablist" aria-label="تبويبات الآية">
+        <button type="button" class="m-sheet__tab is-active" data-m-sheet-tab="tafsir" role="tab" aria-selected="true">التفسير</button>
+        <button type="button" class="m-sheet__tab" data-m-sheet-tab="translation" role="tab" aria-selected="false">الترجمة</button>
+        <button type="button" class="m-sheet__tab" data-m-sheet-tab="actions" role="tab" aria-selected="false">الإجراءات</button>
+      </div>
+      <div class="m-sheet__body">
+        <div class="m-sheet__panel" data-m-sheet-panel="tafsir">
+          <div class="m-sheet__ayah" data-m-sheet-ayah></div>
+          <div class="m-sheet__text" data-m-sheet-tafsir></div>
+        </div>
+        <div class="m-sheet__panel" data-m-sheet-panel="translation" hidden>
+          <label class="m-sheet__lang">لغة الترجمة <select data-m-sheet-lang aria-label="لغة الترجمة"></select></label>
+          <div class="m-sheet__text" data-m-sheet-tr dir="auto"></div>
+        </div>
+        <div class="m-sheet__panel" data-m-sheet-panel="actions" hidden>
+          <div class="m-sheet__actions">
+            <button type="button" class="m-act" data-m-act="bookmark">⚑ حفظ علامة</button>
+            <button type="button" class="m-act" data-m-act="play">▶ استماع</button>
+            <button type="button" class="m-act" data-m-act="copy">⧉ نسخ الآية</button>
+            <button type="button" class="m-act" data-m-act="share">↗ مشاركة</button>
+          </div>
+        </div>
+      </div>
+      <div class="m-sheet__foot">
+        <button type="button" class="m-sheet__arrow" data-m-sheet-prev aria-label="الآية السابقة">›</button>
+        <span class="m-sheet__pos" data-m-sheet-pos></span>
+        <button type="button" class="m-sheet__arrow" data-m-sheet-next aria-label="الآية التالية">‹</button>
+      </div>
+    </section>
+    <script type="application/json" data-m-juz-data>${juzJson}</script>
+    <script type="application/json" data-m-page-map>${pageMapJson}</script>
+    <audio data-m-audio preload="none"></audio>
+  </div>`;
+  } catch (e) { /* data missing */ }
+  return readerHtml;
+}
+
+function generateMushafPage() {
+  const content = renderMushafReader();
+  if (!content) return;
+  const canonical = siteUrl + '/mushaf/';
+  const title = `المصحف الشريف | ${siteName}`;
+  const description = 'المصحف الشريف برواية حفص عن عاصم في 604 صفحات: قراءة الصفحات كالمصحف المطبوع مع التجويد الملوّن، التفسير الميسّر، عشر ترجمات، تلاوة بعشرين قارئًا، وأدوات حفظ (تكرار الآية، نطاق الحفظ، سرعة القراءة).';
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'المصحف الشريف',
+    url: canonical,
+    applicationCategory: 'EducationalApplication',
+    operatingSystem: 'Any',
+    inLanguage: 'ar',
+    description,
+    isPartOf: { '@type': 'WebSite', name: siteName, url: siteUrl }
+  };
+  const html = mushafTemplate
+    .replaceAll('{{TITLE}}', esc(title))
+    .replaceAll('{{DESCRIPTION}}', esc(description))
+    .replaceAll('{{CANONICAL}}', esc(canonical))
+    .replaceAll('{{SITE_NAME}}', esc(siteName))
+    .replaceAll('{{JSON_LD}}', JSON.stringify(jsonLd).replace(/</g, '\\u003c'))
+    .replaceAll('{{CONTENT}}', content);
+  writePage('/mushaf/', html);
+  allPages.push({ loc: canonical });
+}
+
+function renderQuranicLibrary() {
   return `<section class="lib" data-library>
-  <p class="lib__intro">المكتبة القرآنية</p>
+  <p class="lib__intro">ابحث في السور والتفسير والترجمات وملفات PDF، أو <a href="/mushaf/">افتح المصحف للقراءة</a>.</p>
   <div class="lib__controls">
     <input class="lib__search" type="search" placeholder="ابحث عن سورة، تفسير، ترجمة، PDF…" aria-label="بحث في المكتبة" data-lib-search>
     <div class="lib__chips" role="group" aria-label="تصفية حسب النوع">
-      <button type="button" class="lib-chip is-active" data-lib-type="all">الكل</button>
-      <button type="button" class="lib-chip" data-lib-type="mushaf">المصحف</button>
+      <button type="button" class="lib-chip is-active" data-lib-type="mushaf">المصحف</button>
       <button type="button" class="lib-chip" data-lib-type="tafsir">التفسير</button>
       <button type="button" class="lib-chip" data-lib-type="translation">الترجمات</button>
       <button type="button" class="lib-chip" data-lib-type="pdf">ملفات PDF</button>
@@ -1520,7 +1794,6 @@ function renderQuranicLibrary() {
       </select>
     </label>
   </div>
-  <div class="lib__mushaf" data-lib-mushaf hidden>${hajjSummary}</div>
   <div class="lib__browse" data-lib-browse>
     <p class="lib__count" data-lib-count aria-live="polite">جارٍ تحميل الفهرس…</p>
     <div class="lib__grid" data-lib-results></div>

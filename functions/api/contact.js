@@ -158,7 +158,7 @@ function page(title, text, back, hash) {
   <title>${escapeHtml(title)}</title>
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <style>
-    body{margin:0;display:grid;place-items:center;min-height:100vh;background:#f4f4f2;color:#253b35;font-family:Tajawal,system-ui,sans-serif}
+    body{margin:0;display:grid;place-items:center;min-height:100vh;background:#eceae6;color:#1a1a19;font-family:Cairo,system-ui,sans-serif}
     .box{max-width:520px;margin:20px;padding:34px;background:#fff;border:1px solid #d7ded2;border-radius:12px;box-shadow:0 8px 30px rgba(37,59,53,.08);text-align:center}
     h1{margin:0 0 10px;font-family:Amiri,serif;font-size:2rem}p{margin:0 0 20px;color:#4A5568}
     a{display:inline-block;padding:9px 18px;border-radius:6px;background:#40645c;color:#fff;text-decoration:none;font-weight:700}

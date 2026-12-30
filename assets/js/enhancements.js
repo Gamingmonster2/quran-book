@@ -6,14 +6,14 @@
   function applyTheme(theme) {
     const t = theme === 'dark' ? 'dark' : 'light';
     root.setAttribute('data-theme', t);
-    document.querySelectorAll('[data-set-theme]').forEach(btn => {
+    document.querySelectorAll('button[data-set-theme]').forEach(btn => {
       btn.setAttribute('aria-pressed', String(btn.getAttribute('data-set-theme') === t));
     });
   }
   function applyAccent(accent) {
-    const a = ['graphite', 'steel', 'charcoal'].includes(accent) ? accent : 'graphite';
+    const a = ['graphite', 'steel', 'charcoal', 'green', 'orange', 'blue', 'olive'].includes(accent) ? accent : 'graphite';
     root.setAttribute('data-accent', a);
-    document.querySelectorAll('[data-accent]').forEach(btn => {
+    document.querySelectorAll('button[data-accent]').forEach(btn => {
       btn.setAttribute('aria-pressed', String(btn.getAttribute('data-accent') === a));
     });
   }
@@ -23,42 +23,62 @@
     applyAccent(localStorage.getItem(ACCENT_KEY) || 'graphite');
   } catch (e) { applyTheme('light'); applyAccent('graphite'); }
 
+  // --- Mobile drawer (slide-in) -----------------------------------------
+  function setNav(open) {
+    const nav = document.getElementById('site-nav');
+    const scrim = document.getElementById('nav-scrim');
+    const on = !!open;
+    document.querySelectorAll('.nav-toggle').forEach((t) => t.setAttribute('aria-expanded', String(on)));
+    if (nav) nav.classList.toggle('is-open', on);
+    if (scrim) scrim.classList.toggle('is-open', on);
+    document.body.classList.toggle('nav-open', on);
+    document.documentElement.classList.toggle('nav-open', on);
+  }
+
   document.addEventListener('click', (e) => {
-    const themeBtn = e.target.closest('[data-set-theme]');
+    // Scope every closest() to <button> so it can never walk up to <html>,
+    // which carries data-accent / data-theme for CSS theming.
+    const themeBtn = e.target.closest('button[data-set-theme]');
     if (themeBtn) {
       const t = themeBtn.getAttribute('data-set-theme');
       applyTheme(t);
       try { localStorage.setItem(THEME_KEY, t); } catch (err) {}
       return;
     }
-    const accentBtn = e.target.closest('[data-accent]');
+    const accentBtn = e.target.closest('button[data-accent]');
     if (accentBtn) {
       const a = accentBtn.getAttribute('data-accent');
       applyAccent(a);
       try { localStorage.setItem(ACCENT_KEY, a); } catch (err) {}
       return;
     }
-    const toggle = e.target.closest('.nav-toggle');
+    const toggle = e.target.closest('button.nav-toggle');
     if (toggle) {
-      const nav = document.getElementById('site-nav');
-      const open = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', String(!open));
-      nav && nav.classList.toggle('is-open', !open);
+      setNav(toggle.getAttribute('aria-expanded') !== 'true');
       return;
     }
   });
 
-  // Close mobile nav on outside click / link click
+  // Close mobile nav on outside click / scrim / link click
   document.addEventListener('click', (e) => {
     const nav = document.getElementById('site-nav');
-    const toggle = document.querySelector('.nav-toggle');
-    if (!nav || !toggle) return;
-    if (!nav.classList.contains('is-open')) return;
-    if (e.target.closest('#site-nav a')) {
-      toggle.setAttribute('aria-expanded', 'false'); nav.classList.remove('is-open'); return;
-    }
-    if (!e.target.closest('#site-nav') && !e.target.closest('.nav-toggle')) {
-      toggle.setAttribute('aria-expanded', 'false'); nav.classList.remove('is-open');
+    if (!nav || !nav.classList.contains('is-open')) return;
+    if (e.target.closest('#site-nav a')) { setNav(false); return; }
+    if (!e.target.closest('#site-nav') && !e.target.closest('.nav-toggle')) setNav(false);
+  });
+
+  // Close mobile nav on outside touch (scrim taps)
+  document.addEventListener('touchstart', (e) => {
+    const nav = document.getElementById('site-nav');
+    if (!nav || !nav.classList.contains('is-open')) return;
+    if (!e.target.closest('#site-nav') && !e.target.closest('.nav-toggle')) setNav(false);
+  }, { passive: false });
+
+  // Close mobile nav on Escape
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const nav = document.getElementById('site-nav');
+      if (nav && nav.classList.contains('is-open')) setNav(false);
     }
   });
 
@@ -265,14 +285,12 @@
   const more = rootEl.querySelector('[data-lib-more]');
   const lang = rootEl.querySelector('[data-lib-lang]');
   const chips = [...rootEl.querySelectorAll('[data-lib-type]')];
-  const mushafPanel = rootEl.querySelector('[data-lib-mushaf]');
-  const browse = rootEl.querySelector('[data-lib-browse]');
   const PAGE = 30;
   const TYPE_LABELS = { surah: 'سورة', article: 'مقالة', tafsir: 'تفسير', translation: 'ترجمة', pdf: 'PDF', page: 'صفحة' };
   let all = [];
   let filtered = [];
   let shown = PAGE;
-  let type = 'all';
+  let type = 'mushaf';
 
   const norm = (v) => String(v || '').toLowerCase()
     .replace(/[\u064B-\u0652]/g, '')
@@ -294,16 +312,9 @@
   }
 
   function apply() {
-    if (type === 'mushaf' && mushafPanel) {
-      mushafPanel.hidden = false;
-      if (browse) browse.hidden = true;
-      return;
-    }
-    if (mushafPanel) mushafPanel.hidden = true;
-    if (browse) browse.hidden = false;
     const q = norm(search.value).trim();
     filtered = all.filter((it) =>
-      (type === 'all' || it.type === type) &&
+      (type === 'mushaf' ? it.type === 'surah' : it.type === type) &&
       (lang.value === 'all' || it.lang === lang.value) &&
       (!q || norm(it.title + ' ' + it.excerpt).includes(q)));
     shown = PAGE;

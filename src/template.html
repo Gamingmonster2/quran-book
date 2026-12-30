@@ -17,10 +17,18 @@
   <meta name="twitter:title" content="{{TITLE}}">
   <meta name="twitter:description" content="{{DESCRIPTION}}">
   {{TW_IMAGE}}
-  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#3a3a38">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="كتاب القرآن">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="alternate" type="application/rss+xml" title="كتاب القرآن — المقالات" href="/rss.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&family=Noto+Naskh+Arabic:wght@400;500;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/style.css">
   <link rel="stylesheet" href="/assets/css/media.css">
   {{EXTRA_HEAD}}
@@ -30,7 +38,7 @@
 <body>
   <div class="topbar">
     <div class="container topbar__inner">
-      <span class="topbar__hint">منصة قرآنية متكاملة — نسخة قيد التطوير</span>
+      <span class="topbar__brand" aria-label="اسم الموقع">كتاب القرآن الكريم</span>
       <div class="topbar__actions" aria-label="إعدادات المظهر">
         <button class="theme-btn" type="button" data-set-theme="light" aria-pressed="false" title="الوضع النهاري">☀︎ <span>نهاري</span></button>
         <button class="theme-btn" type="button" data-set-theme="dark" aria-pressed="false" title="الوضع الليلي">☾ <span>ليلي</span></button>
@@ -38,6 +46,10 @@
         <button class="color-dot" type="button" data-accent="graphite" title="رمادي جرافيتي" aria-label="اللون الرمادي الجرافيتي" style="--dot:#3a3a38"></button>
         <button class="color-dot" type="button" data-accent="steel" title="رمادي متوسط" aria-label="اللون الرمادي المتوسط" style="--dot:#60605c"></button>
         <button class="color-dot" type="button" data-accent="charcoal" title="رمادي فحمي داكن" aria-label="اللون الرمادي الفحمي" style="--dot:#232322"></button>
+        <button class="color-dot" type="button" data-accent="green" title="أخضر هادئ" aria-label="اللون الأخضر الهادئ" style="--dot:#3a7a5a"></button>
+        <button class="color-dot" type="button" data-accent="orange" title="برتقالي دافئ" aria-label="اللون البرتقالي الدافئ" style="--dot:#c47a30"></button>
+        <button class="color-dot" type="button" data-accent="blue" title="أزرق هادئ" aria-label="اللون الأزرق الهادئ" style="--dot:#3a6a9a"></button>
+        <button class="color-dot" type="button" data-accent="olive" title="زيتوني" aria-label="اللون الزيتوني" style="--dot:#6a7a30"></button>
       </div>
     </div>
   </div>
@@ -55,12 +67,14 @@
       </button>
       <nav class="nav-links" id="site-nav" aria-label="التنقل الرئيسي">
         <a href="/">الرئيسية</a>
+        <a href="/mushaf/">المصحف</a>
         <a href="/blog/">المقالات</a>
         <a href="/the-quranic-library/">المكتبة القرآنية</a>
         <a href="/about/">من نحن</a>
         <a class="nav-cta" href="/contact/">تواصل</a>
       </nav>
     </div>
+    <div class="nav-scrim" id="nav-scrim" aria-hidden="true"></div>
   </header>
   <main class="container main" id="main-content">{{CONTENT}}</main>
   <footer class="site-footer">
@@ -79,6 +93,7 @@
         <h2 class="footer-title">أقسام الموقع</h2>
         <ul class="footer-links">
           <li><a href="/">الرئيسية</a></li>
+          <li><a href="/mushaf/">المصحف</a></li>
           <li><a href="/blog/">المقالات</a></li>
           <li><a href="/the-quranic-library/">المكتبة القرآنية</a></li>
           <li><a href="/about/">من نحن</a></li>
@@ -149,5 +164,6 @@
     </div>
   </footer>
   <script src="/assets/js/enhancements.js" defer></script>
+  <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
 </body>
 </html>

@@ -15742,5 +15742,13 @@
     "status": "redirect",
     "type": "author",
     "notes": "not built -> blog index"
+  },
+  {
+    "old_url": "https://quranbook.org/mushaf/",
+    "old_path": "/mushaf/",
+    "new_path": "/mushaf/",
+    "status": "keep",
+    "type": "page",
+    "notes": "New standalone Mushaf reader (user-approved route, Dec 2026)"
   }
 ]

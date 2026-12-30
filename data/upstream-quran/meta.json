@@ -1306,6 +1306,118 @@
       "style": "تلاوة ندية خاشعة",
       "cdnPrefix": "https://everyayah.com/data/Ghamadi_40kbps/",
       "verified": true
+    },
+    {
+      "id": "sudais",
+      "name": "عبد الرحمن السديس",
+      "style": "إمام الحرم المكي",
+      "cdnPrefix": "https://everyayah.com/data/Abdurrahmaan_As-Sudais_192kbps/",
+      "verified": true
+    },
+    {
+      "id": "shuraym",
+      "name": "سعود الشريم",
+      "style": "إمام الحرم المكي",
+      "cdnPrefix": "https://everyayah.com/data/Saood_ash-Shuraym_128kbps/",
+      "verified": true
+    },
+    {
+      "id": "hudhaify",
+      "name": "علي الحذيفي",
+      "style": "إمام المسجد النبوي (معلم)",
+      "cdnPrefix": "https://everyayah.com/data/Hudhaify_128kbps/",
+      "verified": true
+    },
+    {
+      "id": "maher",
+      "name": "ماهر المعيقلي",
+      "style": "إمام الحرم المكي",
+      "cdnPrefix": "https://everyayah.com/data/MaherAlMuaiqly128kbps/",
+      "verified": true
+    },
+    {
+      "id": "minshawi",
+      "name": "محمد صديق المنشاوي",
+      "style": "مرتل واضح",
+      "cdnPrefix": "https://everyayah.com/data/Minshawy_Murattal_128kbps/",
+      "verified": true
+    },
+    {
+      "id": "minshawi_mujawwad",
+      "name": "محمد صديق المنشاوي (مجوّد)",
+      "style": "مجوّد مرنّم",
+      "cdnPrefix": "https://everyayah.com/data/Minshawy_Mujawwad_192kbps/",
+      "verified": true
+    },
+    {
+      "id": "jibreel",
+      "name": "محمد جبريل",
+      "style": "مقرئ مصري متمكن",
+      "cdnPrefix": "https://everyayah.com/data/Muhammad_Jibreel_128kbps/",
+      "verified": true
+    },
+    {
+      "id": "shaatree",
+      "name": "أبو بكر الشاطري",
+      "style": "إمام قارئ دار الإفتاء اليمنية",
+      "cdnPrefix": "https://everyayah.com/data/Abu_Bakr_Ash-Shaatree_128kbps/",
+      "verified": true
+    },
+    {
+      "id": "ajamy",
+      "name": "أحمد بن علي العجمي",
+      "style": "ترتيل خفيّ",
+      "cdnPrefix": "https://everyayah.com/data/ahmed_ibn_ali_al_ajamy_128kbps/",
+      "verified": true
+    },
+    {
+      "id": "budair",
+      "name": "صلاح البدير",
+      "style": "إمام الحرم النبوي",
+      "cdnPrefix": "https://everyayah.com/data/Salah_Al_Budair_128kbps/",
+      "verified": true
+    },
+    {
+      "id": "abdulbasit_mujawwad",
+      "name": "عبد الباسط عبد الصمد (مجوّد)",
+      "style": "مجوّد مرنّم",
+      "cdnPrefix": "https://everyayah.com/data/Abdul_Basit_Mujawwad_128kbps/",
+      "verified": true
+    },
+    {
+      "id": "husary_mujawwad",
+      "name": "محمود خليل الحصري (مجوّد)",
+      "style": "مجوّد بصوت معبّر",
+      "cdnPrefix": "https://everyayah.com/data/Husary_128kbps_Mujawwad/",
+      "verified": true
+    },
+    {
+      "id": "ayoub",
+      "name": "محمد أيوب",
+      "style": "مقرئ تلاوة قديمة",
+      "cdnPrefix": "https://everyayah.com/data/Muhammad_Ayyoub_64kbps/",
+      "verified": true
+    },
+    {
+      "id": "ali_jaber",
+      "name": "علي جابر",
+      "style": "إمام مسجد الملك فهد",
+      "cdnPrefix": "https://everyayah.com/data/Ali_Jaber_64kbps/",
+      "verified": true
+    },
+    {
+      "id": "qatami",
+      "name": "ناصر القحطاني",
+      "style": "ترتيل هادئ",
+      "cdnPrefix": "https://everyayah.com/data/Nasser_Alqatami_128kbps/",
+      "verified": true
+    },
+    {
+      "id": "dussary",
+      "name": "ياسر الدوسري",
+      "style": "إمام الحرم المكي",
+      "cdnPrefix": "https://everyayah.com/data/Yasser_Ad-Dussary_128kbps/",
+      "verified": true
     }
   ],
   "tajweedRules": [
