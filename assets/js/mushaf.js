@@ -281,6 +281,7 @@
   let selectedG = null;
   let selectedNode = null;
   let renderSeq = 0;
+  let currentRows = [];
 
   function aybarEl() { return el('[data-m-aybar]'); }
   function hideAybar() { const b = aybarEl(); if (b) b.hidden = true; }
@@ -365,6 +366,7 @@
     }
     if (seq !== renderSeq) return;
     const rows = pData.ayahs || [];
+    currentRows = rows;
     const surahNos = [...new Set(rows.map(r => Number(r[2])))];
     let gmap;
     try { gmap = await loadSurahTexts(surahNos); }
@@ -403,7 +405,7 @@
         const sm = meta.surahs[surah - 1];
         if (sm) {
           const rev = sm.revelationType === 'Meccan' ? 'مكية' : 'مدنية';
-          parts.push(`<div class="m-page-surah"><span class="m-page-surah__num">${arNum(surah)}</span><span class="m-page-surah__name">${esc(sm.name)}</span><small>${rev} · ${arNum(sm.numberOfAyahs)} آية</small></div>`);
+          parts.push(`<div class="m-page-surah"><span class="m-page-surah__num">${arNum(surah)}</span><span class="m-page-surah__name">${esc(sm.name)}</span><small>${rev} · ${arNum(sm.numberOfAyahs)} آية</small><button type="button" class="m-page-surah__play" data-m-play-surah-start="${surah}" aria-label="استماع من بداية سورة ${esc(sm.name)}" title="استماع من بداية السورة">▶</button></div>`);
         }
         if (surah !== 1 && surah !== 9) parts.push(`<div class="m-bismillah">${BISMILLAH}</div>`);
       }
@@ -882,10 +884,7 @@
       if (a) {
         try { a.removeAttribute('src'); a.load(); } catch {}
       }
-      const popts = el('[data-m-player-opts]');
-      if (popts) popts.hidden = true;
-      const po = el('[data-m-player-options]');
-      if (po) { po.setAttribute('aria-expanded', 'false'); po.textContent = 'خيارات الحفظ ▾'; }
+      setPlayerOptions(false);
     }
     syncPlayerUi();
   }
@@ -971,7 +970,11 @@
   function togglePageListen() {
     const a = audio();
     if (!a || !meta) return;
-    if (play.visible && play.mode === 'seq' && play.g && a.getAttribute('src')) {
+    // An active page-listening session toggles pause/resume only while its
+    // ayah is still on the page the user is viewing; after manual navigation
+    // the topbar button starts listening from the currently viewed page.
+    const sessionOnThisPage = play.g && pageOfGlobal(play.g) === state.page;
+    if (play.visible && play.mode === 'seq' && play.g && sessionOnThisPage && a.getAttribute('src')) {
       if (a.paused) {
         if (a.ended) { try { a.currentTime = 0; } catch {} }
         a.playbackRate = state.speed;
@@ -984,8 +987,101 @@
       }
       return;
     }
-    const first = firstAyahOnPage();
-    if (first) startGlobal(first, { mode: 'seq' });
+    startPageListen();
+  }
+
+  // ---- choose where page listening starts (page top vs a surah boundary) ----
+  function buildPageStartChoices() {
+    const rows = currentRows || [];
+    const choices = [];
+    const firstRow = rows[0];
+    if (firstRow) {
+      const g0 = Number(firstRow[0]), s0 = Number(firstRow[2]), a0 = Number(firstRow[3]);
+      const sm0 = meta.surahs[s0 - 1];
+      choices.push({
+        g: g0,
+        icon: '▤',
+        title: 'أول الصفحة',
+        sub: `${sm0 ? sm0.name : ''} · آية ${arNum(a0)}`
+      });
+    }
+    rows.forEach((row) => {
+      const g = Number(row[0]), s = Number(row[2]), a = Number(row[3]);
+      if (a !== 1 || choices.some(c => c.g === g)) return;
+      const sm = meta.surahs[s - 1];
+      const j = Number(row[4]) || juzOfPage(state.page);
+      choices.push({
+        g,
+        icon: '▶',
+        title: `بداية سورة ${sm ? sm.name : ''}`,
+        sub: `الآية ١ · الجزء ${arNum(j)}`
+      });
+    });
+    return choices;
+  }
+
+  function startPageListen() {
+    if (!meta) return;
+    const choices = buildPageStartChoices();
+    if (!choices.length) return;
+    if (choices.length === 1) { startGlobal(choices[0].g, { mode: 'seq' }); return; }
+    openPlayChooser(choices);
+  }
+
+  function chooserEl() { return el('[data-m-chooser]'); }
+  function openPlayChooser(choices) {
+    const c = chooserEl(), bd = el('[data-m-chooser-backdrop]');
+    const list = el('[data-m-chooser-list]'), sub = el('[data-m-chooser-sub]');
+    if (!c || !list) { startGlobal(choices[0].g, { mode: 'seq' }); return; }
+    playChooser.choices = choices;
+    if (sub) sub.textContent = `صفحة ${arNum(state.page)} — اختر نقطة بداية التلاوة`;
+    list.innerHTML = choices.map((ch, i) => `
+      <button type="button" class="m-chooser__item" data-m-chooser-i="${i}">
+        <span class="m-chooser__item-ic" aria-hidden="true">${ch.icon || '▶'}</span>
+        <span class="m-chooser__item-body">
+          <strong>${esc(ch.title)}</strong>
+          <small>${esc(ch.sub || '')}</small>
+        </span>
+      </button>`).join('');
+    c.hidden = false;
+    if (bd) bd.hidden = false;
+    requestAnimationFrame(() => {
+      c.classList.add('is-open');
+      if (bd) bd.classList.add('is-open');
+      const firstBtn = c.querySelector('[data-m-chooser-i]');
+      if (firstBtn) { try { firstBtn.focus({ preventScroll: true }); } catch {} }
+    });
+  }
+  function closePlayChooser() {
+    const c = chooserEl(), bd = el('[data-m-chooser-backdrop]');
+    if (c) { c.classList.remove('is-open'); setTimeout(() => { if (!c.classList.contains('is-open')) c.hidden = true; }, 180); }
+    if (bd) { bd.classList.remove('is-open'); setTimeout(() => { if (!bd.classList.contains('is-open')) bd.hidden = true; }, 180); }
+    playChooser.choices = [];
+  }
+  const playChooser = { choices: [] };
+
+  // ---- player options panel ----
+  function setPlayerOptions(open, focusReciter) {
+    const popts = el('[data-m-player-opts]');
+    const po = el('[data-m-player-options]');
+    if (!popts || !po) return;
+    popts.hidden = !open;
+    po.setAttribute('aria-expanded', String(open));
+    const ar = el('[data-m-player-options-ar]');
+    if (ar) ar.textContent = open ? '▴' : '▾';
+    if (open) {
+      updateRangeInputs();
+      requestAnimationFrame(() => {
+        positionAybar();
+        updateRangeInputs();
+        if (focusReciter) {
+          const r = popts.querySelector('[data-m-reciter]');
+          if (r) { try { r.focus(); } catch {} }
+        }
+      });
+    } else {
+      requestAnimationFrame(positionAybar);
+    }
   }
 
   function applyRange() {
@@ -1131,6 +1227,8 @@
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
+        const ch = chooserEl();
+        if (ch && !ch.hidden) { closePlayChooser(); return; }
         if (sheetOpen()) { closeSheet(); return; }
         if (!el('[data-m-drawer]').hidden) { closeDrawer(); return; }
         const sp = el('[data-m-settings]');
@@ -1141,7 +1239,8 @@
       }
       const tag = (e.target && e.target.tagName || '').toLowerCase();
       if (tag === 'input' || tag === 'select' || tag === 'textarea' || e.altKey || e.ctrlKey || e.metaKey) return;
-      if (sheetOpen() || !el('[data-m-drawer]').hidden) return;
+      const ch0 = chooserEl();
+      if ((ch0 && !ch0.hidden) || sheetOpen() || !el('[data-m-drawer]').hidden) return;
       if (e.key === 'ArrowLeft' || e.key === 'PageDown') { e.preventDefault(); openPage(state.page + 1); }
       else if (e.key === 'ArrowRight' || e.key === 'PageUp') { e.preventDefault(); openPage(state.page - 1); }
     });
@@ -1168,8 +1267,9 @@
     el('[data-m-drawer]').addEventListener('click', async (e) => {
       const openS = e.target.closest('[data-m-open-surah]');
       if (openS) {
-        const sm = meta.surahs[Number(openS.getAttribute('data-m-open-surah')) - 1];
-        if (sm) openPage(sm.startPage || 1);
+        const sNum = Number(openS.getAttribute('data-m-open-surah'));
+        const sm = meta.surahs[sNum - 1];
+        if (sm) await openPage(sm.startPage || 1, { focusG: globalOf(sNum, 1), showBar: false });
         return;
       }
       const goG = e.target.closest('[data-m-go-g]');
@@ -1256,18 +1356,13 @@
     if (pc) pc.addEventListener('click', () => stopPlayback());
     const po = el('[data-m-player-options]');
     const popts = el('[data-m-player-opts]');
-    if (po && popts) po.addEventListener('click', () => {
-      const open = popts.hidden;
-      popts.hidden = !open;
-      po.setAttribute('aria-expanded', String(open));
-      po.textContent = open ? 'خيارات الحفظ ▴' : 'خيارات الحفظ ▾';
-      if (open) updateRangeInputs();
-      requestAnimationFrame(() => { positionAybar(); if (open) updateRangeInputs(); });
-    });
-    const recSel = el('[data-m-reciter]');
-    if (recSel) recSel.addEventListener('change', (e) => {
+    if (po && popts) po.addEventListener('click', () => setPlayerOptions(popts.hidden));
+    const recOpen = el('[data-m-reciter-open]');
+    if (recOpen) recOpen.addEventListener('click', () => setPlayerOptions(true, true));
+    const onReciterChange = (e) => {
       state.reciter = e.target.value;
       savePrefs();
+      syncSettingsUi();
       const a = audio();
       if (a && play.g && play.visible) {
         if (!a.paused && a.getAttribute('src')) {
@@ -1280,7 +1375,24 @@
       } else {
         syncPlayerUi();
       }
+    };
+    els('[data-m-reciter]').forEach(sel => sel.addEventListener('change', onReciterChange));
+
+    // Play-start chooser (page top vs surah boundary)
+    const chooser = chooserEl();
+    if (chooser) chooser.addEventListener('click', (e) => {
+      const closeBtn = e.target.closest('[data-m-chooser-close]');
+      if (closeBtn) { closePlayChooser(); return; }
+      const item = e.target.closest('[data-m-chooser-i]');
+      if (item) {
+        const i = Number(item.getAttribute('data-m-chooser-i'));
+        const choice = playChooser.choices[i];
+        closePlayChooser();
+        if (choice) startGlobal(choice.g, { mode: 'seq' });
+      }
     });
+    const chooserBd = el('[data-m-chooser-backdrop]');
+    if (chooserBd) chooserBd.addEventListener('click', closePlayChooser);
     const rep = el('[data-m-repeat]');
     if (rep) rep.addEventListener('change', (e) => { state.repeat = Number(e.target.value); savePrefs(); });
     const spd = el('[data-m-speed]');
@@ -1303,8 +1415,15 @@
       if (inp) inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); applyRange(); } });
     });
 
-    // Reader body: ayah selection
+    // Reader body: surah-header play + ayah selection
     el('[data-m-body]').addEventListener('click', (e) => {
+      const surahPlay = e.target.closest('[data-m-play-surah-start]');
+      if (surahPlay) {
+        e.stopPropagation();
+        const s = Number(surahPlay.getAttribute('data-m-play-surah-start'));
+        if (s) startGlobal(globalOf(s, 1), { mode: 'seq' });
+        return;
+      }
       const ayah = e.target.closest('.m-ayah');
       if (ayah) selectAyah(ayah);
       else if (!sheetOpen()) clearSelection();
@@ -1457,8 +1576,8 @@
     const trOptions = meta.translations.slice(1).map((t, i) => `<option value="${i}">${esc(t.native)}</option>`).join('');
     const trSel = el('[data-m-translation-lang]'); if (trSel) trSel.innerHTML = trOptions;
     const sheetLang = el('[data-m-sheet-lang]'); if (sheetLang) sheetLang.innerHTML = trOptions;
-    const recSel = el('[data-m-reciter]');
-    if (recSel) recSel.innerHTML = meta.reciters.map(r => `<option value="${esc(r.id)}">${esc(r.name)}${r.style ? ' — ' + esc(r.style) : ''}</option>`).join('');
+    const recOptionsHtml = meta.reciters.map(r => `<option value="${esc(r.id)}">${esc(r.name)}${r.style ? ' — ' + esc(r.style) : ''}</option>`).join('');
+    els('[data-m-reciter]').forEach(sel => { sel.innerHTML = recOptionsHtml; });
     state.trLang = clamp(state.trLang, 0, Math.max(0, meta.translations.length - 2));
     syncSettingsUi();
     renderTech();

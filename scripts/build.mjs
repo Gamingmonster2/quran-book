@@ -1558,6 +1558,10 @@ function renderMushafReader() {
         <button type="button" class="m-icon-btn m-icon-btn--plain" data-m-settings-close aria-label="إغلاق">✕</button>
       </div>
       <div class="m-panel__body">
+        <div class="m-set-row m-set-row--reciter">
+          <span class="m-set-label">القارئ</span>
+          <select class="m-select" data-m-reciter aria-label="اختيار القارئ"></select>
+        </div>
         <div class="m-set-row">
           <span class="m-set-label">المظهر</span>
           <div class="m-seg" role="group" aria-label="المظهر">
@@ -1619,13 +1623,22 @@ function renderMushafReader() {
         <button type="button" class="m-player__btn" data-m-audio-next aria-label="الآية التالية" title="الآية التالية">⏭</button>
         <div class="m-player__info">
           <strong data-m-player-ref>—</strong>
-          <small data-m-player-reciter>—</small>
+          <button type="button" class="m-player__reciter" data-m-reciter-open title="تغيير القارئ وخيارات التلاوة" aria-label="تغيير القارئ وخيارات التلاوة">
+            <span class="m-player__reciter-name" data-m-player-reciter>—</span>
+            <span class="m-player__reciter-change">تغيير القارئ ▾</span>
+          </button>
         </div>
-        <button type="button" class="m-player__more" data-m-player-options aria-label="خيارات الاستماع والحفظ" aria-expanded="false">خيارات الحفظ ▾</button>
+        <button type="button" class="m-player__more" data-m-player-options aria-label="خيارات الاستماع والحفظ" aria-expanded="false">
+          <span class="m-player__more-ic" aria-hidden="true">↻</span>
+          <span>خيارات الحفظ</span>
+          <span class="m-player__more-ar" data-m-player-options-ar aria-hidden="true">▾</span>
+        </button>
         <button type="button" class="m-player__btn m-player__close" data-m-player-close aria-label="إغلاق المشغل" title="إغلاق المشغل">✕</button>
       </div>
       <div class="m-player__opts" data-m-player-opts hidden>
-        <label class="m-opt">القارئ <select data-m-reciter aria-label="اختيار القارئ"></select></label>
+        <label class="m-opt">القارئ
+          <select data-m-reciter aria-label="اختيار القارئ من المشغل"></select>
+        </label>
         <label class="m-opt">تكرار الآية
           <select data-m-repeat aria-label="تكرار الآية">
             <option value="0">بدون تكرار</option>
@@ -1667,6 +1680,16 @@ function renderMushafReader() {
       <button type="button" class="m-aybar__btn" data-m-aybar-trans aria-label="الترجمة والتفسير" title="الترجمة والتفسير">◎</button>
       <button type="button" class="m-aybar__btn" data-m-aybar-mark aria-label="حفظ علامة" title="حفظ علامة">⚑</button>
       <button type="button" class="m-aybar__btn" data-m-aybar-more aria-label="المزيد" title="المزيد">⋯</button>
+    </div>
+
+    <div class="m-chooser-backdrop" data-m-chooser-backdrop hidden></div>
+    <div class="m-chooser" data-m-chooser hidden role="dialog" aria-modal="true" aria-label="اختيار نقطة بداية التشغيل">
+      <div class="m-chooser__head">
+        <strong>من أين يبدأ التشغيل؟</strong>
+        <button type="button" class="m-icon-btn m-icon-btn--plain" data-m-chooser-close aria-label="إغلاق">✕</button>
+      </div>
+      <p class="m-chooser__sub" data-m-chooser-sub></p>
+      <div class="m-chooser__list" data-m-chooser-list></div>
     </div>
 
     <div class="m-backdrop" data-m-backdrop hidden></div>

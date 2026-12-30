@@ -297,8 +297,8 @@ body.mushaf-standalone{height:100vh;height:100dvh;margin:0;overflow:hidden;backg
 .m-ayah:hover{background:var(--accent-soft)}
 .m-ayah:focus{outline:none}
 .m-ayah:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
-.m-ayah.is-selected{background:var(--accent-soft-2);box-shadow:0 0 0 2px var(--accent-soft-2)}
-.m-ayah.is-playing{background:var(--accent-soft-2);box-shadow:0 0 0 2px var(--brand)}
+.m-ayah.is-selected{background:var(--accent-soft-2);box-shadow:none}
+.m-ayah.is-playing{background:color-mix(in srgb,var(--brand) 17%,transparent);box-shadow:none}
 .m-ayah__text{font-family:var(--m-font-family);font-weight:400;font-size:1em;line-height:inherit;color:var(--ink)}
 .m-ayah__num{display:inline-block;margin-inline:.26em;font-family:"Cairo",sans-serif;font-size:.56em;font-weight:700;color:var(--brand);white-space:nowrap;vertical-align:middle;line-height:1}
 .m-ayah__note{display:block;margin:.3rem 0 .7rem;padding:.45rem .7rem;border-radius:10px;background:var(--accent-soft);font-family:var(--font-ui);font-size:.85rem;line-height:1.85;color:var(--ink);text-align:start}
@@ -310,6 +310,9 @@ body.mushaf-standalone{height:100vh;height:100dvh;margin:0;overflow:hidden;backg
 .m-page-surah__num{display:inline-grid;place-items:center;min-width:1.7rem;height:1.7rem;padding:0 .3rem;border-radius:50%;border:1px solid var(--line);font-family:var(--font-ui);font-size:.76rem;font-weight:700;color:var(--brand)}
 .m-page-surah__name{font-size:1.12rem;font-weight:700}
 .m-page-surah small{font-family:var(--font-ui);font-size:.7rem;font-weight:600;color:var(--muted)}
+.m-page-surah__play{flex:0 0 auto;width:2.4rem;height:2.4rem;display:inline-grid;place-items:center;border-radius:50%;border:1px solid var(--brand);background:var(--brand);color:var(--on-brand);font-size:.92rem;line-height:1;cursor:pointer;box-shadow:var(--shadow);transition:transform .12s ease,opacity .15s}
+.m-page-surah__play:hover{opacity:.92}
+.m-page-surah__play:active{transform:scale(.94)}
 .m-bismillah{text-align:center;font-family:var(--m-font-family);font-size:calc(var(--m-font) * .86);line-height:2;color:var(--ink);margin:.1rem 0 .3rem}
 .m-muted{color:var(--muted);font-size:.88rem;padding:.5rem .3rem;line-height:1.8}
 
@@ -330,7 +333,14 @@ body.mushaf-standalone{height:100vh;height:100dvh;margin:0;overflow:hidden;backg
 .m-player__info{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.35}
 .m-player__info strong{font-family:var(--font-head);font-size:.92rem;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .m-player__info small{font-size:.68rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.m-player__more{padding:.3rem .55rem;border-radius:999px;border:1px solid var(--line);background:var(--bg-elev);color:var(--brand);font:inherit;font-size:.7rem;font-weight:700;cursor:pointer;white-space:nowrap;flex:0 0 auto}
+.m-player__reciter{display:flex;flex-direction:column;align-items:flex-start;gap:.08rem;min-width:0;max-width:100%;padding:.14rem .35rem .14rem .15rem;margin-inline-start:-.2rem;border:0;border-radius:9px;background:transparent;font:inherit;text-align:start;cursor:pointer}
+.m-player__reciter:hover{background:var(--accent-soft)}
+.m-player__reciter-name{font-size:.7rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.m-player__reciter-change{font-size:.72rem;font-weight:800;color:var(--brand);white-space:nowrap;display:inline-flex;align-items:center;gap:.2rem}
+.m-player__more{display:inline-flex;align-items:center;gap:.4rem;min-height:40px;padding:.48rem .9rem;border-radius:999px;border:1px solid var(--brand);background:var(--accent-soft);color:var(--brand);font:inherit;font-size:.82rem;font-weight:800;cursor:pointer;white-space:nowrap;flex:0 0 auto}
+.m-player__more:hover{background:var(--brand);color:var(--on-brand)}
+.m-player__more-ic{font-size:1.02rem;line-height:1}
+.m-player__more-ar{font-size:.68rem;line-height:1}
 .m-player__close{width:1.9rem;height:1.9rem;font-size:.85rem;color:var(--muted)}
 .m-player__opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:.5rem .85rem;padding:.6rem .8rem .7rem;border-top:1px dashed var(--line);background:var(--bg-elev);max-height:42vh;overflow-y:auto}
 .m-opt{display:flex;flex-direction:column;gap:.25rem;font-size:.76rem;font-weight:700;color:var(--muted)}
@@ -339,6 +349,28 @@ body.mushaf-standalone{height:100vh;height:100dvh;margin:0;overflow:hidden;backg
 .m-range{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap}
 .m-range input{width:4.2rem;flex:0 0 auto}
 .m-player__opts .m-toggle{font-size:.78rem;grid-column:1 / -1}
+.m-set-row--reciter{background:var(--accent-soft);border:1px solid var(--line);border-radius:12px;padding:.55rem .65rem}
+.m-set-row--reciter .m-select{background:var(--card);font-weight:700}
+
+/* Play-start chooser (page top vs surah boundary) */
+.m-chooser-backdrop{position:fixed;inset:0;z-index:48;background:rgba(16,16,16,.5);opacity:0;transition:opacity .18s ease}
+.m-chooser-backdrop.is-open{opacity:1}
+.m-chooser{position:fixed;left:50%;bottom:0;transform:translate(-50%,102%);width:min(460px,100vw);z-index:49;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-bottom:0;border-radius:20px 20px 0 0;box-shadow:0 -12px 40px rgba(0,0,0,.22);padding:.8rem .9rem calc(.9rem + env(safe-area-inset-bottom,0px));transition:transform .22s ease;max-height:80dvh;overflow-y:auto}
+.m-chooser.is-open{transform:translate(-50%,0)}
+.m-chooser__head{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.m-chooser__head strong{font-family:var(--font-head);font-size:1.1rem;color:var(--ink)}
+.m-chooser__sub{margin:.15rem 0 .65rem;font-size:.78rem;font-weight:700;color:var(--muted)}
+.m-chooser__list{display:flex;flex-direction:column;gap:.5rem}
+.m-chooser__item{display:flex;align-items:center;gap:.7rem;width:100%;text-align:start;padding:.72rem .8rem;border-radius:14px;border:1px solid var(--line);background:var(--bg-elev);color:var(--ink);font:inherit;cursor:pointer;transition:border-color .15s,background .15s}
+.m-chooser__item:hover{border-color:var(--brand);background:var(--accent-soft)}
+.m-chooser__item-ic{flex:0 0 auto;width:2.4rem;height:2.4rem;display:inline-grid;place-items:center;border-radius:50%;background:var(--brand);color:var(--on-brand);font-size:.95rem;line-height:1}
+.m-chooser__item-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:.1rem}
+.m-chooser__item-body strong{font-size:.95rem;font-weight:800;color:var(--ink)}
+.m-chooser__item-body small{font-size:.74rem;font-weight:600;color:var(--muted)}
+@media (min-width:760px){
+  .m-chooser{bottom:auto;top:50%;max-height:80vh;border-bottom:1px solid var(--line);border-radius:18px;transform:translate(-50%,-46%)}
+  .m-chooser.is-open{transform:translate(-50%,-50%)}
+}
 
 /* Floating ayah toolbar */
 .m-aybar{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(var(--m-pager-h) + 10px);z-index:30;display:flex;align-items:center;gap:.2rem;padding:.3rem .4rem;border-radius:999px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow-lg);max-width:calc(100vw - 1rem)}
@@ -446,10 +478,14 @@ body.mushaf-standalone{height:100vh;height:100dvh;margin:0;overflow:hidden;backg
   .m-page-surah__name{font-size:1rem}
   .m-pager{min-height:2.85rem;gap:.7rem;padding-inline:.5rem}
   .m-pager__pos{min-width:7.2rem;font-size:.76rem}
-  .m-player__main{gap:.2rem;padding:.35rem .45rem}
-  .m-player__more{padding:.26rem .42rem;font-size:.64rem}
-  .m-player__info strong{font-size:.84rem}
+  .m-player__main{gap:.25rem;padding:.4rem .5rem;flex-wrap:nowrap}
+  .m-player__more{padding:.42rem .62rem;font-size:.74rem;min-height:38px;gap:.3rem}
+  .m-player__more-ic{font-size:.92rem}
+  .m-player__reciter-change{font-size:.66rem}
+  .m-player__reciter-name{font-size:.64rem}
+  .m-player__info strong{font-size:.82rem}
   .m-player__info small{font-size:.62rem}
+  .m-page-surah__play{width:2.15rem;height:2.15rem;font-size:.82rem}
   .m-player__opts{grid-template-columns:1fr;max-height:38vh}
   .m-aybar__ref{max-width:6.2rem;font-size:.7rem;padding:0 .3rem}
   .m-aybar__btn{width:2.05rem;height:2.05rem;font-size:.92rem}
