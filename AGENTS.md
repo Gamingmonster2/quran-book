@@ -159,8 +159,10 @@ node scripts/compress-images.mjs --apply   # rewrite public/wp-content in place
 - Audio streams per-ayah from `everyayah.com` according to `meta.reciters` (20 reciters;
   single source of truth `scripts/pull-upstream-quran.mjs` → `scripts/sync-reciters.mjs`).
 - PWA: `manifest.webmanifest` `start_url` is `/mushaf/?source=pwa` (`public/` and `assets/`
-  copies keep identical). When changing `public/sw.js` or assets it precaches, bump the
-  cache name (`qb-static-v6`) and keep `assets/sw.js` identical.
+  copies keep identical). Install/maskable/apple-touch/favicon icons are generated from the
+  site logo `assets/img/logo.avif` by `node scripts/make-pwa-icons.mjs` (do not hand-replace
+  the PNGs; cream field `#eceae6`). When changing `public/sw.js` or assets it precaches, bump
+  the cache name (`qb-static-v6`) and keep `assets/sw.js` identical.
 
 ## COLORS & PALETTE (CRITICAL)
 

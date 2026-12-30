@@ -51,6 +51,12 @@ pages=11**.
   `assets/sw.js` identical).
 - `scripts/make-local-preview.mjs` now builds the self-contained offline preview
   from `dist/mushaf/index.html` (bundled mushaf JSON, 950 files).
+- **Install/PWA icons now use the site logo**: regenerated `icon-192/512`,
+  `icon-maskable-192/512`, `apple-touch-icon` and `favicon-32/48` from
+  `assets/img/logo.avif` via `scripts/make-pwa-icons.mjs` (cream `#eceae6`
+  field matching the manifest background; maskable mark scaled inside the
+  safe zone). Both templates reference the PNG favicons instead of the old
+  green `favicon.svg`.
 
 ### Changed
 - Reader CSS rewritten as the standalone app shell (`body.mushaf-standalone`,
