@@ -1881,6 +1881,16 @@ function renderMushafReader() {
       </div>
       <div class="m-sheet__body">
         <div class="m-sheet__panel" data-m-sheet-panel="tafsir">
+          <label class="m-sheet__lang">التفسير
+            <select data-m-tafsir-edition aria-label="اختيار التفسير"></select>
+          </label>
+          <div class="m-tafsir-dl" data-m-tafsir-dl hidden>
+            <span class="m-tafsir-dl__msg" data-m-tafsir-dl-msg></span>
+            <span class="m-tafsir-dl__actions">
+              <button type="button" class="m-quick__btn m-quick__btn--sm" data-m-tafsir-dl-btn>تنزيل التفسير</button>
+              <button type="button" class="m-quick__btn m-quick__btn--sm" data-m-tafsir-rm hidden>حذف من الجهاز</button>
+            </span>
+          </div>
           <div class="m-sheet__ayah" data-m-sheet-ayah></div>
           <div class="m-sheet__text" data-m-sheet-tafsir></div>
         </div>

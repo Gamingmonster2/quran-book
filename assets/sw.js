@@ -1,4 +1,4 @@
-﻿const CACHE = 'qb-static-v7';
+﻿const CACHE = 'qb-static-v8';
 const PRECACHE = [
   '/',
   '/mushaf/',

@@ -27,7 +27,7 @@
   const state = {
     page: 1, curJuz: 1, font: 28, tajweed: true, tafsir: false,
     translation: false, trLang: 0, reciter: 'alafasy', fontFamily: 'amiriquran',
-    speed: 1, repeat: 0, autoNext: true, repeatRange: false
+    speed: 1, repeat: 0, autoNext: true, repeatRange: false, tafsirEdition: 'ar.muyassar'
   };
   try { Object.assign(state, JSON.parse(localStorage.getItem(PREFS_KEY) || '{}')); } catch {}
   state.font = Number(state.font) || 28;
@@ -64,7 +64,8 @@
         font: state.font, tajweed: state.tajweed, tafsir: state.tafsir,
         translation: state.translation, trLang: state.trLang, reciter: state.reciter,
         fontFamily: state.fontFamily, speed: state.speed, repeat: state.repeat,
-        autoNext: state.autoNext, repeatRange: state.repeatRange
+        autoNext: state.autoNext, repeatRange: state.repeatRange,
+        tafsirEdition: state.tafsirEdition
       }));
     } catch {}
   };
@@ -398,7 +399,10 @@
       if (needExtra) {
         const sd = sdata.get(surah);
         const srow = sd ? (sd.ayahs || []).find(r => Number(r[0]) === g) : null;
-        if (state.tafsir) tafsir = clean(srow?.[6] || '');
+        if (state.tafsir) {
+          const rawTafsir = clean(srow?.[6] || '');
+          tafsir = tafsirFor(surah, ayah, rawTafsir);
+        }
         if (tr) translation = srow?.[7 + tr.idx] || '';
       }
       if (ayah === 1) {
@@ -696,6 +700,121 @@
       if (opts.restoreBar !== false && selectedNode) showAybar(selectedNode);
     }, 200);
   }
+  // ---- Tafsir editions: built-in Muyassar + on-device downloaded packs ----
+  const TAFSIR_EDITIONS = [
+    { id: 'ar.muyassar', name: 'التفسير الميسر', builtin: true },
+    { id: 'ar.jalalayn', name: 'تفسير الجلالين' },
+    { id: 'ar.miqbas', name: 'تنوير المقباس من تفسير ابن عباس' },
+    { id: 'ar.baghawi', name: 'تفسير البغوي' },
+    { id: 'ar.waseet', name: 'التفسير الوسيط للطنطاوي' },
+    { id: 'ar.qurtubi', name: 'تفسير القرطبي' }
+  ];
+  const tafsirPacks = new Map();
+  const tafsirDownloaded = new Set();
+  let pendingTafsirId = null;
+  let tafsirDbPromise = null;
+
+  function tafsirDb() {
+    if (tafsirDbPromise) return tafsirDbPromise;
+    tafsirDbPromise = new Promise((resolve, reject) => {
+      let req;
+      try { req = indexedDB.open('qb-mushaf-db', 1); } catch (e) { reject(e); return; }
+      req.onupgradeneeded = () => {
+        const db = req.result;
+        if (!db.objectStoreNames.contains('tafsir')) db.createObjectStore('tafsir', { keyPath: 'id' });
+      };
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => reject(req.error);
+    });
+    return tafsirDbPromise;
+  }
+  function idbTafsirAll() {
+    return tafsirDb().then(db => new Promise((res, rej) => {
+      const rq = db.transaction('tafsir', 'readonly').objectStore('tafsir').getAll();
+      rq.onsuccess = () => res(rq.result || []);
+      rq.onerror = () => rej(rq.error);
+    }));
+  }
+  function idbTafsirPut(pack) {
+    return tafsirDb().then(db => new Promise((res, rej) => {
+      const tx = db.transaction('tafsir', 'readwrite');
+      tx.objectStore('tafsir').put(pack);
+      tx.oncomplete = () => res();
+      tx.onerror = () => rej(tx.error);
+    }));
+  }
+  function idbTafsirDel(id) {
+    return tafsirDb().then(db => new Promise((res, rej) => {
+      const tx = db.transaction('tafsir', 'readwrite');
+      tx.objectStore('tafsir').delete(id);
+      tx.oncomplete = () => res();
+      tx.onerror = () => rej(tx.error);
+    }));
+  }
+  async function initTafsirStore() {
+    try {
+      const all = await idbTafsirAll();
+      for (const p of all) {
+        if (p && p.id && Array.isArray(p.surahs ? Object.keys(p.surahs) : null)) {
+          tafsirPacks.set(p.id, p);
+          tafsirDownloaded.add(p.id);
+        }
+      }
+    } catch { /* private mode / unavailable: downloads stay in-memory */ }
+    if (!TAFSIR_EDITIONS.some(e => e.id === state.tafsirEdition)) state.tafsirEdition = 'ar.muyassar';
+    if (state.tafsirEdition !== 'ar.muyassar' && !tafsirPacks.has(state.tafsirEdition)) state.tafsirEdition = 'ar.muyassar';
+  }
+  function tafsirFor(surah, ayah, fallback) {
+    const id = state.tafsirEdition || 'ar.muyassar';
+    if (!id || id === 'ar.muyassar') return fallback || '';
+    const pack = tafsirPacks.get(id);
+    const t = pack && pack.surahs ? pack.surahs[String(surah)]?.[ayah - 1] : '';
+    return (t && String(t).trim()) ? String(t) : (fallback || '');
+  }
+  function updateTafsirSelectOptions() {
+    const sel = el('[data-m-tafsir-edition]');
+    if (!sel) return;
+    const cur = state.tafsirEdition || 'ar.muyassar';
+    sel.innerHTML = TAFSIR_EDITIONS.map(e => {
+      const suffix = e.builtin ? ' (مدمج)' : (tafsirDownloaded.has(e.id) ? ' (مُنزَّل ✓)' : ' (تنزيل)');
+      return `<option value="${esc(e.id)}">${esc(e.name)}${suffix}</option>`;
+    }).join('');
+    sel.value = TAFSIR_EDITIONS.some(e => e.id === cur) ? cur : 'ar.muyassar';
+  }
+  function refreshTafsirDlRow() {
+    const row = el('[data-m-tafsir-dl]');
+    if (!row) return;
+    const selectedId = el('[data-m-tafsir-edition]')?.value;
+    const id = pendingTafsirId || selectedId;
+    const ed = TAFSIR_EDITIONS.find(e => e.id === id);
+    const needDownload = !!(ed && !ed.builtin && !tafsirPacks.has(id));
+    row.hidden = !needDownload;
+    const msg = el('[data-m-tafsir-dl-msg]');
+    const btn = el('[data-m-tafsir-dl-btn]');
+    const rm = el('[data-m-tafsir-rm]');
+    if (rm) rm.hidden = !(ed && !ed.builtin && tafsirDownloaded.has(id) && state.tafsirEdition === id);
+    if (needDownload) {
+      if (msg) msg.textContent = `«${ed.name}» غير محفوظ على جهازك — اضغط تنزيل ليُحفظ محليًا ويعمل دون اتصال.`;
+      if (btn) { btn.disabled = false; btn.textContent = 'تنزيل التفسير'; }
+    }
+  }
+  function renderActiveTafsir() {
+    const box = el('[data-m-sheet-tafsir]');
+    if (box && sheet.data) {
+      box.textContent = tafsirFor(sheet.data.surah, sheet.data.ayah, sheet.data.tafsirRaw) || 'لا يتوفر تفسير لهذه الآية.';
+    }
+  }
+  async function fetchTafsirPack(ed) {
+    const res = await fetch(`https://api.alquran.cloud/v1/quran/${ed.id}`);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const j = await res.json();
+    const surahs = {};
+    for (const s of (j.data?.surahs || [])) {
+      surahs[String(s.number)] = (s.ayahs || []).map(a => String(a.text || ''));
+    }
+    return { id: ed.id, name: ed.name, savedAt: Date.now(), surahs };
+  }
+
   async function openAyahSheet(node, opts = {}) {
     if (!node) return;
     const g = Number(node.getAttribute('data-g'));
@@ -712,16 +831,20 @@
       row = (sData.ayahs || []).find(r => Number(r[0]) === g) || null;
     } catch {}
     const sm = meta.surahs[surah - 1] || {};
+    const tafsirRaw = row ? clean(row[6]) : '';
     sheet.data = {
       g, surah, ayah,
       text: ayahPlainText(node),
-      tafsir: row ? clean(row[6]) : '',
+      tafsirRaw,
+      tafsir: tafsirFor(surah, ayah, tafsirRaw),
       tr: row ? meta.translations.slice(1).map((t, i) => row[7 + i] || '') : [],
       page: Number(node.getAttribute('data-page')) || state.page
     };
     const ref = el('[data-m-sheet-ref]');
     if (ref) ref.textContent = `${sm.name || ''} · آية ${arNum(ayah)}`;
     const ayahBox = el('[data-m-sheet-ayah]'); if (ayahBox) ayahBox.textContent = sheet.data.text;
+    updateTafsirSelectOptions();
+    refreshTafsirDlRow();
     const tafsirBox = el('[data-m-sheet-tafsir]'); if (tafsirBox) tafsirBox.textContent = sheet.data.tafsir || 'لا يتوفر تفسير لهذه الآية.';
     const sel = el('[data-m-sheet-lang]'); if (sel) sel.value = String(clamp(state.trLang, 0, Math.max(0, meta.translations.length - 2)));
     renderSheetTranslation();
@@ -1517,6 +1640,66 @@
         renderSheetTranslation();
         renderPage({ keepSelected: true }).then(() => { if (sheetOpen()) hideAybar(); });
       });
+      const tafSel = el('[data-m-tafsir-edition]');
+      if (tafSel) tafSel.addEventListener('change', (e) => {
+        const id = e.target.value;
+        const ed = TAFSIR_EDITIONS.find(x => x.id === id);
+        if (!ed) return;
+        if (ed.builtin || tafsirPacks.has(id)) {
+          state.tafsirEdition = id;
+          pendingTafsirId = null;
+          savePrefs();
+          updateTafsirSelectOptions();
+          refreshTafsirDlRow();
+          renderActiveTafsir();
+          renderPage({ keepSelected: true });
+        } else {
+          pendingTafsirId = id;
+          refreshTafsirDlRow();
+        }
+      });
+      const tafDl = el('[data-m-tafsir-dl-btn]');
+      if (tafDl) tafDl.addEventListener('click', async () => {
+        const id = pendingTafsirId || el('[data-m-tafsir-edition]')?.value;
+        const ed = TAFSIR_EDITIONS.find(x => x.id === id);
+        const msg = el('[data-m-tafsir-dl-msg]');
+        if (!ed || ed.builtin) return;
+        const oldLabel = tafDl.textContent;
+        tafDl.disabled = true;
+        tafDl.textContent = 'جارٍ التنزيل…';
+        try {
+          const pack = await fetchTafsirPack(ed);
+          try { await idbTafsirPut(pack); } catch { /* IDB unavailable: keep in memory */ }
+          tafsirPacks.set(id, pack);
+          tafsirDownloaded.add(id);
+          state.tafsirEdition = id;
+          pendingTafsirId = null;
+          savePrefs();
+          updateTafsirSelectOptions();
+          refreshTafsirDlRow();
+          renderActiveTafsir();
+          renderPage({ keepSelected: true });
+        } catch (err) {
+          tafDl.disabled = false;
+          tafDl.textContent = oldLabel;
+          if (msg) msg.textContent = 'تعذّر تنزيل التفسير. تحقق من الاتصال ثم أعد المحاولة.';
+        }
+      });
+      const tafRm = el('[data-m-tafsir-rm]');
+      if (tafRm) tafRm.addEventListener('click', async () => {
+        const id = state.tafsirEdition;
+        if (!id || id === 'ar.muyassar') return;
+        try { await idbTafsirDel(id); } catch {}
+        tafsirPacks.delete(id);
+        tafsirDownloaded.delete(id);
+        state.tafsirEdition = 'ar.muyassar';
+        pendingTafsirId = null;
+        savePrefs();
+        updateTafsirSelectOptions();
+        refreshTafsirDlRow();
+        renderActiveTafsir();
+        renderPage({ keepSelected: true });
+      });
       // swipe down on grab bar / header to close
       let sy = 0, dy = 0, dragging = false;
       const handles = [el('[data-m-sheet-grab]'), sh.querySelector('.m-sheet__head')].filter(Boolean);
@@ -1617,6 +1800,8 @@
     const recOptionsHtml = meta.reciters.map(r => `<option value="${esc(r.id)}">${esc(r.name)}${r.style ? ' — ' + esc(r.style) : ''}</option>`).join('');
     els('[data-m-reciter]').forEach(sel => { sel.innerHTML = recOptionsHtml; });
     state.trLang = clamp(state.trLang, 0, Math.max(0, meta.translations.length - 2));
+    await initTafsirStore();
+    updateTafsirSelectOptions();
     const deep = readDeepLink();
     if (deep) {
       if (deep.font) state.font = deep.font;
