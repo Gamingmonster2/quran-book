@@ -377,7 +377,10 @@ function buildReaderCta(item) {
       href: '/mushaf/?juz=30&font=40', kicker: 'جزء عم · الجزء 30',
       title: 'اقرأ جزء عم بخط كبير وواضح',
       text: 'الجزء الثلاثون كامل في المصحف التفاعلي: خط كبير مريح للقراءة، ألوان التجويد، وتلاوة بعدة قراء.',
-      cta: 'افتح جزء عم الآن'
+      cta: 'افتح جزء عم الآن',
+      mirrors: [
+        { label: 'تحميل PDF سريع (Cloudflare)', href: 'https://cdn.quran.ws/KFGQPC/resources/quran-hafs/juzuamma-2/juzuamma-2.pdf' }
+      ]
     },
     {
       paths: ['/تنزيل-القرآن-الكريم-pdf-كامل/'],
@@ -424,6 +427,7 @@ function buildReaderCta(item) {
       <p class="reader-cta__text">${esc(cfg.text)}</p>
       <div class="reader-cta__actions">
         <a class="btn btn--primary reader-cta__btn" href="${esc(cfg.href)}">${esc(cfg.cta)}</a>
+        ${(cfg.mirrors || []).map(m => `<a class="btn btn--ghost reader-cta__mirror" href="${esc(m.href)}" target="_blank" rel="noopener">${esc(m.label)}</a>`).join('')}
         <a class="reader-cta__more" href="/mushaf/">المصحف الكامل ←</a>
       </div>
     </div>
@@ -2195,9 +2199,19 @@ function fmtDate(d) { if(!d) return ''; const m = String(d).match(/^(\d{4})-(\d{
 function slugify(s) { return String(s||'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'-').replace(/^-|-$/g,''); }
 
 function writePage(pth, html) {
+  // Final safety net for known-bad third-party media URLs across every page
+  // (articles AND generated reciter hub track lists). Inlined to avoid TDZ.
+  const mediaOverrides = [
+    // TVQuran recitation 144 (عبد الرحمن العوسي) 086.mp3 actually serves the
+    // wrong surah audio; use the verified mp3quran CDN file (reciter 225).
+    ['https://download.tvquran.com/download/recitations/196/144/086.mp3', 'https://server6.mp3quran.net/aloosi/086.mp3'],
+    ['//download.tvquran.com/download/recitations/196/144/086.mp3', 'https://server6.mp3quran.net/aloosi/086.mp3']
+  ];
+  let out = html;
+  for (const [from, to] of mediaOverrides) out = out.split(from).join(to);
   const dir = path.join(dist, pth.replace(/^\/+|\/+$/g,''));
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, 'index.html'), html, 'utf8');
+  fs.writeFileSync(path.join(dir, 'index.html'), out, 'utf8');
 }
 function copyDir(src, dest) {
   if (!fs.existsSync(src)) return;

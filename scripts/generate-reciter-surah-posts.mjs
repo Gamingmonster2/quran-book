@@ -70,7 +70,12 @@ for (const { num, count } of plan) {
     const ayahCount = surah?.numberOfAyahs || (surah?.ayahs ? surah.ayahs.length : '');
     const typeLabel = surah?.revelationType === 'Meccan' ? 'مكية' : surah?.revelationType === 'Medinan' ? 'مدنية' : '';
     const initial = reciter.trim().charAt(0);
-    const src = map.get(name);
+    let src = map.get(name);
+    // TVQuran recitation 144 (عبد الرحمن العوسي) ships a mislabeled 086.mp3
+    // whose audio is actually Surah Al-Qalam; use the verified mp3quran CDN.
+    if (reciter === 'عبد الرحمن العوسي' && num === 86) {
+      src = 'https://server6.mp3quran.net/aloosi/086.mp3';
+    }
     const title = `سورة ${name} بصوت الشيخ ${reciter}`;
     const date = new Date(Date.UTC(2026, 11, 1 + (posts.length % 23), 8 + (posts.length % 10), (posts.length * 7) % 60)).toISOString().replace('.000Z', '');
     const content = `<p class="reciter-line"><span class="reciter-avatar" aria-hidden="true">${initial}</span>استمع إلى <strong>سورة ${name}</strong> كاملة بصوت الشيخ <strong>${reciter}</strong>، من أرشيف التلاوات الصوتية لموقع قرآن تي في.</p>
