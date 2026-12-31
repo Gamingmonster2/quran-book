@@ -49,7 +49,7 @@ public/
   manifest.webmanifest        # PWA manifest (standalone, start_url /mushaf/?source=pwa)
 
 scripts/                      # Build / maintenance scripts (MJS)
-  build.mjs                   # Main static build (2145 URLs, posts=1000, pages=11)
+  build.mjs                   # Main static build (2146 URLs, posts=1000, pages=11)
   pull-upstream-quran.mjs     # Pull Quran data from upstream repos
   make-local-preview.mjs      # Self-contained offline preview of /mushaf/
 
@@ -80,7 +80,7 @@ dist/                         # Built output (deployed to Cloudflare Pages)
 ### Building the Project
 ```bash
 npm run build     # Runs scripts/build.mjs → produces dist/
-# Output: "Built 2145 URLs, posts=1000, pages=11"
+# Output: "Built 2146 URLs, posts=1000, pages=11"
 ```
 
 ### Running Local Preview
@@ -253,8 +253,19 @@ node scripts/compress-images.mjs --apply   # rewrite public/wp-content in place
 5. **Web search is currently unavailable** (HTTP 402) - use `webfetch` for external lookups
 6. **Some build scripts reference deprecated paths** that may need updating
 
-## RECENT CHANGES (Listening/Reciter UX - Dec 31, 2026)
+## RECENT CHANGES (SEO preservation + Listening UX - Dec 31, 2026)
 
+- **v1.0.8 SEO/traffic preservation** (GSC top pages):
+  - Top-click nested category `/category/القرآن-الكريم-مكتوب/سوره-البقرة-بخط-كبير-جدا/`
+    rebuilt as a real 200 curated hub (`generateBaqaraLargeFontHub()`, same URL; was 301→/blog/);
+    its redirect was removed from `redirects.json` and the contract entry is now `keep`.
+  - Reader deep links: `/mushaf/?surah=2|page=293|g=2141|juz=30&font=44&tafsir=1`
+    (`readDeepLink()` + `syncPageUrl()`); article CTA map `buildReaderCta()` injects
+    `.reader-cta` banners on the winning PDF/Juz/Baqara pages.
+  - `normalizeArchiveLinks()` rewrites temporary `ia*/dn*.<region>.archive.org/<shard>/items/...`
+    hosts to stable `archive.org/download/<id>/<file>` (incl. the dead Juz Amma file →
+    `01_20191022_201910/30.pdf`); `decodeEntitiesDeep()`/`normalizeText()` fix double-encoded
+    title entities and double `<title>` escaping. Build now **2146 URLs**.
 - **v1.0.7 follow-up** (user feedback after live test): reciter select added to settings +
   player reciter name became a clear «تغيير القارئ» button; «خيارات الحفظ» enlarged; new
   surah-boundary play chooser (`أول الصفحة` vs `بداية سورة …`) + per-surah banner play

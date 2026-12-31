@@ -9531,9 +9531,9 @@
     "old_url": "https://quranbook.org/category/%d8%a7%d9%84%d9%82%d8%b1%d8%a2%d9%86-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d9%85%d9%83%d8%aa%d9%88%d8%a8/%d8%b3%d9%88%d8%b1%d9%87-%d8%a7%d9%84%d8%a8%d9%82%d8%b1%d8%a9-%d8%a8%d8%ae%d8%b7-%d9%83%d8%a8%d9%8a%d8%b1-%d8%ac%d8%af%d8%a7/",
     "old_path": "/category/القرآن-الكريم-مكتوب/سوره-البقرة-بخط-كبير-جدا/",
     "new_path": "/category/القرآن-الكريم-مكتوب/سوره-البقرة-بخط-كبير-جدا/",
-    "status": "redirect",
+    "status": "keep",
     "type": "category",
-    "notes": "not built -> blog index"
+    "notes": "Rebuilt curated large-font Al-Baqara hub at the same nested URL (user-approved 2026-12-31)"
   },
   {
     "old_url": "https://quranbook.org/category/%d8%b3%d9%8a%d8%af-%d8%b1%d9%85%d8%b6%d8%a7%d9%86/",

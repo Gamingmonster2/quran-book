@@ -457,6 +457,7 @@
       const r = reader();
       if (r) r.scrollTop = 0;
     }
+    syncPageUrl(next);
   }
 
   // ---- index drawer (tabs: surahs / juz / marks) ----
@@ -1564,6 +1565,43 @@
     syncMarkUi();
   }
 
+  // Deep links from articles / shared URLs:
+  // ?surah=2 | ?page=293 | ?g=2141 | ?juz=30 | ?font=44 | ?tafsir=1 | ?translation=1
+  function readDeepLink() {
+    let q;
+    try { q = new URLSearchParams(window.location.search); } catch { return null; }
+    const out = {};
+    const g = parseInt(q.get('g') || q.get('ayah'), 10);
+    const surah = parseInt(q.get('surah'), 10);
+    const juz = parseInt(q.get('juz'), 10);
+    const page = parseInt(q.get('page'), 10);
+    const font = parseInt(q.get('font') || q.get('size'), 10);
+    if (font >= 18 && font <= 52) out.font = font;
+    else if (q.get('size') === 'xl') out.font = 46;
+    else if (q.get('size') === 'large') out.font = 40;
+    if (q.get('tafsir') === '1') out.tafsir = true;
+    if (q.get('translation') === '1' || q.get('tr') === '1') out.translation = true;
+    if (g >= 1 && g <= 6236) { out.page = pageOfGlobal(g); out.focusG = g; }
+    else if (surah >= 1 && surah <= 114) {
+      const sm = meta.surahs[surah - 1];
+      if (sm) { out.page = sm.startPage; out.focusG = globalOf(surah, 1); }
+    } else if (juz >= 1 && juz <= 30) {
+      const jd = (juzData || []).find(j => Number(j.j) === juz);
+      if (jd) out.page = jd.page;
+    } else if (page >= 1 && page <= 604) {
+      out.page = page;
+    }
+    return Object.keys(out).length ? out : null;
+  }
+  function syncPageUrl(p) {
+    try {
+      const u = new URL(window.location.href);
+      u.searchParams.set('page', String(p));
+      ['surah', 'juz', 'g', 'ayah'].forEach(k => u.searchParams.delete(k));
+      window.history.replaceState(null, '', u.pathname + '?' + u.searchParams.toString());
+    } catch {}
+  }
+
   async function init() {
     try { meta = await load('meta.json'); }
     catch (e) {
@@ -1579,17 +1617,29 @@
     const recOptionsHtml = meta.reciters.map(r => `<option value="${esc(r.id)}">${esc(r.name)}${r.style ? ' — ' + esc(r.style) : ''}</option>`).join('');
     els('[data-m-reciter]').forEach(sel => { sel.innerHTML = recOptionsHtml; });
     state.trLang = clamp(state.trLang, 0, Math.max(0, meta.translations.length - 2));
+    const deep = readDeepLink();
+    if (deep) {
+      if (deep.font) state.font = deep.font;
+      if (deep.tafsir) state.tafsir = true;
+      if (deep.translation) state.translation = true;
+      if (deep.page) state.page = clamp(deep.page, 1, 604);
+      savePrefs();
+    }
     syncSettingsUi();
     renderTech();
     applyView();
     bind();
     setIndexTab('surahs');
-    const last = readLast();
-    if (last && Number(last.page) >= 1) state.page = clamp(last.page, 1, 604);
+    if (!deep || !deep.page) {
+      const last = readLast();
+      if (last && Number(last.page) >= 1) state.page = clamp(last.page, 1, 604);
+    }
     await renderPage();
+    if (deep && deep.focusG) focusAyahNode(deep.focusG, { showBar: false, scroll: true });
     saveLast();
     syncPlayerUi();
     positionAybar();
+    syncPageUrl(state.page);
   }
 
   init();

@@ -327,6 +327,7 @@ for (const p of pages) {
 for (const p of posts) generateContentPage(p, 'post');
 generateBlogIndex();
 generateCategoryPages();
+generateBaqaraLargeFontHub();
 generateTagPages();
 generate404();
 generateRobots();
@@ -359,13 +360,83 @@ function redirectSourceVariants(from) {
   return [...out];
 }
 
+// Prominent deep-links into the standalone Mushaf for the pages that already
+// win large-font / PDF / surah traffic. Paths are decoded (item.path uses
+// decoded Arabic slugs); matching ignores trailing slashes.
+function buildReaderCta(item) {
+  const readerCtas = [
+    {
+      paths: ['/تنزيل-المصحف-بخط-كبير-pdf/'],
+      href: '/mushaf/?font=42', kicker: 'بديل تفاعلي عن ملف PDF',
+      title: 'اقرأ المصحف بخط كبير الآن',
+      text: 'مصحف المدينة في 604 صفحات داخل المتصفح — كبّر الخط حتى 52px، مع التجويد الملوّن والاستماع دون تنزيل ملف كبير.',
+      cta: 'افتح المصحف بخط كبير'
+    },
+    {
+      paths: ['/جزء-عم-مكتوب-بخط-كبير-pdf/'],
+      href: '/mushaf/?juz=30&font=40', kicker: 'جزء عم · الجزء 30',
+      title: 'اقرأ جزء عم بخط كبير وواضح',
+      text: 'الجزء الثلاثون كامل في المصحف التفاعلي: خط كبير مريح للقراءة، ألوان التجويد، وتلاوة بعدة قراء.',
+      cta: 'افتح جزء عم الآن'
+    },
+    {
+      paths: ['/تنزيل-القرآن-الكريم-pdf-كامل/'],
+      href: '/mushaf/', kicker: 'المصحف الشريف',
+      title: 'المصحف التفاعلي الكامل',
+      text: '604 صفحات مطابقة للمصحف المطبوع، مع تفسير ميسر وعشر ترجمات وعشرين قارئًا وأدوات حفظ هادئة.',
+      cta: 'افتح المصحف'
+    },
+    {
+      paths: ['/تحميل-مصحف-مع-هامش-التفسير-الميسر-pdf-بجو/'],
+      href: '/mushaf/?tafsir=1', kicker: 'التفسير الميسر',
+      title: 'اقرأ مع التفسير تحت كل آية',
+      text: 'فعّل التفسير والترجمة مباشرة في المصحف التفاعلي دون تنزيل ملفات PDF كبيرة.',
+      cta: 'اقرأ مع التفسير'
+    },
+    {
+      paths: [
+        '/سورة-البقرة-مكتوبة-كاملة-بخط-كبير/',
+        '/قراءة-سورة-البقرة-مكتوبة-كاملة-بخط-كبي/',
+        '/سورة-البقرة-مكتوبة-بخط-واضح-مع-خاصية-ال/',
+        '/سورة-البقرة-مكتوبة-بالتشكيل/'
+      ],
+      href: '/mushaf/?surah=2&font=40', kicker: 'سورة البقرة · 286 آية',
+      title: 'اقرأ سورة البقرة في المصحف التفاعلي',
+      text: 'انتقال مباشر إلى بداية السورة على صفحات المصحف المطبوع، بخط كبير واضح مع التجويد والاستماع.',
+      cta: 'افتح سورة البقرة'
+    },
+    {
+      paths: ['/سوره-البقرة-قراءه-بخط-كبير-جدا/'],
+      href: '/mushaf/?surah=2&font=46', kicker: 'سورة البقرة · خط كبير جدًا',
+      title: 'سورة البقرة بخط كبير جدًا',
+      text: 'وضع قراءة مريح لكبار السن وأصحاب الأعذار: خط مكبّر، صفحات مصحف واضحة، واستماع بجودة عالية.',
+      cta: 'اقرأ البقرة بخط كبير'
+    }
+  ];
+  const cur = decodeURIComponentSafe(String(item.path || '')).replace(/\/+$/, '');
+  const cfg = readerCtas.find(c => c.paths.some(x => decodeURIComponentSafe(x).replace(/\/+$/, '') === cur));
+  if (!cfg) return '';
+  return `<aside class="reader-cta" dir="rtl">
+    <span class="reader-cta__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4.5A2.5 2.5 0 0 1 4.5 2H12v20H4.5A2.5 2.5 0 0 0 2 19.5z"/><path d="M22 4.5A2.5 2.5 0 0 0 19.5 2H12v20h7.5a2.5 2.5 0 0 1 2.5 2.5z"/></svg></span>
+    <div class="reader-cta__body">
+      <p class="reader-cta__kicker">${esc(cfg.kicker)}</p>
+      <h2 class="reader-cta__title">${esc(cfg.title)}</h2>
+      <p class="reader-cta__text">${esc(cfg.text)}</p>
+      <div class="reader-cta__actions">
+        <a class="btn btn--primary reader-cta__btn" href="${esc(cfg.href)}">${esc(cfg.cta)}</a>
+        <a class="reader-cta__more" href="/mushaf/">المصحف الكامل ←</a>
+      </div>
+    </div>
+  </aside>`;
+}
+
 function generateContentPage(item, kind) {
   const enh = kind === 'post' ? (enhancements[String(item.id)] || null) : null;
   const isBuilder = kind === 'page' && (String(item.id) === '7416' || item.path === '/أسماء-الله-الحسنى-api/');
   const isReciterHub = kind === 'page' && (String(item.id) === '7342' || item.path === '/الأصوات-القرآنية/');
   const isLibrary = kind === 'page' && (String(item.id) === '7539' || item.path === '/the-quranic-library/');
   const customPage = kind === 'page' ? customPagesFor(item.path) : null;
-  const displayTitle = isBuilder ? 'منشئ ودجت أسماء الله الحسنى' : isLibrary ? 'المكتبة القرآنية' : customPage ? customPage.title : (enh?.title || item.title || siteName);
+  const displayTitle = normalizeText(isBuilder ? 'منشئ ودجت أسماء الله الحسنى' : isLibrary ? 'المكتبة القرآنية' : customPage ? customPage.title : (enh?.title || item.title || siteName));
   const title = esc(displayTitle);
   const desc = isBuilder
     ? 'أنشئ ودجت أسماء الله الحسنى وخصص اللون والخط وطريقة العرض، مع معاينة حية وكود تضمين جاهز.'
@@ -493,6 +564,7 @@ function generateContentPage(item, kind) {
     return;
   }
 
+  const readerCta = buildReaderCta(item);
   const article = `
     ${breadcrumb}
     <article class="article${isBuilder ? ' page-builder' : ''}${isReciterHub ? ' page-reciter-hub' : ''}">
@@ -500,6 +572,7 @@ function generateContentPage(item, kind) {
       ${hideTitle ? '' : `<h1>${title}</h1>`}
       ${metaLine}
       <div class="prose">${contentHtml || '<p class="empty">لا يوجد محتوى حالياً.</p>'}</div>
+      ${readerCta}
       ${kind === 'post' ? commentsSection(oldComments) : ''}
       ${kind === 'post' ? commentForm(displayTitle, canonical) : ''}
     </article>`;
@@ -515,7 +588,7 @@ function generateContentPage(item, kind) {
     datePublished:item.date, dateModified:modifiedDate,
     isPartOf:{'@type':'WebSite', name:siteName, url:siteUrl}
   };
-  const fullTitle = (item.path === '/' || displayTitle === siteName) ? siteName : `${title} | ${siteName}`;
+  const fullTitle = (item.path === '/' || displayTitle === siteName) ? siteName : `${displayTitle} | ${siteName}`;
   const ogImage = (typeof mushaf !== 'undefined' && mushaf && mushaf.image) ? siteUrl + mushaf.image : '';
   if (ogImage) ld.image = ogImage;
   const structured = [];
@@ -665,15 +738,76 @@ function generateCategoryPages() {
     const slug = catSlug(cat);
     const pth = `/category/${slug}/`;
     const cards = cps.map(card).join('\n');
+    const catName = normalizeText(cat.name);
     const content = `
-      <nav class="breadcrumbs"><a href="/">الرئيسية</a> / <a href="/blog/">المقالات</a> / <span>${esc(cat.name)}</span></nav>
-      <section class="hero hero--page"><p class="hero__eyebrow">تصنيف</p><h1>${esc(cat.name)}</h1><p>${cps.length} عنصر ضمن هذا التصنيف.</p></section>
+      <nav class="breadcrumbs"><a href="/">الرئيسية</a> / <a href="/blog/">المقالات</a> / <span>${esc(catName)}</span></nav>
+      <section class="hero hero--page"><p class="hero__eyebrow">تصنيف</p><h1>${esc(catName)}</h1><p>${cps.length} عنصر ضمن هذا التصنيف.</p></section>
       <section class="grid">${cards}</section>`;
     const canonical = siteUrl + pth;
-    const html = render({ title: `${esc(cat.name)} | ${siteName}`, description: `مقالات وتصنيفات ضمن قسم ${cat.name} في ${siteName}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:cat.name,url:canonical} });
+    const html = render({ title: `${catName} | ${siteName}`, description: `مقالات وتصنيفات ضمن قسم ${catName} في ${siteName}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:catName,url:canonical} });
     writePage(pth, html);
     allPages.push({ loc: canonical, lastmod: cps[0]?.modified?.slice(0,10) || '' });
   }
+}
+
+// Approved Dec 31 2026: the ranked nested category URL
+// /category/القرآن-الكريم-مكتوب/سوره-البقرة-بخط-كبير-جدا/ (top-click page in GSC)
+// used to 301 -> /blog/ in the static rebuild. Rebuild it as a real curated hub
+// at the SAME URL to preserve its search relevance and traffic.
+function generateBaqaraLargeFontHub() {
+  const BAQARA_HUB_PATH = '/category/القرآن-الكريم-مكتوب/سوره-البقرة-بخط-كبير-جدا/';
+  const BAQARA_HUB_LINKS = [
+    { p: '/سورة-البقرة-مكتوبة-بالتشكيل/', label: 'سورة البقرة مكتوبة بالتشكيل بخط كبير' },
+    { p: '/سورة-البقرة-مكتوبة-كاملة-بخط-كبير/', label: 'سورة البقرة مكتوبة كاملة بخط كبير' },
+    { p: '/قراءة-سورة-البقرة-مكتوبة-كاملة-بخط-كبي/', label: 'قراءة سورة البقرة كاملة بخط كبير' },
+    { p: '/سورة-البقرة-مكتوبة-بخط-واضح-مع-خاصية-ال/', label: 'سورة البقرة مكتوبة بخط واضح' },
+    { p: '/سوره-البقرة-قراءه-بخط-كبير-جدا/', label: 'سوره البقرة بخط كبير جداً للجوال' }
+  ];
+  const norm = (p) => decodeURIComponentSafe(String(p || '')).replace(/\/+$/, '');
+  const entries = BAQARA_HUB_LINKS.map(l => ({ ...l, post: posts.find(x => norm(x.path) === norm(l.p)) }));
+  const cards = entries.filter(e => e.post).map(e => card(e.post)).join('\n');
+  const quickLinks = entries.map(e => {
+    const label = e.post ? normalizeText(e.post.title) : e.label;
+    return `<li><a href="${esc(e.p)}">${esc(label)}</a></li>`;
+  }).join('');
+  const canonical = siteUrl + BAQARA_HUB_PATH;
+  const content = `
+  <nav class="breadcrumbs"><a href="/">الرئيسية</a> / <a href="/blog/">المقالات</a> / <span>القرآن الكريم مكتوب</span> / <span>سوره البقرة بخط كبير جدا</span></nav>
+  <section class="hero hero--page hub-hero">
+    <p class="hero__eyebrow">القرآن الكريم مكتوب · خط كبير</p>
+    <h1>سوره البقرة بخط كبير جدا</h1>
+    <p>صفحة جامعة لقراءة سورة البقرة كاملة بخط كبير وواضح — مكتوبة بالتشكيل، ومحسّنة للجوال وكبار السن وأصحاب الأعذار — مع المصحف التفاعلي والاستماع وتنزيل PDF.</p>
+    <div class="hub-hero__actions">
+      <a class="btn btn--primary" href="/mushaf/?surah=2&amp;font=44">اقرأ البقرة في المصحف التفاعلي</a>
+      <a class="btn btn--ghost" href="/تنزيل-المصحف-بخط-كبير-pdf/">تحميل المصحف PDF بخط كبير</a>
+    </div>
+  </section>
+  <section class="hub-features" aria-label="مزايا القراءة">
+    <div class="hub-feature"><strong>خط كبير جدًا</strong><span>مريح لكبار السن وضعاف البصر، مع تكبير حتى 52px داخل المصحف.</span></div>
+    <div class="hub-feature"><strong>تشكيل وتجويد</strong><span>نص عثماني بالتشكيل وألوان التجويد وآيات واضحة.</span></div>
+    <div class="hub-feature"><strong>استماع وتكرار</strong><span>عشرون قارئًا مع أدوات حفظ وتكرار الآية والنطاق.</span></div>
+  </section>
+  ${cards ? `<div class="section-head"><div><h2>مقالات سورة البقرة</h2><p>روابط مختارة بنفس الخط الكبير.</p></div></div><section class="grid">${cards}</section>` : ''}
+  <section class="hub-quick"><h2>روابط سريعة</h2><ul>${quickLinks}</ul>
+    <p>أو افتح <a href="/mushaf/?surah=2">سورة البقرة مباشرة في المصحف التفاعلي</a>.</p>
+  </section>`;
+  const jsonLd = {
+    '@context': 'https://schema.org', '@type': 'CollectionPage',
+    name: 'سوره البقرة بخط كبير جدا',
+    description: 'سورة البقرة مكتوبة بخط كبير وواضح مع المصحف التفاعلي والاستماع وروابط PDF.',
+    url: canonical,
+    breadcrumb: {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: siteUrl + '/' },
+        { '@type': 'ListItem', position: 2, name: 'المقالات', item: siteUrl + '/blog/' },
+        { '@type': 'ListItem', position: 3, name: 'سوره البقرة بخط كبير جدا', item: canonical }
+      ]
+    }
+  };
+  const html = render({ title: 'سوره البقرة بخط كبير جدا', description: 'سورة البقرة كاملة مكتوبة بخط كبير جدا وواضح بالتشكيل، مع مصحف تفاعلي واستماع وتحميل PDF.', canonical, ogType: 'website', content, jsonLd });
+  writePage(BAQARA_HUB_PATH, html);
+  allPages.push({ loc: canonical, lastmod: new Date().toISOString().slice(0, 10) });
 }
 function catKey(c){ return (c.nicename || c.name || '').toLowerCase(); }
 function catSlug(c){
@@ -700,12 +834,13 @@ function generateTagPages() {
     const slug = String(decodeURIComponentSafe(tag?.slug || tag?.name || tag?.id || ''));
     const pth = `/tag/${slug}/`;
     const cards = entry.posts.slice(0, 24).map(card).join('\n');
+    const tagName = normalizeText(tag?.name || slug);
     const content = `
-      <nav class="breadcrumbs"><a href="/">الرئيسية</a> / <a href="/blog/">المقالات</a> / <span>${esc(tag?.name || slug)}</span></nav>
-      <section class="hero hero--page"><p class="hero__eyebrow">وسم</p><h1>${esc(tag?.name || slug)}</h1><p>${entry.posts.length} ${entry.posts.length === 1 ? 'مقال' : 'مقالات'} مرتبطة بهذا الوسم.</p></section>
+      <nav class="breadcrumbs"><a href="/">الرئيسية</a> / <a href="/blog/">المقالات</a> / <span>${esc(tagName)}</span></nav>
+      <section class="hero hero--page"><p class="hero__eyebrow">وسم</p><h1>${esc(tagName)}</h1><p>${entry.posts.length} ${entry.posts.length === 1 ? 'مقال' : 'مقالات'} مرتبطة بهذا الوسم.</p></section>
       <section class="grid">${cards || '<div class="empty">لا يوجد محتوى.</div>'}</section>`;
     const canonical = siteUrl + pth;
-    const html = render({ title: `${esc(tag?.name || slug)} | ${siteName}`, description: `مقالات مرتبطة بوسم ${tag?.name || slug} في ${siteName}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:tag?.name || slug,url:canonical} });
+    const html = render({ title: `${tagName} | ${siteName}`, description: `مقالات مرتبطة بوسم ${tagName} في ${siteName}`, canonical, ogType: 'website', content, jsonLd: {'@context':'https://schema.org','@type':'CollectionPage',name:tagName,url:canonical} });
     writePage(pth, html);
     allPages.push({ loc: canonical, lastmod: '' });
   }
@@ -827,7 +962,7 @@ function generateSitemap() {
 
 // RSS 2.0 feed for the blog (50 newest posts)
 function generateRss() {
-  const desc = (s) => esc(String(s || '').replace(/\s+/g, ' ').trim());
+  const desc = (s) => esc(normalizeText(s));
   const items = posts.slice(0, 50).map(p => {
     const link = siteUrl + encodeURI(p.path || '/');
     let pub = '';
@@ -843,7 +978,7 @@ function generateRss() {
 
 function card(p) {
   const enh = enhancements[String(p.id)] || null;
-  const cardTitle = enh?.title || p.title;
+  const cardTitle = normalizeText(enh?.title || p.title);
   const desc = enh?.description || makeDesc(p);
   const thumb = thumbFor(p);
   const media = thumb
@@ -937,6 +1072,8 @@ function cleanContent(html, opts = {}) {
   s = s.replace(/https?:\/\/(?:www\.)?quranbook\.org/gi, '');
   // remove empty anchors
   s = s.replace(/<a[^>]*>\s*<\/a>/gi, '');
+  // repair dead/temporary archive.org download hosts
+  s = normalizeArchiveLinks(s);
   return s.trim();
 }
 
@@ -1989,6 +2126,50 @@ function decodeHtmlEntities(s) {
     .replace(/&gt;/g, '>');
 }
 
+// WordPress titles/excerpts sometimes contain HTML entities (and occasionally
+// double-encoded ones like &amp;#8217;). Decode numeric + common named entities
+// repeatedly so titles render as real characters before the single esc() pass.
+function decodeEntitiesDeep(v) {
+  const namedEntities = {
+    amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+    laquo: '«', raquo: '»', hellip: '…', mdash: '—', ndash: '–',
+    lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', copy: '©', reg: '®'
+  };
+  let s = String(v == null ? '' : v);
+  for (let i = 0; i < 3 && /&(?:#x?[0-9a-f]+|[a-z][a-z0-9]+);/i.test(s); i++) {
+    s = s.replace(/&(#x[0-9a-f]+|#\d+|[a-z][a-z0-9]+);/gi, (m, code) => {
+      if (code[0] === '#') {
+        const cp = (code[1] === 'x' || code[1] === 'X') ? parseInt(code.slice(2), 16) : parseInt(code.slice(1), 10);
+        if (Number.isFinite(cp)) { try { return String.fromCodePoint(cp); } catch {} }
+        return m;
+      }
+      const named = namedEntities[code.toLowerCase()];
+      return named !== undefined ? named : m;
+    });
+  }
+  return s;
+}
+function normalizeText(v) {
+  return decodeEntitiesDeep(v).replace(/\s+/g, ' ').trim();
+}
+
+// Archive.org temporary storage-node hosts (ia601201.us.archive.org,
+// dn760001.eu.archive.org, .../<shard>/items/...) rotate and die. Rewrite them
+// to the stable https://archive.org/download/<identifier>/<file> form.
+function normalizeArchiveLinks(html) {
+  let s = String(html || '');
+  const deadRewrites = [
+    [/https?:\/\/ia601201\.us\.archive\.org\/17\/items\/rabieaa243724372437247247247\/30\.pdf/gi,
+      'https://archive.org/download/01_20191022_201910/30.pdf']
+  ];
+  for (const [re, to] of deadRewrites) s = s.replace(re, to);
+  s = s.replace(
+    /https?:\/\/(?:ia\d+|dn[\w-]+)(?:\.[a-z]{2,3})?\.archive\.org\/\d+\/items\/([^/"'?#\s]+)\/([^"'?#\s<>]+)/gi,
+    (_m, id, file) => `https://archive.org/download/${id}/${file}`
+  );
+  return s;
+}
+
 function makeDesc(item) {
   let src = String(item.excerpt || item.content || '');
   src = src.replace(/<!--[\s\S]*?-->/g, ' ')
@@ -2008,7 +2189,7 @@ function makeDesc(item) {
   }
   return desc;
 }
-function stripHtml(s) { return String(s||'').replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&#39;/g,"'").replace(/&quot;/g,'"'); }
+function stripHtml(s) { return decodeEntitiesDeep(String(s||'').replace(/<[^>]+>/g,' ')); }
 function esc(s) { return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
 function fmtDate(d) { if(!d) return ''; const m = String(d).match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? `${m[1]}-${m[2]}-${m[3]}` : String(d).slice(0,10); }
 function slugify(s) { return String(s||'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'-').replace(/^-|-$/g,''); }
